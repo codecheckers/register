@@ -240,6 +240,8 @@ The code and documentation in this repository is published under the [MIT Licens
 
 See file [`LICENSE`](LICENSE) for details.
 
+The [licensing page](https://codecheck.org.uk/register/licensing/) of the register website lists the sources of the information shown there, such as Crossref and OpenAlex, and their terms.
+
 ------
 
 [About CODECHECK](https://codecheck.org.uk/)
