@@ -93,8 +93,18 @@ that deliberately. When only a few certificates changed at their source - a
 corrected `codecheck.yml`, a new report version - refresh just those with
 `make clean_cert CERT_ID="2025-009 2025-010"`: it fetches their `codecheck.yml`
 again and drops their abstract, OpenAlex ID, PDF link and policy records, and
-keeps the rest of the cache. It needs a `codecheck` version with
+keeps the rest of the cache. It also marks their `cert-source.json` for a
+refresh, so the next render downloads the PDF again; the old PDF stays if that
+download fails. It needs a `codecheck` version with
 `register_clear_cache(certificates = )` (`make install_local`).
+
+Each `docs/certs/<ID>/cert-source.json` records the `report` a certificate PDF
+was downloaded from (codecheck >= 0.35.0). A render downloads the PDF again
+when the `report` in `codecheck.yml` no longer matches, so a corrected report
+link reaches the register without a cleanup (see #254: 2025-010 showed
+2025-009's PDF for over a year). A PDF without a record is kept as it is;
+`codecheck::register_audit_cert_pdfs()` checks such PDFs against their report
+and writes the record where they match. Run it locally only, never in CI.
 
 ## Running a render from Claude Code
 
