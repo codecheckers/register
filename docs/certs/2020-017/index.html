@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECK Certificate 2020-017</title>
+<title>CODECHECK Certificate 2020-017 - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -78,6 +78,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2020-017/",
   "name": "CODECHECK Certificate 2020-017",
   "url": "https://codecheck.org.uk/register/certs/2020-017/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2020-017/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -100,7 +105,18 @@
         "@id": "https://orcid.org/0000-0003-2392-6140"
       }
     ],
-    "abstract": "<jats:title>Abstract<\/jats:title><jats:p>Twenty years have passed since Bivand and Gebhardt (J Geogr Syst 2(3):307–317, 2000.<jats:ext-link xmlns:xlink=\"http://www.w3.org/1999/xlink\" ext-link-type=\"doi\" xlink:href=\"https://doi.org/10.1007/PL00011460\">10.1007/PL00011460<\/jats:ext-link>) indicated that there was a good match between the then nascent open-source R programming language and environment and the needs of researchers analysing spatial data. Recalling the development of classes for spatial data presented in book form in Bivand et al. (Applied spatial data analysis with R. Springer, New York, 2008, Applied spatial data analysis with R, 2nd edn. Springer, New York, 2013), it is important to present the progress now occurring in representation of spatial data, and possible consequences for spatial data handling and the statistical analysis of spatial data. Beyond this, it is imperative to discuss the relationships between R-spatial software and the larger open-source geospatial software community on whose work R packages crucially depend.<\/jats:p>",
+    "abstract": "Twenty years have passed since Bivand and Gebhardt (J Geogr Syst 2(3):307–317, 2000.10.1007/PL00011460) indicated that there was a good match between the then nascent open-source R programming language and environment and the needs of researchers analysing spatial data. Recalling the development of classes for spatial data presented in book form in Bivand et al. (Applied spatial data analysis with R. Springer, New York, 2008, Applied spatial data analysis with R, 2nd edn. Springer, New York, 2013), it is important to present the progress now occurring in representation of spatial data, and possible consequences for spatial data handling and the statistical analysis of spatial data. Beyond this, it is imperative to discuss the relationships between R-spatial software and the larger open-source geospatial software community on whose work R packages crucially depend.",
+    "license": "https://creativecommons.org/licenses/by/4.0",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.1007/s10109-020-00336-0",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.1007/s10109-020-00336-0",
     "sameAs": ["https://doi.org/10.1007/s10109-020-00336-0", "https://openalex.org/W3092996383", "https://www.wikidata.org/entity/Q112856450"]
   },
@@ -249,9 +265,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -298,18 +314,23 @@ Previous
 Next
 </h4>
 </button>
+<a href="https://doi.org/10.5281/zenodo.4003848" class="btn btn-codecheck mx-2" id="view-cert-btn" title="View full published certificate document" target="_blank" rel="noopener">
+<h4>
+View certificate
+</h4>
+</a>
 </div>
 <!-- Cert image -->
 <img class="card-img-top mb-3" src="cert_1.png" id="image-slider">
 </div>
 </div>
 </div>
-<!-- Right Side Content (Paper details + CODECHECK details) -->
+<!-- Right Side Content (Work details + CODECHECK details) -->
 <div class="col-md-6 d-flex flex-column">
 <div class="card mb-3 flex-grow-1">
 <div class="card-header pt-4">
 <h2 class="card-title cert-card-title">
-Paper details
+Work details
 </h2>
 </div>
 <div class="card-body d-flex flex-column">
@@ -328,26 +349,27 @@ href="../../persons/0000-0003-2392-6140/">Roger S. Bivand</a>
 <!-- Abstract section -->
 <div id="abstract-section" class="text-container">
 <p>
-<strong>Abstract</strong>: <i>Obtained from <a
-href="https://www.crossref.org">CrossRef</a></i>
+<strong>Abstract</strong>: <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
-<jats:title>Abstract</jats:title><jats:p>Twenty years have passed since
-Bivand and Gebhardt (J Geogr Syst 2(3):307–317,
-2000.<jats:ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="doi" xlink:href="https://doi.org/10.1007/PL00011460">10.1007/PL00011460</jats:ext-link>)
-indicated that there was a good match between the then nascent
-open-source R programming language and environment and the needs of
-researchers analysing spatial data. Recalling the development of classes
-for spatial data presented in book form in Bivand et al. (Applied
-spatial data analysis with R. Springer, New York, 2008, Applied spatial
-data analysis with R, 2nd edn. Springer, New York, 2013), it is
-important to present the progress now occurring in representation of
-spatial data, and possible consequences for spatial data handling and
-the statistical analysis of spatial data. Beyond this, it is imperative
-to discuss the relationships between R-spatial software and the larger
-open-source geospatial software community on whose work R packages
-crucially depend.</jats:p>
+Twenty years have passed since Bivand and Gebhardt (J Geogr Syst
+2(3):307–317, 2000.10.1007/PL00011460) indicated that there was a good
+match between the then nascent open-source R programming language and
+environment and the needs of researchers analysing spatial data.
+Recalling the development of classes for spatial data presented in book
+form in Bivand et al. (Applied spatial data analysis with R. Springer,
+New York, 2008, Applied spatial data analysis with R, 2nd edn. Springer,
+New York, 2013), it is important to present the progress now occurring
+in representation of spatial data, and possible consequences for spatial
+data handling and the statistical analysis of spatial data. Beyond this,
+it is imperative to discuss the relationships between R-spatial software
+and the larger open-source geospatial software community on whose work R
+packages crucially depend.
 </p>
 </div>
 </div>
@@ -355,8 +377,8 @@ crucially depend.</jats:p>
 <strong>Work publication date</strong>: 2020-10-16
 </p>
 <p class="mt-3">
-<strong>OpenAlex</strong>:
-<a href="https://openalex.org/W3092996383">https://openalex.org/W3092996383</a>
+<a href="../../works/10.1007/s10109-020-00336-0/" class="btn btn-outline-secondary" id="work-page-btn" title="All details of the work, and every check of it">All
+details</a>
 </p>
 </div>
 </div>
@@ -389,7 +411,7 @@ href="https://doi.org/10.5281/zenodo.4003848"
 class="uri">https://doi.org/10.5281/zenodo.4003848</a>
 </p>
 <p>
-<strong>Certificate on Wikidata</strong>: <a
+<strong>Wikidata</strong>: <a
 href="https://www.wikidata.org/wiki/Q141269529">Q141269529</a>
 </p>
 <p>
@@ -489,16 +511,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Manchester, United Kingdom"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/027m9bs27/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

@@ -20,7 +20,12 @@
           "@type": "Person",
           "name": "C. W. Anderson"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1109/tsmc.1983.6313077/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

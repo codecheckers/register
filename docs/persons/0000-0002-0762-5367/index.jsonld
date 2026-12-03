@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-0762-5367",
       "name": "Alexander Trinidad",
       "sameAs": "https://github.com/alexandertrinidad",
-      "knowsAbout": ["spatial data analysis", "attitudes", "meta-analysis", "R"]
+      "knowsAbout": ["spatial data analysis", "attitudes", "meta-analysis", "R"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-0762-5367/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

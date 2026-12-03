@@ -25,7 +25,12 @@
           "value": "006hf6230",
           "url": "https://ror.org/006hf6230"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/institutions/open_science_at_itc/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

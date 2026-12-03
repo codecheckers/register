@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0009-0005-9240-7370",
       "name": "Yasel Quintero",
       "sameAs": "https://github.com/yiquintero",
-      "knowsAbout": ["physics", "engineering", "HPC", "C++", "Fortran", "Python", "Matlab", "C"]
+      "knowsAbout": ["physics", "engineering", "HPC", "C++", "Fortran", "Python", "Matlab", "C"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0005-9240-7370/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

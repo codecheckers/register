@@ -22,7 +22,12 @@
           "name": "Michael Vorländer",
           "@id": "https://orcid.org/0000-0002-7010-8370"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1016/j.heares.2024.109127/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -21,7 +21,12 @@
           "name": "Samir Bhatt",
           "@id": "https://orcid.org/0000-0002-0891-4611"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1038/s41586-020-2405-7/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

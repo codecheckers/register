@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2024-015/",
   "name": "CODECHECK of Landscape Character Assessment in Nigeria",
   "url": "https://codecheck.org.uk/register/certs/2024-015/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2024-015/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -51,6 +56,17 @@
       }
     ],
     "abstract": "This project is based on the landscape character assessment of Nigeria, using machine learning and open-access geospatial dataset.",
+    "license": "https://openalex.org/licenses/cc-by",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "OpenAlex metadata record",
+      "url": "https://openalex.org/W6943834942",
+      "publisher": {
+        "@type": "Organization",
+        "name": "OpenAlex",
+        "url": "https://openalex.org/"
+      }
+    },
     "url": "https://doi.org/10.17605/OSF.IO/E2K73",
     "sameAs": ["https://doi.org/10.17605/OSF.IO/E2K73", "https://openalex.org/W6943834942", "https://www.wikidata.org/entity/Q141269440"]
   },

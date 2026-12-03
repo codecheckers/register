@@ -4,7 +4,12 @@
     {
       "@type": "Person",
       "@id": "https://orcid.org/0009-0007-7851-4414",
-      "name": "Emmanuel Pio Pastore"
+      "name": "Emmanuel Pio Pastore",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0007-7851-4414/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

@@ -4,7 +4,12 @@
     {
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-2562-8374",
-      "name": "Pieter Herthogs"
+      "name": "Pieter Herthogs",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-2562-8374/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

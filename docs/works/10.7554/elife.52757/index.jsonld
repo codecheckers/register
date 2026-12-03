@@ -18,7 +18,12 @@
           "name": "Claudia Clopath",
           "@id": "https://orcid.org/0000-0003-4507-8648"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.7554/elife.52757/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

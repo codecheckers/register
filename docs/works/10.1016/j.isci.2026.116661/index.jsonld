@@ -18,7 +18,12 @@
           "name": "Manuel Spitschan",
           "@id": "https://orcid.org/0000-0002-8572-9268"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1016/j.isci.2026.116661/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Stockholm, Sweden"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/009a2jy80/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

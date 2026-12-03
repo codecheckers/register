@@ -4,7 +4,12 @@
     {
       "@type": "Person",
       "@id": "https://orcid.org/0009-0003-6446-3039",
-      "name": "Jakob Smretschnig"
+      "name": "Jakob Smretschnig",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0003-6446-3039/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

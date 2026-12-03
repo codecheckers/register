@@ -4,7 +4,12 @@
     {
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-1495-2910",
-      "name": "Justyna Wilk"
+      "name": "Justyna Wilk",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-1495-2910/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

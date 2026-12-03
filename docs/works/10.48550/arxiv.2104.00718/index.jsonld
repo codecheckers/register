@@ -23,7 +23,12 @@
           "name": "Ari Ercole",
           "@id": "https://orcid.org/0000-0001-8350-8093"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.48550/arxiv.2104.00718/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

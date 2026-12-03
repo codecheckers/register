@@ -4,7 +4,12 @@
     {
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-6756-9598",
-      "name": "Filip Surma"
+      "name": "Filip Surma",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-6756-9598/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

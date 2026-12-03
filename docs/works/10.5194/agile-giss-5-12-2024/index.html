@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECKs of Enhancing toponym identification: Leveraging Topo-BERT and open-source data to differentiate between toponyms and extract spatial relationships</title>
+<title>CODECHECKs of Enhancing toponym identification: Leveraging Topo-BERT and open-source data to differentiate between toponyms and extract spatial relationships - CODECHECK Register</title>
 
 <script src="../../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,11 +33,11 @@
 
 <link rel="stylesheet" href="../../../assets/codecheck-register.css">
 
-<meta property="og:title" content="CODECHECK Register">
+<meta property="og:title" content="CODECHECKs of Enhancing toponym identification: Leveraging Topo-BERT and open-source data to differentiate between toponyms and extract spatial relationships">
 <meta name="author" content="Stephen Eglen &amp; Daniel Nüst">
 <meta name="generator" content="codecheck">
 
-<meta property="og:url" content="https://codecheck.org.uk/register/">
+<meta property="og:url" content="https://codecheck.org.uk/register/works/10.5194/agile-giss-5-12-2024/">
 <meta property="og:site_name" content="CODECHECK Register">
 <meta property="og:description" content="CODECHECK is a process for independent execution of computations underlying scholarly research articles.">
 <meta property="og:type" content="website">
@@ -55,7 +55,7 @@
 <link rel="describedby" href="https://www.wikidata.org/wiki/Special:EntityData/Q126284658.json" type="application/json">
 <link rel="alternate" href="register.json" type="application/json">
 <link rel="alternate" href="register.md" type="text/markdown">
-<link rel="license" href="https://opendatacommons.org/licenses/by/1-0/">
+<link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
 
 <!-- Schema.org metadata for CODECHECK certificate -->
 <script type="application/ld+json">{
@@ -78,7 +78,12 @@
           "name": "Ana Basiri",
           "@id": "https://orcid.org/0000-0002-2399-1797"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-5-12-2024/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",
@@ -218,9 +223,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../../works/index.html" class="nav-link active" title="Browse checked papers">Works</a>
-      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../../works/index.html" class="nav-link active" title="Browse checked works">Works</a>
+      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -247,6 +252,7 @@ differentiate between toponyms and extract spatial relationships</h1>
 
 
 <div class="venue-metadata">
+<div class="work-metadata-columns">
 <div class="venue-metadata-text">
 <ul class="venue-metadata-list">
 <li>
@@ -256,8 +262,7 @@ differentiate between toponyms and extract spatial relationships</h1>
 title="Type from the DOI&#39;s Crossref record">Journal article</span>
 </li>
 <li>
-<span class="venue-metadata-label">Work publication date:</span>
-2024-05-30
+<span class="venue-metadata-label">Publication:</span> 2024-05-30
 </li>
 <li>
 <span class="venue-metadata-label">OpenAlex:</span>
@@ -279,6 +284,41 @@ title="Type from the DOI&#39;s Crossref record">Journal article</span>
 <span class="venue-metadata-label">Checked:</span> 1 time on 2024-05-27
 </li>
 </ul>
+</div>
+<div id="work-abstract" class="work-abstract">
+<p>
+<span class="venue-metadata-label">Abstract:</span> <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
+</p>
+<div class="text-box work-abstract-text">
+Abstract. Geoparsing, the process of linking locations within text to
+sets of geographic coordinates, plays an important role in the
+extraction and analysis of information from unstructured textual data.
+With the rapid growth in availability of user-generated data from online
+sources, there is increasing demand for reliable geoparsing methods.
+Central to many of these methods is the accurate identification of
+toponyms within text. For some applications, however, simple
+identification of toponyms is insufficient. Problems which require the
+association of a piece of text containing multiple toponyms to a
+singular location require a more nuanced approach. In this paper, we
+show that a transformer based deep learning model, is able to identify
+the subject toponym within a given text, and classify other toponyms in
+terms of their spatial relationship with the subject. We curate a
+dataset of text taken from Wikipedia pages representing 5252 locations,
+and use OpenStreetMap data to classify toponyms within the text in terms
+of their spatial relationship with the subject of each article. This
+dataset is then used to train a transformer based deep-learning model.
+On a human labelled test set, our model achieves an F1 score of 0.916
+when identifying the subject toponym, and 0.884 and 0.793 when
+identifying toponyms representing parent and child locations of the
+subject, respectively. We also consider the more complex adjacent and
+crossing relationships - with the model achieving F1 scores of 0.548 and
+0.704 in these categories, respectively.
+</div>
+</div>
 </div>
 </div>
 <table>
@@ -327,16 +367,12 @@ href="../../../venues/conferences">Conference</a></td>
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

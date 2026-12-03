@@ -24,7 +24,12 @@
           "@type": "Person",
           "name": "Achilleas Psyllidis"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-4-8-2023/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

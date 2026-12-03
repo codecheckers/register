@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECK Certificate 2022-014</title>
+<title>CODECHECK Certificate 2022-014 - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -84,6 +84,11 @@ Reproduction was partially successful.">
   "@id": "https://codecheck.org.uk/register/certs/2022-014/",
   "name": "Reproducibility review of: A method to produce metadata describing and assessing the quality of spatial landmark datasets in mountain area",
   "url": "https://codecheck.org.uk/register/certs/2022-014/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2022-014/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -110,7 +115,18 @@ Reproduction was partially successful.">
         "name": "Ana-Maria Olteanu-Raimond"
       }
     ],
-    "abstract": "<jats:p>Abstract. The increase of recreational activities in the mountains and a growing amount of websites proposing geographic data, offer new opportunities for societal needs such as mountain rescue, biodiversity monitoring, outdoor activities. However, the main issue with the websites data is the lack of metadata that minimizes its reuse outside the community that produced the data. The goal of this paper is to study and generate quality and descriptive metadata using ISO standards. To this end, we propose a method based on a common vocabulary such as an ontology and a data matching process. The first one allows to associate to each type of feature from an available geographic dataset an ontology class that will facilitate data matching, reproducibility of results and minimize semantic heterogeneity. The second one allows to define matching links between features representing the same entity in the real world and compute quality indicators based on the validated links. Finally, at the end of this process, we are able to generate descriptive and quality metadata. By following ISO standards and using the QualityML dictionary for measures, the metadata is serialized to XML and can finally be published as open source. Our approach was applied to five different landmark datasets in the French Alps region. New insights were acquired regarding positional accuracy and semantic granularity.\n                    <\/jats:p>",
+    "abstract": "Abstract. The increase of recreational activities in the mountains and a growing amount of websites proposing geographic data, offer new opportunities for societal needs such as mountain rescue, biodiversity monitoring, outdoor activities. However, the main issue with the websites data is the lack of metadata that minimizes its reuse outside the community that produced the data. The goal of this paper is to study and generate quality and descriptive metadata using ISO standards. To this end, we propose a method based on a common vocabulary such as an ontology and a data matching process. The first one allows to associate to each type of feature from an available geographic dataset an ontology class that will facilitate data matching, reproducibility of results and minimize semantic heterogeneity. The second one allows to define matching links between features representing the same entity in the real world and compute quality indicators based on the validated links. Finally, at the end of this process, we are able to generate descriptive and quality metadata. By following ISO standards and using the QualityML dictionary for measures, the metadata is serialized to XML and can finally be published as open source. Our approach was applied to five different landmark datasets in the French Alps region. New insights were acquired regarding positional accuracy and semantic granularity.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.5194/agile-giss-3-17-2022",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.5194/agile-giss-3-17-2022",
     "sameAs": ["https://doi.org/10.5194/agile-giss-3-17-2022", "https://openalex.org/W4281833313", "https://www.wikidata.org/entity/Q122519117"]
   },
@@ -259,9 +275,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -308,18 +324,23 @@ Previous
 Next
 </h4>
 </button>
+<a href="https://doi.org/10.17605/osf.io/6s2gp" class="btn btn-codecheck mx-2" id="view-cert-btn" title="View full published certificate document" target="_blank" rel="noopener">
+<h4>
+View certificate
+</h4>
+</a>
 </div>
 <!-- Cert image -->
 <img class="card-img-top mb-3" src="cert_1.png" id="image-slider">
 </div>
 </div>
 </div>
-<!-- Right Side Content (Paper details + CODECHECK details) -->
+<!-- Right Side Content (Work details + CODECHECK details) -->
 <div class="col-md-6 d-flex flex-column">
 <div class="card mb-3 flex-grow-1">
 <div class="card-header pt-4">
 <h2 class="card-title cert-card-title">
-Paper details
+Work details
 </h2>
 </div>
 <div class="card-body d-flex flex-column">
@@ -339,32 +360,34 @@ Ana-Maria Olteanu-Raimond
 <!-- Abstract section -->
 <div id="abstract-section" class="text-container">
 <p>
-<strong>Abstract</strong>: <i>Obtained from <a
-href="https://www.crossref.org">CrossRef</a></i>
+<strong>Abstract</strong>: <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
-<jats:p>Abstract. The increase of recreational activities in the
-mountains and a growing amount of websites proposing geographic data,
-offer new opportunities for societal needs such as mountain rescue,
-biodiversity monitoring, outdoor activities. However, the main issue
-with the websites data is the lack of metadata that minimizes its reuse
-outside the community that produced the data. The goal of this paper is
-to study and generate quality and descriptive metadata using ISO
-standards. To this end, we propose a method based on a common vocabulary
-such as an ontology and a data matching process. The first one allows to
-associate to each type of feature from an available geographic dataset
-an ontology class that will facilitate data matching, reproducibility of
-results and minimize semantic heterogeneity. The second one allows to
-define matching links between features representing the same entity in
-the real world and compute quality indicators based on the validated
-links. Finally, at the end of this process, we are able to generate
-descriptive and quality metadata. By following ISO standards and using
-the QualityML dictionary for measures, the metadata is serialized to XML
-and can finally be published as open source. Our approach was applied to
-five different landmark datasets in the French Alps region. New insights
-were acquired regarding positional accuracy and semantic granularity.
-</jats:p>
+Abstract. The increase of recreational activities in the mountains and a
+growing amount of websites proposing geographic data, offer new
+opportunities for societal needs such as mountain rescue, biodiversity
+monitoring, outdoor activities. However, the main issue with the
+websites data is the lack of metadata that minimizes its reuse outside
+the community that produced the data. The goal of this paper is to study
+and generate quality and descriptive metadata using ISO standards. To
+this end, we propose a method based on a common vocabulary such as an
+ontology and a data matching process. The first one allows to associate
+to each type of feature from an available geographic dataset an ontology
+class that will facilitate data matching, reproducibility of results and
+minimize semantic heterogeneity. The second one allows to define
+matching links between features representing the same entity in the real
+world and compute quality indicators based on the validated links.
+Finally, at the end of this process, we are able to generate descriptive
+and quality metadata. By following ISO standards and using the QualityML
+dictionary for measures, the metadata is serialized to XML and can
+finally be published as open source. Our approach was applied to five
+different landmark datasets in the French Alps region. New insights were
+acquired regarding positional accuracy and semantic granularity.
 </p>
 </div>
 </div>
@@ -372,8 +395,8 @@ were acquired regarding positional accuracy and semantic granularity.
 <strong>Work publication date</strong>: 2022-06-10
 </p>
 <p class="mt-3">
-<strong>OpenAlex</strong>:
-<a href="https://openalex.org/W4281833313">https://openalex.org/W4281833313</a>
+<a href="../../works/10.5194/agile-giss-3-17-2022/" class="btn btn-outline-secondary" id="work-page-btn" title="All details of the work, and every check of it">All
+details</a>
 </p>
 </div>
 </div>
@@ -405,7 +428,7 @@ href="https://doi.org/10.17605/osf.io/6s2gp"
 class="uri">https://doi.org/10.17605/osf.io/6s2gp</a>
 </p>
 <p>
-<strong>Certificate on Wikidata</strong>: <a
+<strong>Wikidata</strong>: <a
 href="https://www.wikidata.org/wiki/Q141269561">Q141269561</a>
 </p>
 <p>
@@ -515,16 +538,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-0024-5046",
       "name": "Daniel Nüst",
       "sameAs": ["https://github.com/nuest", "https://www.wikidata.org/entity/Q58427631", "https://mstdn.social/@nuest"],
-      "knowsAbout": ["geospatial data analysis", "containers", "R", "Python", "JavaScript", "Java"]
+      "knowsAbout": ["geospatial data analysis", "containers", "R", "Python", "JavaScript", "Java"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-0024-5046/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

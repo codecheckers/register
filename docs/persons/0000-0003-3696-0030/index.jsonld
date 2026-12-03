@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-3696-0030",
       "name": "Mehtab Alam Syed",
-      "sameAs": ["https://github.com/mehtab-alam", "https://www.wikidata.org/entity/Q141879233"]
+      "sameAs": ["https://github.com/mehtab-alam", "https://www.wikidata.org/entity/Q141879233"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-3696-0030/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

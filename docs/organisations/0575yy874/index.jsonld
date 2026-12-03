@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Utrecht, The Netherlands"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/0575yy874/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

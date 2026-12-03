@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-5361-2885",
       "name": "Anita Graser",
-      "sameAs": ["https://github.com/anitagraser", "https://www.wikidata.org/entity/Q55834001", "https://fosstodon.org/@underdarkGIS"]
+      "sameAs": ["https://github.com/anitagraser", "https://www.wikidata.org/entity/Q55834001", "https://fosstodon.org/@underdarkGIS"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-5361-2885/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

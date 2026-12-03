@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-2484-8191",
       "name": "Christiaan van der Tol",
-      "sameAs": "https://www.wikidata.org/entity/Q61927287"
+      "sameAs": "https://www.wikidata.org/entity/Q61927287",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-2484-8191/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

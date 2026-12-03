@@ -33,7 +33,12 @@
           "name": "Alexander Klippel",
           "@id": "https://orcid.org/0000-0002-7171-492X"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-4-15-2023/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

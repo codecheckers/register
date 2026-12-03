@@ -17,7 +17,12 @@
           "@type": "Person",
           "name": "Colin Robertson"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-1-6-2020/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

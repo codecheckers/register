@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-3272-8568",
       "name": "Mathieu Roche",
-      "sameAs": "https://www.wikidata.org/entity/Q56517487"
+      "sameAs": "https://www.wikidata.org/entity/Q56517487",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-3272-8568/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

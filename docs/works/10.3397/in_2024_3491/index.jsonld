@@ -23,7 +23,12 @@
           "name": "Maarten Hornikx",
           "@id": "https://orcid.org/0000-0002-8343-6613"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.3397/in_2024_3491/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

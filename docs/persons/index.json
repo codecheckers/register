@@ -413,7 +413,7 @@
   {
     "Name": "Maguelonne Teisseire",
     "ORCID": "0000-0001-9313-6414",
-    "Works authored": 3,
+    "Works authored": 2,
     "Checks conducted": 0,
     "Check types": []
   },
@@ -1613,9 +1613,9 @@
     "Name": "Sophie Teichmann",
     "ORCID": "0000-0002-4314-8107",
     "Works authored": 0,
-    "Checks conducted": 4,
+    "Checks conducted": 3,
     "Check types": {
-      "conference": 4
+      "conference": 3
     }
   },
   {
@@ -2044,36 +2044,6 @@
     "Check types": []
   },
   {
-    "Name": "Jeonghwan Choi",
-    "ORCID": "0009-0002-5027-1151",
-    "Works authored": 0,
-    "Checks conducted": 2,
-    "Check types": {
-      "conference": 2
-    }
-  },
-  {
-    "Name": "Vincent Holtorf",
-    "ORCID": "0009-0008-4486-531X",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "Check types": []
-  },
-  {
-    "Name": "Maria Moleiro Dale",
-    "ORCID": "0000-0001-7655-1309",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "Check types": []
-  },
-  {
-    "Name": "Jörg Rainer Noennig",
-    "ORCID": "0000-0002-1681-7635",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "Check types": []
-  },
-  {
     "Name": "Luisa Lo Presti",
     "ORCID": "0009-0006-1096-9108",
     "Works authored": 1,
@@ -2118,34 +2088,6 @@
   {
     "Name": "Evelyn Uuemaa",
     "ORCID": "0000-0002-0782-6740",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "Check types": []
-  },
-  {
-    "Name": "Charles Abdoulaye Ngom",
-    "ORCID": "0009-0007-4540-4112",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "Check types": []
-  },
-  {
-    "Name": "Landy Rajaonarivo",
-    "ORCID": "0000-0003-1831-270X",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "Check types": []
-  },
-  {
-    "Name": "Sarah Valentin",
-    "ORCID": "0000-0002-9028-681X",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "Check types": []
-  },
-  {
-    "Name": "Aruscha Kramm",
-    "ORCID": "0009-0002-7801-9388",
     "Works authored": 1,
     "Checks conducted": 0,
     "Check types": []

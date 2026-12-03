@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2024-014/",
   "name": "CODECHECK of CY-Benchmark",
   "url": "https://codecheck.org.uk/register/certs/2024-014/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2024-014/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",

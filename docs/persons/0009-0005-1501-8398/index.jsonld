@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0009-0005-1501-8398",
       "name": "Manuela Canestrini",
-      "sameAs": "https://www.wikidata.org/entity/Q126454796"
+      "sameAs": "https://www.wikidata.org/entity/Q126454796",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0005-1501-8398/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

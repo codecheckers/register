@@ -22,7 +22,12 @@
           "name": "Sabine Timpf",
           "@id": "https://orcid.org/0000-0002-7964-4110"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-3-12-2022/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2020-006/",
   "name": "CODECHECK certificate 2020-006",
   "url": "https://codecheck.org.uk/register/certs/2020-006/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2020-006/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -27,6 +32,16 @@
       }
     ],
     "abstract": "A Generalized Linear Integrate-and-Fire Neural Model Produces Diverse Spiking Behaviors, ReScience 3(7), 2017",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "OpenAlex metadata record",
+      "url": "https://openalex.org/W3210493981",
+      "publisher": {
+        "@type": "Organization",
+        "name": "OpenAlex",
+        "url": "https://openalex.org/"
+      }
+    },
     "url": "https://doi.org/10.5281/zenodo.1003214",
     "sameAs": ["https://doi.org/10.5281/zenodo.1003214", "https://openalex.org/W3210493981", "https://www.wikidata.org/entity/Q141269330"]
   },

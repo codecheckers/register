@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0009-0004-5292-6793",
       "name": "Luke McQuade",
-      "sameAs": "https://github.com/lukesdm"
+      "sameAs": "https://github.com/lukesdm",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0004-5292-6793/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

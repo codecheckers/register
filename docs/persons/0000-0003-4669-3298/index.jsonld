@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-4669-3298",
       "name": "Christina Ludwig",
-      "sameAs": "https://www.wikidata.org/entity/Q133499226"
+      "sameAs": "https://www.wikidata.org/entity/Q133499226",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-4669-3298/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

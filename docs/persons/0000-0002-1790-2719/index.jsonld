@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-1790-2719",
       "name": "Thomas P A Debray",
-      "sameAs": "https://www.wikidata.org/entity/Q56520487"
+      "sameAs": "https://www.wikidata.org/entity/Q56520487",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-1790-2719/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

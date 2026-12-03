@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-1536-7062",
       "name": "Merel C. Postema",
-      "sameAs": "https://www.wikidata.org/entity/Q89947919"
+      "sameAs": "https://www.wikidata.org/entity/Q89947919",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-1536-7062/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

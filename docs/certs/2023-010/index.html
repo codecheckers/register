@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECK Certificate 2023-010</title>
+<title>CODECHECK Certificate 2023-010 - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -83,6 +83,11 @@ However,  given the instructions in the README and the example data, the reposit
   "@id": "https://codecheck.org.uk/register/certs/2023-010/",
   "name": "Reproducibility review of: Indoor localisation and location tracking in indoor facilities based on LiDAR point clouds and images of the ceilings",
   "url": "https://codecheck.org.uk/register/certs/2023-010/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2023-010/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -112,7 +117,18 @@ However,  given the instructions in the README and the example data, the reposit
         "name": "Azarakhsh Rafiee"
       }
     ],
-    "abstract": "<jats:p>Abstract. Localisation and navigation technologies have vastly evolved during the last years, facilitating users’ guidance in various environments. Unlike outdoor environments where GNSS comprises a universal solution, in indoor environments various localisation techniques have been used, each one with its drawbacks. Thus, this research investigates the reliability of the ceilings towards indoor localisation, by using components that are included in a simple mobile device. The choice of ceilings lies in their advantages, which include the incorporation of various characteristic components, as well as the absence of obstacles between them and the sensor. Indoor localisation is achieved based on LiDAR point clouds and images from RGB sensors of mobile devices. Additionally, this research involves location tracking of different users, to discover different movement patterns in an indoor facility. The proposed methodology revealed the robustness of the Coloured ICP algorithm for in-door localisation based on point clouds, both in terms of time efficiency and quality, while the combination of the SURF feature detector and SIFT descriptor provides the optimal indoor localisation results with image data. The proposed pipeline revealed encouraging results for use in emergencies, based on static data acquisition of a user, while it is also suitable for dynamic applications, in case a sensor is mounted on an automated device for indoor mapping operations. The captured point clouds of the ceilings can also be used as a reference to CAD and BIM models, to help the modelling of the existing utilities and their components in an indoor facility. \n                    <\/jats:p>",
+    "abstract": "Abstract. Localisation and navigation technologies have vastly evolved during the last years, facilitating users’ guidance in various environments. Unlike outdoor environments where GNSS comprises a universal solution, in indoor environments various localisation techniques have been used, each one with its drawbacks. Thus, this research investigates the reliability of the ceilings towards indoor localisation, by using components that are included in a simple mobile device. The choice of ceilings lies in their advantages, which include the incorporation of various characteristic components, as well as the absence of obstacles between them and the sensor. Indoor localisation is achieved based on LiDAR point clouds and images from RGB sensors of mobile devices. Additionally, this research involves location tracking of different users, to discover different movement patterns in an indoor facility. The proposed methodology revealed the robustness of the Coloured ICP algorithm for in-door localisation based on point clouds, both in terms of time efficiency and quality, while the combination of the SURF feature detector and SIFT descriptor provides the optimal indoor localisation results with image data. The proposed pipeline revealed encouraging results for use in emergencies, based on static data acquisition of a user, while it is also suitable for dynamic applications, in case a sensor is mounted on an automated device for indoor mapping operations. The captured point clouds of the ceilings can also be used as a reference to CAD and BIM models, to help the modelling of the existing utilities and their components in an indoor facility.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.5194/agile-giss-4-4-2023",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.5194/agile-giss-4-4-2023",
     "sameAs": ["https://doi.org/10.5194/agile-giss-4-4-2023", "https://openalex.org/W4379802617", "https://www.wikidata.org/entity/Q141269432"]
   },
@@ -261,9 +277,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -310,18 +326,23 @@ Previous
 Next
 </h4>
 </button>
+<a href="https://doi.org/10.17605/osf.io/8t3bh" class="btn btn-codecheck mx-2" id="view-cert-btn" title="View full published certificate document" target="_blank" rel="noopener">
+<h4>
+View certificate
+</h4>
+</a>
 </div>
 <!-- Cert image -->
 <img class="card-img-top mb-3" src="cert_1.png" id="image-slider">
 </div>
 </div>
 </div>
-<!-- Right Side Content (Paper details + CODECHECK details) -->
+<!-- Right Side Content (Work details + CODECHECK details) -->
 <div class="col-md-6 d-flex flex-column">
 <div class="card mb-3 flex-grow-1">
 <div class="card-header pt-4">
 <h2 class="card-title cert-card-title">
-Paper details
+Work details
 </h2>
 </div>
 <div class="card-body d-flex flex-column">
@@ -339,13 +360,16 @@ Rafiee
 <!-- Abstract section -->
 <div id="abstract-section" class="text-container">
 <p>
-<strong>Abstract</strong>: <i>Obtained from <a
-href="https://www.crossref.org">CrossRef</a></i>
+<strong>Abstract</strong>: <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
-<jats:p>Abstract. Localisation and navigation technologies have vastly
-evolved during the last years, facilitating users’ guidance in various
+Abstract. Localisation and navigation technologies have vastly evolved
+during the last years, facilitating users’ guidance in various
 environments. Unlike outdoor environments where GNSS comprises a
 universal solution, in indoor environments various localisation
 techniques have been used, each one with its drawbacks. Thus, this
@@ -368,7 +392,6 @@ applications, in case a sensor is mounted on an automated device for
 indoor mapping operations. The captured point clouds of the ceilings can
 also be used as a reference to CAD and BIM models, to help the modelling
 of the existing utilities and their components in an indoor facility.
-</jats:p>
 </p>
 </div>
 </div>
@@ -376,8 +399,8 @@ of the existing utilities and their components in an indoor facility.
 <strong>Work publication date</strong>: 2023-06-06
 </p>
 <p class="mt-3">
-<strong>OpenAlex</strong>:
-<a href="https://openalex.org/W4379802617">https://openalex.org/W4379802617</a>
+<a href="../../works/10.5194/agile-giss-4-4-2023/" class="btn btn-outline-secondary" id="work-page-btn" title="All details of the work, and every check of it">All
+details</a>
 </p>
 </div>
 </div>
@@ -409,7 +432,7 @@ href="https://doi.org/10.17605/osf.io/8t3bh"
 class="uri">https://doi.org/10.17605/osf.io/8t3bh</a>
 </p>
 <p>
-<strong>Certificate on Wikidata</strong>: <a
+<strong>Wikidata</strong>: <a
 href="https://www.wikidata.org/wiki/Q141269576">Q141269576</a>
 </p>
 <p>
@@ -519,16 +542,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

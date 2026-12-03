@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-1628-3231",
       "name": "Joseph Shingleton",
-      "sameAs": ["https://github.com/jshng-glasgow", "https://www.wikidata.org/entity/Q95605145"]
+      "sameAs": ["https://github.com/jshng-glasgow", "https://www.wikidata.org/entity/Q95605145"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-1628-3231/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

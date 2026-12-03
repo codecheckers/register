@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2022-018/",
   "name": "CODECHECK Certificate 2022-018",
   "url": "https://codecheck.org.uk/register/certs/2022-018/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2022-018/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -41,7 +46,18 @@
         "@id": "https://orcid.org/0000-0002-1102-8506"
       }
     ],
-    "abstract": "<jats:p>Nuclear integration of mitochondrial genomes and retrocopied transcript insertion are biologically important but often-overlooked aspects of structural variant (SV) annotation. While tools for their detection exist, these typically rely on reanalysis of primary data using specialised detectors rather than leveraging calls from general purpose structural variant callers. Such reanalysis potentially leads to additional computational expense and does not take advantage of advances in general purpose structural variant calling. Here, we present svaRetro and svaNUMT; R packages that provide functions for annotating novel genomic events, such as nonreference retrocopied transcripts and nuclear integration of mitochondrial DNA. The packages were developed to work within the Bioconductor framework. We evaluate the performance of these packages to detect events using simulations and public benchmarking datasets, and annotate processed transcripts in a public structural variant database. svaRetro and svaNUMT provide modular, SV-caller agnostic tools for downstream annotation of structural variant calls.<\/jats:p>",
+    "abstract": "Nuclear integration of mitochondrial genomes and retrocopied transcript insertion are biologically important but often-overlooked aspects of structural variant (SV) annotation. While tools for their detection exist, these typically rely on reanalysis of primary data using specialised detectors rather than leveraging calls from general purpose structural variant callers. Such reanalysis potentially leads to additional computational expense and does not take advantage of advances in general purpose structural variant calling. Here, we present svaRetro and svaNUMT; R packages that provide functions for annotating novel genomic events, such as nonreference retrocopied transcripts and nuclear integration of mitochondrial DNA. The packages were developed to work within the Bioconductor framework. We evaluate the performance of these packages to detect events using simulations and public benchmarking datasets, and annotate processed transcripts in a public structural variant database. svaRetro and svaNUMT provide modular, SV-caller agnostic tools for downstream annotation of structural variant calls.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.46471/gigabyte.70",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.46471/gigabyte.70",
     "sameAs": ["https://doi.org/10.46471/gigabyte.70", "https://openalex.org/W4301603101", "https://www.wikidata.org/entity/Q141269415"]
   },

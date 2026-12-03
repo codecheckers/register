@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECKs of Random Data Distribution for Efficient Parallel Point Cloud Processing</title>
+<title>CODECHECKs of Random Data Distribution for Efficient Parallel Point Cloud Processing - CODECHECK Register</title>
 
 <script src="../../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,11 +33,11 @@
 
 <link rel="stylesheet" href="../../../assets/codecheck-register.css">
 
-<meta property="og:title" content="CODECHECK Register">
+<meta property="og:title" content="CODECHECKs of Random Data Distribution for Efficient Parallel Point Cloud Processing">
 <meta name="author" content="Stephen Eglen &amp; Daniel Nüst">
 <meta name="generator" content="codecheck">
 
-<meta property="og:url" content="https://codecheck.org.uk/register/">
+<meta property="og:url" content="https://codecheck.org.uk/register/works/10.5194/agile-giss-5-15-2024/">
 <meta property="og:site_name" content="CODECHECK Register">
 <meta property="og:description" content="CODECHECK is a process for independent execution of computations underlying scholarly research articles.">
 <meta property="og:type" content="website">
@@ -54,7 +54,7 @@
 <link rel="describedby" href="https://www.wikidata.org/wiki/Special:EntityData/Q126284747.json" type="application/json">
 <link rel="alternate" href="register.json" type="application/json">
 <link rel="alternate" href="register.md" type="text/markdown">
-<link rel="license" href="https://opendatacommons.org/licenses/by/1-0/">
+<link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
 
 <!-- Schema.org metadata for CODECHECK certificate -->
 <script type="application/ld+json">{
@@ -76,7 +76,12 @@
           "@type": "Person",
           "name": "Martin Werner"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-5-15-2024/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",
@@ -216,9 +221,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../../works/index.html" class="nav-link active" title="Browse checked papers">Works</a>
-      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../../works/index.html" class="nav-link active" title="Browse checked works">Works</a>
+      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -244,6 +249,7 @@ Efficient Parallel Point Cloud Processing</h1>
 
 
 <div class="venue-metadata">
+<div class="work-metadata-columns">
 <div class="venue-metadata-text">
 <ul class="venue-metadata-list">
 <li>
@@ -253,8 +259,7 @@ Efficient Parallel Point Cloud Processing</h1>
 title="Type from the DOI&#39;s Crossref record">Journal article</span>
 </li>
 <li>
-<span class="venue-metadata-label">Work publication date:</span>
-2024-05-30
+<span class="venue-metadata-label">Publication:</span> 2024-05-30
 </li>
 <li>
 <span class="venue-metadata-label">OpenAlex:</span>
@@ -276,6 +281,38 @@ Martin Werner
 <span class="venue-metadata-label">Checked:</span> 1 time on 2024-05-23
 </li>
 </ul>
+</div>
+<div id="work-abstract" class="work-abstract">
+<p>
+<span class="venue-metadata-label">Abstract:</span> <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
+</p>
+<div class="text-box work-abstract-text">
+Abstract. Current point cloud data management systems and formats are
+heavily specialized and targeted solely towards visualization purposes
+and fail to address the diverse needs of progressive point cloud
+workflows like for example semantic segmentation using machine learning.
+We therefore propose a distributed data infrastructure for dynamic point
+cloud data management that can support interactive real-time
+visualization at scale while simultaneously serving as a platform for
+analytical tasks. By introducing random data distribution, we show that
+simple query fragmentation and efficient and effective parallelism at
+scale are possible. At the same time, arbitrary queries in space and
+time can be efficiently run over the infrastructure including query
+semantics which returns only a random sample of the query results or
+preferred points based on an importance dimension calculated, for
+example, from a local point density information as commonly done in
+point cloud visualization. To cope with the unknown amount of
+user-specific attributes and to support even multiple ways of deciding
+the importance of a given point (ground point removal, coverage of
+space, random subset) the system is designed to support all of them
+transparently as multidimensional range queries backed by spatial
+indices.
+</div>
+</div>
 </div>
 </div>
 <table>
@@ -324,16 +361,12 @@ href="../../../venues/conferences">Conference</a></td>
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

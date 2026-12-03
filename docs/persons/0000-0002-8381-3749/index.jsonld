@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-8381-3749",
       "name": "Raniere Silva",
       "sameAs": ["https://github.com/rgaiacs", "https://www.wikidata.org/entity/Q91223085", "https://social.cologne/@rgaiacs"],
-      "knowsAbout": ["operation research", "medical image", "radiograph", "machine learning", "convolutional neural network", "Python", "R"]
+      "knowsAbout": ["operation research", "medical image", "radiograph", "machine learning", "convolutional neural network", "Python", "R"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-8381-3749/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

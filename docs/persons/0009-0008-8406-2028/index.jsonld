@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0009-0008-8406-2028",
       "name": "Nikolaos Kolaxidis",
-      "sameAs": "https://www.wikidata.org/entity/Q135113599"
+      "sameAs": "https://www.wikidata.org/entity/Q135113599",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0008-8406-2028/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

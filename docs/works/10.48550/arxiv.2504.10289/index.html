@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECKs of Optimal Graph Stretching for Distributed Averaging</title>
+<title>CODECHECKs of Optimal Graph Stretching for Distributed Averaging - CODECHECK Register</title>
 
 <script src="../../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,11 +33,11 @@
 
 <link rel="stylesheet" href="../../../assets/codecheck-register.css">
 
-<meta property="og:title" content="CODECHECK Register">
+<meta property="og:title" content="CODECHECKs of Optimal Graph Stretching for Distributed Averaging">
 <meta name="author" content="Stephen Eglen &amp; Daniel Nüst">
 <meta name="generator" content="codecheck">
 
-<meta property="og:url" content="https://codecheck.org.uk/register/">
+<meta property="og:url" content="https://codecheck.org.uk/register/works/10.48550/arxiv.2504.10289/">
 <meta property="og:site_name" content="CODECHECK Register">
 <meta property="og:description" content="CODECHECK is a process for independent execution of computations underlying scholarly research articles.">
 <meta property="og:type" content="website">
@@ -56,7 +56,7 @@
 <link rel="describedby" href="https://www.wikidata.org/wiki/Special:EntityData/Q141269449.json" type="application/json">
 <link rel="alternate" href="register.json" type="application/json">
 <link rel="alternate" href="register.md" type="text/markdown">
-<link rel="license" href="https://opendatacommons.org/licenses/by/1-0/">
+<link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
 
 <!-- Schema.org metadata for CODECHECK certificate -->
 <script type="application/ld+json">{
@@ -84,7 +84,12 @@
           "name": "Mauro Conti",
           "@id": "https://orcid.org/0000-0002-3612-1934"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.48550/arxiv.2504.10289/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",
@@ -224,9 +229,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../../works/index.html" class="nav-link active" title="Browse checked papers">Works</a>
-      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../../works/index.html" class="nav-link active" title="Browse checked works">Works</a>
+      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -252,6 +257,7 @@ Distributed Averaging</h1>
 
 
 <div class="venue-metadata">
+<div class="work-metadata-columns">
 <div class="venue-metadata-text">
 <ul class="venue-metadata-list">
 <li>
@@ -261,8 +267,7 @@ Distributed Averaging</h1>
 title="Type from the DOI&#39;s DataCite record">Preprint</span>
 </li>
 <li>
-<span class="venue-metadata-label">Work publication date:</span>
-2025-04-14
+<span class="venue-metadata-label">Publication:</span> 2025-04-14
 </li>
 <li>
 <span class="venue-metadata-label">OpenAlex:</span>
@@ -285,6 +290,37 @@ title="Type from the DOI&#39;s DataCite record">Preprint</span>
 <span class="venue-metadata-label">Checked:</span> 1 time on 2025-03-25
 </li>
 </ul>
+</div>
+<div id="work-abstract" class="work-abstract">
+<p>
+<span class="venue-metadata-label">Abstract:</span> <i>Obtained from
+<a href="https://openalex.org/">OpenAlex</a>
+<a class="license-link" href="../../../licensing/index.html#openalex" title="Licensing of data from OpenAlex" aria-label="Licensing of data from OpenAlex">⚖️</a>.
+Licence of the work: <a href="https://openalex.org/licenses/cc-by">CC
+BY</a></i>
+</p>
+<div class="text-box work-abstract-text">
+The performance of distributed averaging depends heavily on the
+underlying topology. In various fields, including compressed sensing,
+multi-party computation, and abstract graph theory, graphs may be
+expected to be free of short cycles, i.e. to have high girth. Though
+extensive analyses and heuristics exist for optimising the performance
+of distributed averaging in general networks, these studies do not
+consider girth. As such, it is not clear what happens to convergence
+time when a graph is stretched to a higher girth. In this work, we
+introduce the optimal graph stretching problem, wherein we are
+interested in finding the set of edges for a particular graph that
+ensures optimal convergence time under constraint of a minimal girth. We
+compare various methods for choosing which edges to remove, and use
+various convergence heuristics to speed up the searching process. We
+generate many graphs with varying parameters, stretch and optimise them,
+and measure the duration of distributed averaging. We find that
+stretching by itself significantly increases convergence time. This
+decrease can be counteracted with a subsequent repair phase, guided by a
+convergence time heuristic. Existing heuristics are capable, but may be
+suboptimal.
+</div>
+</div>
 </div>
 </div>
 <table>
@@ -333,16 +369,12 @@ href="../../../venues/institutions">Institution</a></td>
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

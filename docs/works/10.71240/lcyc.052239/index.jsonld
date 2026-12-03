@@ -18,7 +18,12 @@
           "name": "Malte Elson",
           "@id": "https://orcid.org/0000-0001-7806-9583"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.71240/lcyc.052239/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

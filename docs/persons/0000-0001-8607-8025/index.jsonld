@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0001-8607-8025",
       "name": "Stephen J. Eglen",
       "sameAs": ["https://github.com/sje30", "https://www.wikidata.org/entity/Q38324721", "https://fosstodon.org/@sje"],
-      "knowsAbout": ["neuroscience", "R", "Matlab"]
+      "knowsAbout": ["neuroscience", "R", "Matlab"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-8607-8025/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

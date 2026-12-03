@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-5928-9238",
       "name": "Jørgen Hasselstrøm",
-      "sameAs": "https://www.wikidata.org/entity/Q84177149"
+      "sameAs": "https://www.wikidata.org/entity/Q84177149",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-5928-9238/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

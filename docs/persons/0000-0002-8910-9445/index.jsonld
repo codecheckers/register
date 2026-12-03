@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-8910-9445",
       "name": "Rui Zhu",
-      "sameAs": "https://www.wikidata.org/entity/Q130802979"
+      "sameAs": "https://www.wikidata.org/entity/Q130802979",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-8910-9445/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0009-0003-3725-9454",
       "name": "Josip Grguric",
-      "sameAs": "https://github.com/jgrguric96"
+      "sameAs": "https://github.com/jgrguric96",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0003-3725-9454/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

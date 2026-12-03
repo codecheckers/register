@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2022-006/",
   "name": "Reproducibility review of: Exploratory Analysis and  Feature Selection for the Prediction of Nitrogen Dioxide",
   "url": "https://codecheck.org.uk/register/certs/2022-006/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2022-006/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -41,7 +46,18 @@
         "@id": "https://orcid.org/0000-0002-9304-0719"
       }
     ],
-    "abstract": "<jats:p>Abstract. Nitrogen dioxide is one of the most hazardous pollutants identified by the World Health Organisation. Predicting and reducing pollutants is becoming a very urgent task and many methods have been used to predict their concentration, such as physical or machine learning models. In addition to choosing the right model, it is also critical to choose the appropriate features. This work focuses on the spatiotemporal prediction of nitrogen dioxide concentration using Bidirectional Convolutional LSTM integrated with the exploration of nitrogen dioxide and associated features, as well as the implementation of feature selection methods. The Root Mean Square Error and the Mean Absolute Error were used to evaluate the proposed approach.\n                    <\/jats:p>",
+    "abstract": "Abstract. Nitrogen dioxide is one of the most hazardous pollutants identified by the World Health Organisation. Predicting and reducing pollutants is becoming a very urgent task and many methods have been used to predict their concentration, such as physical or machine learning models. In addition to choosing the right model, it is also critical to choose the appropriate features. This work focuses on the spatiotemporal prediction of nitrogen dioxide concentration using Bidirectional Convolutional LSTM integrated with the exploration of nitrogen dioxide and associated features, as well as the implementation of feature selection methods. The Root Mean Square Error and the Mean Absolute Error were used to evaluate the proposed approach.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.5194/agile-giss-3-6-2022",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.5194/agile-giss-3-6-2022",
     "sameAs": ["https://doi.org/10.5194/agile-giss-3-6-2022", "https://openalex.org/W4281897965", "https://www.wikidata.org/entity/Q141269387"]
   },

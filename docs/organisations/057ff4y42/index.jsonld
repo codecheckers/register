@@ -17,5 +17,10 @@
       "name": "CODECHECK Certificate 2026-019",
       "url": "https://codecheck.org.uk/register/certs/2026-019/"
     }
-  ]
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/057ff4y42/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  }
 }

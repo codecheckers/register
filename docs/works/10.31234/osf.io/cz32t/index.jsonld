@@ -28,7 +28,12 @@
           "name": "Eveline Crone",
           "@id": "https://orcid.org/0000-0002-7508-6078"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.31234/osf.io/cz32t/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

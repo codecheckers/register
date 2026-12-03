@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2024-025/",
   "name": "CODECHECK certificate 2024-25 for Determination of a diffusion coefficient function for long rooms using a least square optimization approach",
   "url": "https://codecheck.org.uk/register/certs/2024-025/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2024-025/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",

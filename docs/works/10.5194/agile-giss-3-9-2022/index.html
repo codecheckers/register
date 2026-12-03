@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECKs of Geoparsing: Solved or Biased? An Evaluation of Geographic Biases in Geoparsing</title>
+<title>CODECHECKs of Geoparsing: Solved or Biased? An Evaluation of Geographic Biases in Geoparsing - CODECHECK Register</title>
 
 <script src="../../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,11 +33,11 @@
 
 <link rel="stylesheet" href="../../../assets/codecheck-register.css">
 
-<meta property="og:title" content="CODECHECK Register">
+<meta property="og:title" content="CODECHECKs of Geoparsing: Solved or Biased? An Evaluation of Geographic Biases in Geoparsing">
 <meta name="author" content="Stephen Eglen &amp; Daniel Nüst">
 <meta name="generator" content="codecheck">
 
-<meta property="og:url" content="https://codecheck.org.uk/register/">
+<meta property="og:url" content="https://codecheck.org.uk/register/works/10.5194/agile-giss-3-9-2022/">
 <meta property="og:site_name" content="CODECHECK Register">
 <meta property="og:description" content="CODECHECK is a process for independent execution of computations underlying scholarly research articles.">
 <meta property="og:type" content="website">
@@ -58,7 +58,7 @@
 <link rel="describedby" href="https://www.wikidata.org/wiki/Special:EntityData/Q141269390.json" type="application/json">
 <link rel="alternate" href="register.json" type="application/json">
 <link rel="alternate" href="register.md" type="text/markdown">
-<link rel="license" href="https://opendatacommons.org/licenses/by/1-0/">
+<link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
 
 <!-- Schema.org metadata for CODECHECK certificate -->
 <script type="application/ld+json">{
@@ -100,7 +100,12 @@
           "name": "Meilin Shi",
           "@id": "https://orcid.org/0000-0001-6039-7810"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-3-9-2022/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",
@@ -240,9 +245,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../../works/index.html" class="nav-link active" title="Browse checked papers">Works</a>
-      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../../works/index.html" class="nav-link active" title="Browse checked works">Works</a>
+      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -268,6 +273,7 @@ An Evaluation of Geographic Biases in Geoparsing</h1>
 
 
 <div class="venue-metadata">
+<div class="work-metadata-columns">
 <div class="venue-metadata-text">
 <ul class="venue-metadata-list">
 <li>
@@ -277,8 +283,7 @@ An Evaluation of Geographic Biases in Geoparsing</h1>
 title="Type from the DOI&#39;s Crossref record">Journal article</span>
 </li>
 <li>
-<span class="venue-metadata-label">Work publication date:</span>
-2022-06-10
+<span class="venue-metadata-label">Publication:</span> 2022-06-10
 </li>
 <li>
 <span class="venue-metadata-label">OpenAlex:</span>
@@ -303,6 +308,44 @@ Cai</a>, <a href="../../../persons/0000-0002-8910-9445/">Rui Zhu</a>,
 <span class="venue-metadata-label">Checked:</span> 1 time on 2022-07-09
 </li>
 </ul>
+</div>
+<div id="work-abstract" class="work-abstract">
+<p>
+<span class="venue-metadata-label">Abstract:</span> <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
+</p>
+<div class="text-box work-abstract-text">
+Abstract. Geoparsing, the task of extracting toponyms from texts and
+associating them with geographic locations, has witnessed remarkable
+progress over the past years. However, despite its intrinsically
+geospatial nature, existing evaluations tend to focus on overall
+performance while paying little attention to its variation across
+geographic space. In this work, we attempt to answer the question
+whether geoparsing is solved or biased by conducting a
+spatially-explicit evaluation, namely an evaluation of the regional
+variability in geoparsing performance. Particularly, we will analyze the
+spatial autocorrelation underlying this regional variability. By
+performing hot and cold spot detection over results of several
+open-source geoparsers, we observe that none of them performs equally
+well across geographic space, and some are geographically biased towards
+some regions but against others. We also carry out a comparative
+experiment showing that stateof- the-art geoparsers developed with
+neural networks do not necessarily outperform the off-the-shelf tools
+across geographic space. To understand the implications behind this
+observed regional variability, we evaluate geographic biases involved in
+geoparsing research centered around data contribution and usage,
+algorithm design, and performance evaluations. Particularly, our
+spatially-explicit performance evaluation serves as an approach to
+evaluation bias mitigation in geoparsing.We conclude that previous
+performance evaluations published in the literature are overly
+optimistic, thus hiding the fact that geoparsing is far from solved, and
+geoparsers require debiasing in addition to further considerations when
+being applied to (geospatial) downstream tasks.
+</div>
+</div>
 </div>
 </div>
 <table>
@@ -351,16 +394,12 @@ href="../../../venues/conferences">Conference</a></td>
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0009-0000-7923-3357",
       "name": "Samuel Hollendonner",
-      "sameAs": "https://www.wikidata.org/entity/Q126485410"
+      "sameAs": "https://www.wikidata.org/entity/Q126485410",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0000-7923-3357/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

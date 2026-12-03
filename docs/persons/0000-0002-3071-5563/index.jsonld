@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-3071-5563",
       "name": "Farnaghi, Mahdi",
-      "sameAs": "https://www.wikidata.org/entity/Q88427402"
+      "sameAs": "https://www.wikidata.org/entity/Q88427402",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-3071-5563/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

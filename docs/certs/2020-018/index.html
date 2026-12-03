@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECK Certificate 2020-018</title>
+<title>CODECHECK Certificate 2020-018 - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -78,6 +78,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2020-018/",
   "name": "Reproducibility review of: Integrating cellular automata and discrete global grid systems: a case study into wildfire modelling",
   "url": "https://codecheck.org.uk/register/certs/2020-018/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2020-018/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -104,7 +109,18 @@
         "name": "Colin Robertson"
       }
     ],
-    "abstract": "<jats:p>Abstract. With new forms of digital spatial data driving new applications for monitoring and understanding environmental change, there are growing demands on traditional GIS tools for spatial data storage, management and processing. Discrete Global Grid System (DGGS) are methods to tessellate globe into multiresolution grids, which represent a global spatial fabric capable of storing heterogeneous spatial data, and improved performance in data access, retrieval, and analysis. While DGGS-based GIS may hold potential for next-generation big data GIS platforms, few of studies have tried to implement them as a framework for operational spatial analysis. Cellular Automata (CA) is a classic dynamic modeling framework which has been used with traditional raster data model for various environmental modeling such as wildfire modeling, urban expansion modeling and so on. The main objectives of this paper are to (i) investigate the possibility of using DGGS for running dynamic spatial analysis, (ii) evaluate CA as a generic data model for dynamic phenomena modeling within a DGGS data model and (iii) evaluate an in-database approach for CA modelling. To do so, a case study into wildfire spread modelling is developed. Results demonstrate that using a DGGS data model not only provides the ability to integrate different data sources, but also provides a framework to do spatial analysis without using geometry-based analysis. This results in a simplified architecture and common spatial fabric to support development of a wide array of spatial algorithms. While considerable work remains to be done, CA modelling within a DGGS-based GIS is a robust and flexible modelling framework for big-data GIS analysis in an environmental monitoring context.  \n                    <\/jats:p>",
+    "abstract": "Abstract. With new forms of digital spatial data driving new applications for monitoring and understanding environmental change, there are growing demands on traditional GIS tools for spatial data storage, management and processing. Discrete Global Grid System (DGGS) are methods to tessellate globe into multiresolution grids, which represent a global spatial fabric capable of storing heterogeneous spatial data, and improved performance in data access, retrieval, and analysis. While DGGS-based GIS may hold potential for next-generation big data GIS platforms, few of studies have tried to implement them as a framework for operational spatial analysis. Cellular Automata (CA) is a classic dynamic modeling framework which has been used with traditional raster data model for various environmental modeling such as wildfire modeling, urban expansion modeling and so on. The main objectives of this paper are to (i) investigate the possibility of using DGGS for running dynamic spatial analysis, (ii) evaluate CA as a generic data model for dynamic phenomena modeling within a DGGS data model and (iii) evaluate an in-database approach for CA modelling. To do so, a case study into wildfire spread modelling is developed. Results demonstrate that using a DGGS data model not only provides the ability to integrate different data sources, but also provides a framework to do spatial analysis without using geometry-based analysis. This results in a simplified architecture and common spatial fabric to support development of a wide array of spatial algorithms. While considerable work remains to be done, CA modelling within a DGGS-based GIS is a robust and flexible modelling framework for big-data GIS analysis in an environmental monitoring context.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.5194/agile-giss-1-6-2020",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.5194/agile-giss-1-6-2020",
     "sameAs": ["https://doi.org/10.5194/agile-giss-1-6-2020", "https://openalex.org/W3042993452", "https://www.wikidata.org/entity/Q117430375"]
   },
@@ -253,9 +269,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -302,18 +318,23 @@ Previous
 Next
 </h4>
 </button>
+<a href="https://doi.org/10.17605/OSF.IO/ZTC7M" class="btn btn-codecheck mx-2" id="view-cert-btn" title="View full published certificate document" target="_blank" rel="noopener">
+<h4>
+View certificate
+</h4>
+</a>
 </div>
 <!-- Cert image -->
 <img class="card-img-top mb-3" src="cert_1.png" id="image-slider">
 </div>
 </div>
 </div>
-<!-- Right Side Content (Paper details + CODECHECK details) -->
+<!-- Right Side Content (Work details + CODECHECK details) -->
 <div class="col-md-6 d-flex flex-column">
 <div class="card mb-3 flex-grow-1">
 <div class="card-header pt-4">
 <h2 class="card-title cert-card-title">
-Paper details
+Work details
 </h2>
 </div>
 <div class="card-body d-flex flex-column">
@@ -333,12 +354,15 @@ Colin Robertson
 <!-- Abstract section -->
 <div id="abstract-section" class="text-container">
 <p>
-<strong>Abstract</strong>: <i>Obtained from <a
-href="https://www.crossref.org">CrossRef</a></i>
+<strong>Abstract</strong>: <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
-<jats:p>Abstract. With new forms of digital spatial data driving new
+Abstract. With new forms of digital spatial data driving new
 applications for monitoring and understanding environmental change,
 there are growing demands on traditional GIS tools for spatial data
 storage, management and processing. Discrete Global Grid System (DGGS)
@@ -363,8 +387,7 @@ simplified architecture and common spatial fabric to support development
 of a wide array of spatial algorithms. While considerable work remains
 to be done, CA modelling within a DGGS-based GIS is a robust and
 flexible modelling framework for big-data GIS analysis in an
-environmental monitoring context.<br />
-</jats:p>
+environmental monitoring context.
 </p>
 </div>
 </div>
@@ -372,8 +395,8 @@ environmental monitoring context.<br />
 <strong>Work publication date</strong>: 2020-07-15
 </p>
 <p class="mt-3">
-<strong>OpenAlex</strong>:
-<a href="https://openalex.org/W3042993452">https://openalex.org/W3042993452</a>
+<a href="../../works/10.5194/agile-giss-1-6-2020/" class="btn btn-outline-secondary" id="work-page-btn" title="All details of the work, and every check of it">All
+details</a>
 </p>
 </div>
 </div>
@@ -406,7 +429,7 @@ href="https://doi.org/10.17605/OSF.IO/ZTC7M"
 class="uri">https://doi.org/10.17605/OSF.IO/ZTC7M</a>
 </p>
 <p>
-<strong>Certificate on Wikidata</strong>: <a
+<strong>Wikidata</strong>: <a
 href="https://www.wikidata.org/wiki/Q141269530">Q141269530</a>
 </p>
 <p>
@@ -507,16 +530,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

@@ -27,7 +27,12 @@
           "name": "Roland Schmehl",
           "@id": "https://orcid.org/0000-0002-4112-841X"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/wes-11-911-2026/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

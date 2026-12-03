@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html lang="en" xml:lang="en">
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Licensing and data sources - CODECHECK Register</title>
+
+<script src="../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="../libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
+<script src="../libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="../libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="../libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="../libs/navigation-1.1/tabsets.js"></script>
+<link rel="shortcut icon" type="image/png" href="../favicon.png">
+
+<link rel="stylesheet" href="../assets/codecheck-register.css">
+
+<meta property="og:title" content="Licensing and data sources">
+<meta name="author" content="Stephen Eglen &amp; Daniel Nüst">
+<meta name="generator" content="codecheck 0.35.0">
+
+<meta property="og:url" content="https://codecheck.org.uk/register/licensing/">
+<meta property="og:site_name" content="CODECHECK Register">
+<meta property="og:description" content="The licences of the CODECHECK Register and of the data sources it uses.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+
+<!-- Generic Schema.org metadata for CODECHECK website -->
+<script type="application/ld+json"> {"description":"CODECHECK is a process for independent execution of computations underlying scholarly research articles.","headline":"CODECHECK","@type":"WebSite","url":"https://codecheck.org.uk/","name":"CODECHECK","author":{"@type":"Person","name":"Stephen Eglen & Daniel Nüst"},"@context":"https://schema.org"}</script>
+
+<!-- Icon fonts -->
+<link rel="stylesheet" href="../libs/academicons/css/academicons.min.css">
+<link rel="stylesheet" href="../libs/font-awesome/css/font-awesome.min.css">
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+
+<div class="codecheck-navbar">
+  <div class="navbar-container">
+    <a href="../index.html" class="navbar-brand" title="Go to list of checks">
+      <img src="../codecheck_logo.svg" alt="Go to list of checks" class="navbar-logo">
+    </a>
+
+    <nav class="navbar-menu">
+      <a href="../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
+      <a href="../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
+      <a href="../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
+      <a href="../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
+      <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
+    </nav>
+  </div>
+</div>
+<div class="breadcrumb-container">
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../index.html">CODECHECK Register</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Licensing</li>
+  </ol>
+</nav>
+</div>
+
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Licensing and data sources</h1>
+
+</div>
+
+
+<p>The pages of the CODECHECK Register combine the register's own data with information from other services. This page says under which terms each of them can be reused. A &#9878;&#65039; icon on a page leads to the matching entry here.</p>
+
+<h2 id="register">The register</h2>
+<ul>
+  <li><strong>Register data</strong> (the list of checks and the data derived from it, such as <a href="../register.json">register.json</a>): public domain, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</li>
+  <li><strong>Text of these pages</strong>: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+  <li><strong>CODECHECK certificates</strong>: separate publications of their codecheckers, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+  <li><strong>Software</strong> that creates these pages: the <a href="https://github.com/codecheckers/codecheck">codecheck R package</a>, <a href="https://opensource.org/licenses/MIT">MIT License</a>.</li>
+</ul>
+<p>See also the <a href="https://github.com/codecheckers/register#license">licence statement of the register repository</a>.</p>
+
+<h2 id="third-party">Abstracts and logos</h2>
+<p>Abstracts and logos are not covered by the licences above, nor by the licence of the service that delivers them. An <strong>abstract</strong> belongs to the authors or the publisher of the work; the register shows it with the service it was obtained from and, where the requests for the abstract report one, with the open licence of the work as Crossref or OpenAlex state it. A <strong>logo</strong> belongs to its owner, may be a trademark, and is shown to identify an organisation or venue.</p>
+<p>To ask for a correction or removal, open an issue in the <a href="https://github.com/codecheckers/register/issues">register issue tracker</a> or write to <a href="mailto:team@cdchck.science">team@cdchck.science</a>.</p>
+
+<h2 id="sources">Sources</h2>
+<section id="crossref">
+  <h3><a href="https://www.crossref.org/">Crossref</a></h3>
+  <p>Used for: Abstracts, publication dates, reference types and licences of works.</p>
+  <p>Licence: Reusable without restriction, except abstracts (<a href="https://www.crossref.org/documentation/retrieve-metadata/">terms</a>)</p>
+  
+  <p>The copyright of an abstract is held by the publisher or the authors.</p>
+</section>
+<section id="openalex">
+  <h3><a href="https://openalex.org/">OpenAlex</a></h3>
+  <p>Used for: Work identifiers, publication dates and venues of works, abstracts where Crossref has none, and licences of works.</p>
+  <p>Licence: CC0 1.0 (<a href="https://help.openalex.org/access/overview/">terms</a>)</p>
+  
+  <p>An abstract remains the work of its authors or publisher.</p>
+</section>
+<section id="datacite">
+  <h3><a href="https://datacite.org/">DataCite</a></h3>
+  <p>Used for: Publication dates and reference types of DOIs registered with DataCite, and the citation preview on certificate pages (data.crosscite.org).</p>
+  <p>Licence: CC0 1.0 (waiver of the DataCite Data File) (<a href="https://support.datacite.org/docs/datacite-data-file-use-policy">terms</a>)</p>
+  
+  
+</section>
+<section id="orcid">
+  <h3><a href="https://orcid.org/">ORCID</a></h3>
+  <p>Used for: Identifiers of people and their affiliations.</p>
+  <p>Licence: CC0 1.0 (ORCID Public Data File) (<a href="https://info.orcid.org/public-data-file-use-policy/">terms</a>)</p>
+  
+  <p>The register reads the public API. The ORCID name and logos are excluded from the waiver.</p>
+</section>
+<section id="ror">
+  <h3><a href="https://ror.org/">ROR</a></h3>
+  <p>Used for: Names, aliases, locations, founding years and websites of organisations.</p>
+  <p>Licence: CC0 1.0 (<a href="https://doi.org/10.5281/zenodo.6347574">terms</a>)</p>
+  
+  
+</section>
+<section id="wikidata">
+  <h3><a href="https://www.wikidata.org/">Wikidata</a></h3>
+  <p>Used for: Item identifiers of certificates, works, people and organisations, and which logo an organisation has.</p>
+  <p>Licence: CC0 1.0 (<a href="https://www.wikidata.org/wiki/Wikidata:Licensing">terms</a>)</p>
+  
+  
+</section>
+<section id="commons">
+  <h3><a href="https://commons.wikimedia.org/">Wikimedia Commons</a></h3>
+  <p>Used for: Logos of organisations.</p>
+  <p>Licence: Set for each file on its description page (<a href="https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia">terms</a>)</p>
+  
+  <p>Logos may also be protected as trademarks.</p>
+</section>
+<section id="zenodo">
+  <h3><a href="https://zenodo.org/">Zenodo</a></h3>
+  <p>Used for: Certificates and the metadata of their records, and codecheck.yml files.</p>
+  <p>Licence: Metadata CC0, except email addresses (<a href="https://about.zenodo.org/policies/">terms</a>)</p>
+  
+  <p>The files of a record are under the licence of that record.</p>
+</section>
+<section id="researchequals">
+  <h3><a href="https://www.researchequals.com/">ResearchEquals</a></h3>
+  <p>Used for: Certificates and the metadata of their records.</p>
+  <p>Licence: Chosen by the creator of each module (<a href="https://docs.researchequals.com/chapters/first-module.html">terms</a>)</p>
+  
+  <p>A certificate must be CC BY 4.0. Metadata are facts and in the public domain by default.</p>
+</section>
+<section id="osf">
+  <h3><a href="https://osf.io/">OSF</a></h3>
+  <p>Used for: Certificates, the metadata of their records, and codecheck.yml files.</p>
+  
+  <p><a href="https://osf.io/terms/">Terms</a></p>
+  <p>See the terms of the service; files are under the licence of their project.</p>
+</section>
+<section id="github">
+  <h3><a href="https://github.com/">GitHub</a></h3>
+  <p>Used for: codecheck.yml files: title and authors of the work, codecheckers, and the summary of a check.</p>
+  <p>Licence: The licence of each repository (<a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service">terms</a>)</p>
+  
+  
+</section>
+<section id="gitlab">
+  <h3><a href="https://gitlab.com/">GitLab</a></h3>
+  <p>Used for: codecheck.yml files, as for GitHub.</p>
+  <p>Licence: The licence of each repository (<a href="https://about.gitlab.com/terms/">terms</a>)</p>
+  
+  
+</section>
+
+
+<hr class="footer-separator" />
+
+<!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
+<div class="footer-content">
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
+
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
+
+    <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
+
+    <p class="footer-description">CODECHECK is a process for independent execution of
+        computations underlying scholarly research articles.</p>
+
+    <p class="build-info">Built: 2026-12-03 14:38:31 UTC | codecheck v0.35.0 | register <a href="https://github.com/codecheckers/register/commit/7d8459b198a3ed96403616bb97a8f623ffe13306">7d8459b</a></p>
+</div>
+
+<script src="../libs/codecheck/stupidtable.min.js"></script>
+<script src="../libs/codecheck/table-sort-init.js"></script>
+
+
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

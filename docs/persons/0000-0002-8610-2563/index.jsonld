@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-8610-2563",
       "name": "Kathrin Foshag",
-      "sameAs": "https://www.wikidata.org/entity/Q133395828"
+      "sameAs": "https://www.wikidata.org/entity/Q133395828",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-8610-2563/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

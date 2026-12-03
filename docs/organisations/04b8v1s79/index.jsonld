@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Tilburg, The Netherlands"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/04b8v1s79/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

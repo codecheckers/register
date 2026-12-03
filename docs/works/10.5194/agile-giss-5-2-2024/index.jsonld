@@ -22,7 +22,12 @@
           "name": "Maurice Harteveld",
           "@id": "https://orcid.org/0000-0001-7164-6165"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-5-2-2024/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Melbourne, Australia"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/01b6kha49/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

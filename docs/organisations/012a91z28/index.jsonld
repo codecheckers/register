@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Zaragoza, Spain"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/012a91z28/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

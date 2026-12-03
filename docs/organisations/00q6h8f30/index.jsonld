@@ -29,5 +29,10 @@
       "name": "CODECHECK Certificate 2025-025",
       "url": "https://codecheck.org.uk/register/certs/2025-025/"
     }
-  ]
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/00q6h8f30/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  }
 }

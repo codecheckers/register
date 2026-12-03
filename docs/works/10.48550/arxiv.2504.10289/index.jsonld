@@ -23,7 +23,12 @@
           "name": "Mauro Conti",
           "@id": "https://orcid.org/0000-0002-3612-1934"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.48550/arxiv.2504.10289/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

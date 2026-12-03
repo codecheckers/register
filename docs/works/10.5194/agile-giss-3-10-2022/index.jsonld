@@ -33,7 +33,12 @@
           "name": "Sven Schade",
           "@id": "https://orcid.org/0000-0001-5677-5209"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-3-10-2022/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

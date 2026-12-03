@@ -33,7 +33,12 @@
           "name": "Albert G. Prinn",
           "@id": "https://orcid.org/0000-0003-3491-3644"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1121/10.0023935/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Geesthacht, Germany"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/03qjp1d79/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

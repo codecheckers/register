@@ -407,6 +407,29 @@ h1 {
 }
 
 /* ====================
+   View Certificate Button (solid CODECHECK green)
+   ==================== */
+
+.btn-codecheck {
+    background-color: #008033;
+    border-color: #008033;
+    color: #ffffff;
+}
+
+.btn-codecheck:hover,
+.btn-codecheck:focus,
+.btn-codecheck:active {
+    background-color: #005522;
+    border-color: #005522;
+    color: #ffffff;
+}
+
+.btn-codecheck h4 {
+    margin: 0;
+    color: inherit;
+}
+
+/* ====================
    Venue Metadata Panel
    ==================== */
 
@@ -440,6 +463,32 @@ h1 {
 
 .venue-metadata-label {
     color: #6c757d;
+}
+
+/* Work page: the metadata list and the abstract side by side, stacked on a
+   phone; without an abstract the list takes the whole width */
+.work-metadata-columns {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.work-metadata-columns > .venue-metadata-text,
+.work-abstract {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.work-abstract-text {
+    max-height: 22rem;
+    overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+    .work-metadata-columns {
+        flex-direction: column;
+        gap: 0;
+    }
 }
 
 /* The type of a referenced work, e.g. "Preprint", from the DOI's registry

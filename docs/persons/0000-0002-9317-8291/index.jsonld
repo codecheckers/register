@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-9317-8291",
       "name": "Frank Ostermann",
       "sameAs": ["https://github.com/foost", "https://www.wikidata.org/entity/Q63615175", "https://mstdn.social/@f_ostermann"],
-      "knowsAbout": ["geospatial analysis", "Python", "R"]
+      "knowsAbout": ["geospatial analysis", "Python", "R"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-9317-8291/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

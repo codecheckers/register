@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Graz, Austria"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/00d7xrm67/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2025-019/",
   "name": "CODECHECK Certificate 2025-019",
   "url": "https://codecheck.org.uk/register/certs/2025-019/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2025-019/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",

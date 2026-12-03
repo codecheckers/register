@@ -23,7 +23,12 @@
           "name": "Tim Verlaan",
           "@id": "https://orcid.org/0000-0002-3048-5817"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1080/15614263.2022.2102494/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

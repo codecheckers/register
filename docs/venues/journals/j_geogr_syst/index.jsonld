@@ -25,7 +25,12 @@
           "value": "1435-5949",
           "url": "https://portal.issn.org/resource/ISSN/1435-5949"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/journals/j_geogr_syst/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

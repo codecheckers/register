@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECK Certificate 2023-003</title>
+<title>CODECHECK Certificate 2023-003 - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -82,6 +82,11 @@ Overall, the paper is fully reproducible.">
   "@id": "https://codecheck.org.uk/register/certs/2023-003/",
   "name": "Reproducibility review of: Exploring MapSwipe as a Crowdsourcing Tool for (Rapid) Damage Assessment: The Case of the 2021 Haiti Earthquake",
   "url": "https://codecheck.org.uk/register/certs/2023-003/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2023-003/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -116,7 +121,18 @@ Overall, the paper is fully reproducible.">
         "name": "Alexander Zipf"
       }
     ],
-    "abstract": "<jats:p>Abstract. Fast and reliable geographic information is vital in disaster management. In the late 2000s, crowdsourcing emerged as a powerful method to provide this information. Base mapping through crowdsourcing is already well-established in relief workflows. However, crowdsourced post-disaster damage assessment is researched but not yet institutionalized. Based on MapSwipe, an established mobile application for crowdsourced base mapping, a damage assessment approach was developed and tested for a case study after the 2021 Haiti earthquake. First, MapSwipe’s damage mapping results are assessed for quality by using a reference dataset in regard to different aggregation methods. Then, the MapSwipe data was compared to an already established rapid damage assessment method by the Copernicus Emergency Management Service (CEMS). Crowdsourced building damage mapping achieved a maximum F1-score of 0.63 in comparison to the reference data set. MapSwipe and CEMS data showed only slight agreement with Cohen’s Kappa values reaching a maximum of 0.16. The results highlight the potential of crowdsourcing damage assessment as well as the importance for a scientific evaluation of the quality of CEMS data. Next steps for further integrating the presented workflow into MapSwipe are discussed. \n                    <\/jats:p>",
+    "abstract": "Abstract. Fast and reliable geographic information is vital in disaster management. In the late 2000s, crowdsourcing emerged as a powerful method to provide this information. Base mapping through crowdsourcing is already well-established in relief workflows. However, crowdsourced post-disaster damage assessment is researched but not yet institutionalized. Based on MapSwipe, an established mobile application for crowdsourced base mapping, a damage assessment approach was developed and tested for a case study after the 2021 Haiti earthquake. First, MapSwipe’s damage mapping results are assessed for quality by using a reference dataset in regard to different aggregation methods. Then, the MapSwipe data was compared to an already established rapid damage assessment method by the Copernicus Emergency Management Service (CEMS). Crowdsourced building damage mapping achieved a maximum F1-score of 0.63 in comparison to the reference data set. MapSwipe and CEMS data showed only slight agreement with Cohen’s Kappa values reaching a maximum of 0.16. The results highlight the potential of crowdsourcing damage assessment as well as the importance for a scientific evaluation of the quality of CEMS data. Next steps for further integrating the presented workflow into MapSwipe are discussed.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.5194/agile-giss-4-5-2023",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.5194/agile-giss-4-5-2023",
     "sameAs": ["https://doi.org/10.5194/agile-giss-4-5-2023", "https://openalex.org/W4379796913", "https://www.wikidata.org/entity/Q141269423"]
   },
@@ -265,9 +281,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -314,18 +330,23 @@ Previous
 Next
 </h4>
 </button>
+<a href="https://doi.org/10.17605/osf.io/m5bhk" class="btn btn-codecheck mx-2" id="view-cert-btn" title="View full published certificate document" target="_blank" rel="noopener">
+<h4>
+View certificate
+</h4>
+</a>
 </div>
 <!-- Cert image -->
 <img class="card-img-top mb-3" src="cert_1.png" id="image-slider">
 </div>
 </div>
 </div>
-<!-- Right Side Content (Paper details + CODECHECK details) -->
+<!-- Right Side Content (Work details + CODECHECK details) -->
 <div class="col-md-6 d-flex flex-column">
 <div class="card mb-3 flex-grow-1">
 <div class="card-header pt-4">
 <h2 class="card-title cert-card-title">
-Paper details
+Work details
 </h2>
 </div>
 <div class="card-body d-flex flex-column">
@@ -345,16 +366,19 @@ Sabrina Marx, Alexander Zipf
 <!-- Abstract section -->
 <div id="abstract-section" class="text-container">
 <p>
-<strong>Abstract</strong>: <i>Obtained from <a
-href="https://www.crossref.org">CrossRef</a></i>
+<strong>Abstract</strong>: <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
-<jats:p>Abstract. Fast and reliable geographic information is vital in
-disaster management. In the late 2000s, crowdsourcing emerged as a
-powerful method to provide this information. Base mapping through
-crowdsourcing is already well-established in relief workflows. However,
-crowdsourced post-disaster damage assessment is researched but not yet
+Abstract. Fast and reliable geographic information is vital in disaster
+management. In the late 2000s, crowdsourcing emerged as a powerful
+method to provide this information. Base mapping through crowdsourcing
+is already well-established in relief workflows. However, crowdsourced
+post-disaster damage assessment is researched but not yet
 institutionalized. Based on MapSwipe, an established mobile application
 for crowdsourced base mapping, a damage assessment approach was
 developed and tested for a case study after the 2021 Haiti earthquake.
@@ -368,7 +392,7 @@ showed only slight agreement with Cohen’s Kappa values reaching a
 maximum of 0.16. The results highlight the potential of crowdsourcing
 damage assessment as well as the importance for a scientific evaluation
 of the quality of CEMS data. Next steps for further integrating the
-presented workflow into MapSwipe are discussed. </jats:p>
+presented workflow into MapSwipe are discussed.
 </p>
 </div>
 </div>
@@ -376,8 +400,8 @@ presented workflow into MapSwipe are discussed. </jats:p>
 <strong>Work publication date</strong>: 2023-06-06
 </p>
 <p class="mt-3">
-<strong>OpenAlex</strong>:
-<a href="https://openalex.org/W4379796913">https://openalex.org/W4379796913</a>
+<a href="../../works/10.5194/agile-giss-4-5-2023/" class="btn btn-outline-secondary" id="work-page-btn" title="All details of the work, and every check of it">All
+details</a>
 </p>
 </div>
 </div>
@@ -409,7 +433,7 @@ href="https://doi.org/10.17605/osf.io/m5bhk"
 class="uri">https://doi.org/10.17605/osf.io/m5bhk</a>
 </p>
 <p>
-<strong>Certificate on Wikidata</strong>: <a
+<strong>Wikidata</strong>: <a
 href="https://www.wikidata.org/wiki/Q141269569">Q141269569</a>
 </p>
 <p>
@@ -517,16 +541,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

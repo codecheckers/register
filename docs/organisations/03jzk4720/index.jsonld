@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Linz, Austria"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/03jzk4720/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

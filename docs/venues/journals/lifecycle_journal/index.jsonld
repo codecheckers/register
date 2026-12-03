@@ -19,7 +19,12 @@
           "value": "3069-2229",
           "url": "https://portal.issn.org/resource/ISSN/3069-2229"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/journals/lifecycle_journal/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

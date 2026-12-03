@@ -4,7 +4,12 @@
     {
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-3127-8841",
-      "name": "Tworit K. Dash"
+      "name": "Tworit K. Dash",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-3127-8841/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     }
   ]
 }

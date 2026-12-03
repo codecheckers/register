@@ -58,7 +58,12 @@
           "name": "Tom Niers",
           "@id": "https://orcid.org/0000-0002-5746-8590"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5311/josis.2026.32.591/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

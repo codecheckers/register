@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-0419-7002",
       "name": "Alvaro Lau Sarmiento",
-      "sameAs": "https://www.wikidata.org/entity/Q59554899"
+      "sameAs": "https://www.wikidata.org/entity/Q59554899",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-0419-7002/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

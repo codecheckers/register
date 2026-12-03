@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Zurich, Switzerland"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/05a28rw58/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

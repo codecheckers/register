@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Aalborg, Denmark"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/04m5j1k67/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

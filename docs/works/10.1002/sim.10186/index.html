@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECKs of Evaluating individualized treatment effect predictions: A model-based perspective on discrimination and calibration assessment</title>
+<title>CODECHECKs of Evaluating individualized treatment effect predictions: A model-based perspective on discrimination and calibration assessment - CODECHECK Register</title>
 
 <script src="../../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,11 +33,11 @@
 
 <link rel="stylesheet" href="../../../assets/codecheck-register.css">
 
-<meta property="og:title" content="CODECHECK Register">
+<meta property="og:title" content="CODECHECKs of Evaluating individualized treatment effect predictions: A model-based perspective on discrimination and calibration assessment">
 <meta name="author" content="Stephen Eglen &amp; Daniel Nüst">
 <meta name="generator" content="codecheck">
 
-<meta property="og:url" content="https://codecheck.org.uk/register/">
+<meta property="og:url" content="https://codecheck.org.uk/register/works/10.1002/sim.10186/">
 <meta property="og:site_name" content="CODECHECK Register">
 <meta property="og:description" content="CODECHECK is a process for independent execution of computations underlying scholarly research articles.">
 <meta property="og:type" content="website">
@@ -57,7 +57,7 @@
 <link rel="describedby" href="https://www.wikidata.org/wiki/Special:EntityData/Q141269447.json" type="application/json">
 <link rel="alternate" href="register.json" type="application/json">
 <link rel="alternate" href="register.md" type="text/markdown">
-<link rel="license" href="https://opendatacommons.org/licenses/by/1-0/">
+<link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
 
 <!-- Schema.org metadata for CODECHECK certificate -->
 <script type="application/ld+json">{
@@ -90,7 +90,12 @@
           "name": "Thomas P A Debray",
           "@id": "https://orcid.org/0000-0002-1790-2719"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1002/sim.10186/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",
@@ -230,9 +235,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../../works/index.html" class="nav-link active" title="Browse checked papers">Works</a>
-      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../../works/index.html" class="nav-link active" title="Browse checked works">Works</a>
+      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -259,6 +264,7 @@ discrimination and calibration assessment</h1>
 
 
 <div class="venue-metadata">
+<div class="work-metadata-columns">
 <div class="venue-metadata-text">
 <ul class="venue-metadata-list">
 <li>
@@ -268,8 +274,7 @@ discrimination and calibration assessment</h1>
 title="Type from the DOI&#39;s Crossref record">Journal article</span>
 </li>
 <li>
-<span class="venue-metadata-label">Work publication date:</span>
-2024-08-01
+<span class="venue-metadata-label">Publication:</span> 2024-08-01
 </li>
 <li>
 <span class="venue-metadata-label">OpenAlex:</span>
@@ -293,6 +298,44 @@ title="Type from the DOI&#39;s Crossref record">Journal article</span>
 <span class="venue-metadata-label">Checked:</span> 1 time on 2024-12-16
 </li>
 </ul>
+</div>
+<div id="work-abstract" class="work-abstract">
+<p>
+<span class="venue-metadata-label">Abstract:</span> <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC
+4.0</a></i>
+</p>
+<div class="text-box work-abstract-text">
+In recent years, there has been a growing interest in the prediction of
+individualized treatment effects. While there is a rapidly growing
+literature on the development of such models, there is little literature
+on the evaluation of their performance. In this paper, we aim to
+facilitate the validation of prediction models for individualized
+treatment effects. The estimands of interest are defined based on the
+potential outcomes framework, which facilitates a comparison of existing
+and novel measures. In particular, we examine existing measures of
+discrimination for benefit (variations of the c‐for‐benefit), and
+propose model‐based extensions to the treatment effect setting for
+discrimination and calibration metrics that have a strong basis in
+outcome risk prediction. The main focus is on randomized trial data with
+binary endpoints and on models that provide individualized treatment
+effect predictions and potential outcome predictions. We use simulated
+data to provide insight into the characteristics of the examined
+discrimination and calibration statistics under consideration, and
+further illustrate all methods in a trial of acute ischemic stroke
+treatment. The results show that the proposed model‐based statistics had
+the best characteristics in terms of bias and accuracy. While resampling
+methods adjusted for the optimism of performance estimates in the
+development data, they had a high variance across replications that
+limited their accuracy. Therefore, individualized treatment effect
+models are best validated in independent data. To aid implementation, a
+software implementation of the proposed methods was made available in R
+.
+</div>
+</div>
 </div>
 </div>
 <table>
@@ -341,16 +384,12 @@ href="../../../venues/institutions">Institution</a></td>
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

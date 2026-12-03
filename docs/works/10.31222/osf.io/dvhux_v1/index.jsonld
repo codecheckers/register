@@ -83,7 +83,12 @@
           "name": "Mariska Leeflang",
           "@id": "https://orcid.org/0000-0001-5960-0471"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.31222/osf.io/dvhux_v1/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

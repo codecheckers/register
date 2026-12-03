@@ -18,7 +18,7 @@ hashtags:
 
 
 
-|Certificate |Report                          |Work                                                                                                                                               |Check date |
+|Certificate |Report                          |Work title                                                                                                                                         |Check date |
 |:--------|:------------|:-------------------------------------------------------|:---------------|
 |[2020-002](../../../certs/2020-002/)|[doi.org/10.5281/zenodo.3750741](http://doi.org/10.5281/zenodo.3750741)|[The principal components of natural images](https://doi.org/10.1088/0954-898X_3_1_008)                                                            |2020-04-13 |
 |[2020-003](../../../certs/2020-003/)|[doi.org/10.5281/zenodo.3741797](https://doi.org/10.5281/zenodo.3741797)|[Neural networks and physical systems with emergent collective computational abilities](https://doi.org/10.1073/pnas.79.8.2554)                    |2020-04-06 |

@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Oxford, United Kingdom"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/052gg0110/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

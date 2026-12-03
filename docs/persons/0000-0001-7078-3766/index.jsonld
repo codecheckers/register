@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-7078-3766",
       "name": "Barbara Hofer",
-      "sameAs": "https://github.com/hoferb"
+      "sameAs": "https://github.com/hoferb",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-7078-3766/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -37,7 +37,12 @@
           "name": "Sven Lautenbach",
           "@id": "https://orcid.org/0000-0003-1825-9996"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-6-4-2025/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

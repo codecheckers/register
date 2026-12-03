@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-3208-3440",
       "name": "Niket Agrawal",
-      "sameAs": "https://github.com/niketagrawal"
+      "sameAs": "https://github.com/niketagrawal",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-3208-3440/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

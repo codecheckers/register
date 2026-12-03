@@ -1,6 +1,6 @@
 {
   "source": "https://codecheck.org.uk/register/persons/0000-0002-4314-8107/register.json",
-  "cert_count": 4,
+  "cert_count": 3,
   "person": {
     "name": "Sophie Teichmann",
     "orcid": "0000-0002-4314-8107",
@@ -10,12 +10,12 @@
     "fields": [],
     "languages": [],
     "works_authored": 0,
-    "checks_conducted": 4,
+    "checks_conducted": 3,
     "venues": [
       {
         "name": "AGILEGIS",
         "type": "conference",
-        "cert_count": 4
+        "cert_count": 3
       }
     ]
   },
@@ -28,18 +28,18 @@
       "conference": 2
     },
     "2026": {
-      "conference": 2
+      "conference": 1
     }
   },
   "checks_per_year": {
     "2025": 2,
-    "2026": 2
+    "2026": 1
   },
   "checks_cumulative": {
     "2025": 2,
-    "2026": 4
+    "2026": 3
   },
-  "interval_n": 4,
+  "interval_n": 3,
   "interval_excluded": 0,
   "interval_points": [
     {
@@ -53,14 +53,10 @@
     {
       "id": "2026-006",
       "days": -83
-    },
-    {
-      "id": "2026-012",
-      "days": -61
     }
   ],
   "interval_buckets": {
-    "Before publication": 2,
+    "Before publication": 1,
     "0-1mo": 2,
     "1-3mo": 0,
     "3-6mo": 0,
@@ -70,8 +66,8 @@
     "5y+": 0
   },
   "interval_summary": {
-    "pct_before_publication": 50,
-    "pct_within_6mo": 50,
+    "pct_before_publication": 33,
+    "pct_within_6mo": 67,
     "max_years": 0
   },
   "venues_per_year": {
@@ -96,7 +92,7 @@
       "osf": 2
     },
     "2026": {
-      "osf": 2
+      "osf": 1
     }
   },
   "platform_cumulative": {
@@ -104,7 +100,7 @@
       "osf": 2
     },
     "2026": {
-      "osf": 4
+      "osf": 3
     }
   },
   "venues_detail": [
@@ -113,7 +109,7 @@
       "longname": "AGILE Conference on Geographic Information Science",
       "year_range": "2025-2026",
       "label": "conference",
-      "cert_count": 4,
+      "cert_count": 3,
       "page_type": "conference",
       "page_type_plural": "conferences",
       "page_slug": "AGILEGIS",
@@ -127,7 +123,7 @@
     {
       "name": "AGILE (Association of Geographic Information Laboratories in Europe)",
       "venue_count": 1,
-      "cert_count": 4
+      "cert_count": 3
     }
   ]
 }

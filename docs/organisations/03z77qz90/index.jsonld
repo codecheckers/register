@@ -10,18 +10,9 @@
     "@type": "Place",
     "address": "Tartu, Estonia"
   },
-  "subjectOf": [
-    {
-      "@type": "Review",
-      "@id": "https://codecheck.org.uk/register/certs/2026-009/",
-      "name": "CODECHECK Certificate 2026-009",
-      "url": "https://codecheck.org.uk/register/certs/2026-009/"
-    },
-    {
-      "@type": "Review",
-      "@id": "https://codecheck.org.uk/register/certs/2026-013/",
-      "name": "CODECHECK Certificate 2026-013",
-      "url": "https://codecheck.org.uk/register/certs/2026-013/"
-    }
-  ]
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/03z77qz90/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  }
 }

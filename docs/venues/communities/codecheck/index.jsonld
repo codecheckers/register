@@ -11,6 +11,11 @@
       "logo": {
         "@type": "ImageObject",
         "url": "https://codecheck.org.uk/img/codecheck_logo.svg"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/communities/codecheck/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
       }
     },
     {

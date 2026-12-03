@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-8941-4677",
       "name": "DelaPaz-Ruíz, Néstor",
       "sameAs": "https://github.com/delapazruiz",
-      "knowsAbout": ["geospatial", "models", "water & health", "R", "Netlogo"]
+      "knowsAbout": ["geospatial", "models", "water & health", "R", "Netlogo"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-8941-4677/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

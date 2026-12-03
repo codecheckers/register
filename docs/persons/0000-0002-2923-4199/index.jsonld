@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-2923-4199",
       "name": "Amanda Henry",
-      "sameAs": "https://www.wikidata.org/entity/Q42306018"
+      "sameAs": "https://www.wikidata.org/entity/Q42306018",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-2923-4199/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

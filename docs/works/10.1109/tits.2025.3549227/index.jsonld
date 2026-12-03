@@ -23,7 +23,12 @@
           "name": "Azita Dabiri",
           "@id": "https://orcid.org/0000-0002-4051-4896"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1109/tits.2025.3549227/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

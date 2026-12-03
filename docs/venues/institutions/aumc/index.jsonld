@@ -18,7 +18,12 @@
           "value": "05grdyy37",
           "url": "https://ror.org/05grdyy37"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/institutions/aumc/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

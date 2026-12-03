@@ -26,7 +26,13 @@
     "reference": "https://doi.org/10.17605/OSF.IO/E2K73",
     "abstract": {
       "text": "This project is based on the landscape character assessment of Nigeria, using machine learning and open-access geospatial dataset.",
-      "source": "OpenAlex"
+      "format": "text",
+      "source": "OpenAlex",
+      "license": {
+        "name": "CC BY",
+        "url": "https://openalex.org/licenses/cc-by"
+      },
+      "record_url": "https://openalex.org/W6943834942"
     },
     "openalex": "https://openalex.org/W6943834942",
     "wikidata": "Q141269440"

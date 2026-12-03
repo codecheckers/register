@@ -5,7 +5,12 @@
       "@type": "Organization",
       "name": "CODECHECK NL",
       "@id": "https://codecheck.org.uk/register/venues/communities/codecheck_nl/",
-      "url": "https://codecheck.org.uk/register/venues/communities/codecheck_nl/"
+      "url": "https://codecheck.org.uk/register/venues/communities/codecheck_nl/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/communities/codecheck_nl/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

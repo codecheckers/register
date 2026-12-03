@@ -4,7 +4,12 @@
     {
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-9313-6414",
-      "name": "Maguelonne Teisseire"
+      "name": "Maguelonne Teisseire",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-9313-6414/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",
@@ -23,15 +28,6 @@
         "@id": "https://orcid.org/0000-0001-9313-6414"
       },
       "name": "GeoXTag: Relative Spatial Information Extraction and Tagging of Unstructured Text"
-    },
-    {
-      "@type": "ScholarlyArticle",
-      "@id": "https://doi.org/10.5194/agile-giss-7-16-2026",
-      "url": "https://doi.org/10.5194/agile-giss-7-16-2026",
-      "author": {
-        "@id": "https://orcid.org/0000-0001-9313-6414"
-      },
-      "name": "Spatio-Temporal Knowledge Graph from Unstructured Texts: A Multi-Scale Approach for Food Security Monitoring"
     }
   ]
 }

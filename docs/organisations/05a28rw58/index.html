@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>ETH Zurich</title>
+<title>ETH Zurich - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,11 +33,11 @@
 
 <link rel="stylesheet" href="../../assets/codecheck-register.css">
 
-<meta property="og:title" content="CODECHECK Register">
+<meta property="og:title" content="ETH Zurich">
 <meta name="author" content="Stephen Eglen &amp; Daniel Nüst">
 <meta name="generator" content="codecheck">
 
-<meta property="og:url" content="https://codecheck.org.uk/register/">
+<meta property="og:url" content="https://codecheck.org.uk/register/organisations/05a28rw58/">
 <meta property="og:site_name" content="CODECHECK Register">
 <meta property="og:description" content="CODECHECK is a process for independent execution of computations underlying scholarly research articles.">
 <meta property="og:type" content="website">
@@ -51,7 +51,7 @@
 <link rel="describedby" href="index.jsonld" type="application/ld+json">
 <link rel="alternate" href="register.json" type="application/json">
 <link rel="alternate" href="stats.json" type="application/json">
-<link rel="license" href="https://opendatacommons.org/licenses/by/1-0/">
+<link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
 
 <!-- Schema.org metadata for CODECHECK certificate -->
 <script type="application/ld+json">{
@@ -65,6 +65,11 @@
   "location": {
     "@type": "Place",
     "address": "Zurich, Switzerland"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/05a28rw58/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }</script>
 
@@ -193,9 +198,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link active" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link active" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -291,18 +296,20 @@ de Zurich
 </div>
 <div id="works-authored-3" class="section level2">
 <h2>Works authored (3)</h2>
-<table style="width:99%;">
+<table>
 <colgroup>
-<col width="16%" />
-<col width="64%" />
-<col width="7%" />
-<col width="5%" />
 <col width="6%" />
+<col width="15%" />
+<col width="60%" />
+<col width="7%" />
+<col width="4%" />
+<col width="5%" />
 </colgroup>
 <thead>
 <tr class="header">
+<th align="left" data-sort="string">Certificate</th>
 <th align="left" class="low-priority">Report</th>
-<th align="left">Work</th>
+<th align="left">Work title</th>
 <th align="left" data-sort="string">Person</th>
 <th align="left" data-sort="string">Venue</th>
 <th align="left" data-sort="string">Check date</th>
@@ -310,6 +317,7 @@ de Zurich
 </thead>
 <tbody>
 <tr class="odd">
+<td align="left"><a href="../../certs/2025-010/">2025-010</a></td>
 <td align="left" class="low-priority"><a
 href="https://doi.org/10.17605/OSF.IO/fxkws">doi.org/10.17605/OSF.IO/fxkws</a></td>
 <td align="left"><a
@@ -323,6 +331,7 @@ href="../../venues/conferences/agilegis">AGILEGIS</a></td>
 <td align="left">2025-03-23</td>
 </tr>
 <tr class="even">
+<td align="left"><a href="../../certs/2025-011/">2025-011</a></td>
 <td align="left" class="low-priority"><a
 href="https://doi.org/10.17605/OSF.IO/GT5BW">doi.org/10.17605/OSF.IO/GT5BW</a></td>
 <td align="left"><a
@@ -335,6 +344,7 @@ href="../../venues/conferences/agilegis">AGILEGIS</a></td>
 <td align="left">2025-06-12</td>
 </tr>
 <tr class="odd">
+<td align="left"><a href="../../certs/2025-011/">2025-011</a></td>
 <td align="left" class="low-priority"><a
 href="https://doi.org/10.17605/OSF.IO/GT5BW">doi.org/10.17605/OSF.IO/GT5BW</a></td>
 <td align="left"><a
@@ -355,7 +365,7 @@ href="../../venues/conferences/agilegis">AGILEGIS</a></td>
 <em>No checks conducted yet.</em>
 <p class="page-note">
 <strong>Best effort data.</strong> Affiliations come from public ORCID
-profiles, matched against the publication date of the paper or the date
+profiles, matched against the publication date of the work or the date
 of the check. People without a ROR-identified affiliation on record are
 not listed here.
 </p>
@@ -370,16 +380,12 @@ not listed here.
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

@@ -19,7 +19,12 @@
           "value": "2047-217X",
           "url": "https://portal.issn.org/resource/ISSN/2047-217X"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/journals/gigascience/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

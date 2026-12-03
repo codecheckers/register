@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Stanford, United States"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/00f54p054/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

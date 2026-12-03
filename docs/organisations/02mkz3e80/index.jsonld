@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Erlangen, Germany"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/02mkz3e80/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

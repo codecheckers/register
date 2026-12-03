@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-0369-7099",
       "name": "Margarita Kokla",
-      "sameAs": "https://www.wikidata.org/entity/Q126486608"
+      "sameAs": "https://www.wikidata.org/entity/Q126486608",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-0369-7099/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

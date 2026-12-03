@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-6459-0682",
       "name": "Claus Brenner",
-      "sameAs": "https://www.wikidata.org/entity/Q102675225"
+      "sameAs": "https://www.wikidata.org/entity/Q102675225",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-6459-0682/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

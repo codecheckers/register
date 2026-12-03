@@ -23,7 +23,12 @@
           "name": "Caspar Kleiner",
           "@id": "https://orcid.org/0009-0004-8810-6770"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-7-27-2026/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

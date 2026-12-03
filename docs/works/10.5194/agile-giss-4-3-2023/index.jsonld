@@ -38,7 +38,12 @@
           "name": "Cyril de Runz",
           "@id": "https://orcid.org/0000-0002-5951-6859"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-4-3-2023/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

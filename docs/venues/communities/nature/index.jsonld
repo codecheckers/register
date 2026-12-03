@@ -15,7 +15,12 @@
           "value": "Q180445",
           "url": "https://www.wikidata.org/wiki/Q180445"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/communities/nature/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

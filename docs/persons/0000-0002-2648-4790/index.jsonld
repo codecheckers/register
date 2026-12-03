@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-2648-4790",
       "name": "Marcel Stimberg",
       "sameAs": ["https://github.com/mstimberg", "https://www.wikidata.org/entity/Q46033665", "https://neuromatch.social/@mstimberg"],
-      "knowsAbout": ["computational neuroscience", "neuroinformatics", "Python (expert)", "C/C++/CUDA (intermediate)", "R (basic)"]
+      "knowsAbout": ["computational neuroscience", "neuroinformatics", "Python (expert)", "C/C++/CUDA (intermediate)", "R (basic)"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-2648-4790/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2020-025/",
   "name": "CODECHECK Certificate 2020-025",
   "url": "https://codecheck.org.uk/register/certs/2020-025/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2020-025/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",

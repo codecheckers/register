@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-2432-1880",
       "name": "Franz Welscher",
-      "sameAs": "https://github.com/Holz1GST"
+      "sameAs": "https://github.com/Holz1GST",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-2432-1880/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

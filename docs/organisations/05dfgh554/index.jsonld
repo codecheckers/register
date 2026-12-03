@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "De Bilt, The Netherlands"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/05dfgh554/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

@@ -26,7 +26,12 @@
           "@type": "Person",
           "name": "Yijian Zeng"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.17605/osf.io/e2k73/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

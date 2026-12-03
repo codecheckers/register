@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-6951-8022",
       "name": "Martin Werner",
-      "sameAs": "https://www.wikidata.org/entity/Q130314361"
+      "sameAs": "https://www.wikidata.org/entity/Q130314361",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-6951-8022/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

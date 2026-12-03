@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-8936-0365",
       "name": "Eduard Klapwijk",
       "sameAs": ["https://github.com/eduardklap", "https://www.wikidata.org/entity/Q57449034"],
-      "knowsAbout": ["cognitive neuroscience", "psychology", "R (advanced)", "Python (basic)"]
+      "knowsAbout": ["cognitive neuroscience", "psychology", "R (advanced)", "Python (basic)"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-8936-0365/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -19,7 +19,12 @@
           "value": "Q141254549",
           "url": "https://www.wikidata.org/wiki/Q141254549"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/institutions/tu_delft_dcc/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

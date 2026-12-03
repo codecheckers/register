@@ -26,7 +26,12 @@
           "name": "Matthijs van Leeuwen",
           "@id": "https://orcid.org/0000-0002-0510-3549"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.31234/osf.io/mqg86/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

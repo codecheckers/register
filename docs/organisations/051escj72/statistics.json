@@ -1,6 +1,6 @@
 {
   "source": "https://codecheck.org.uk/register/organisations/051escj72/register.json",
-  "cert_count": 2,
+  "cert_count": 1,
   "venue_count": 1,
   "venues_per_type": {
     "conference": 1
@@ -8,33 +8,24 @@
   "checks_per_type_per_year": {
     "2022": {
       "conference": 1
-    },
-    "2026": {
-      "conference": 1
     }
   },
   "checks_per_year": {
-    "2022": 1,
-    "2026": 1
+    "2022": 1
   },
   "checks_cumulative": {
-    "2022": 1,
-    "2026": 2
+    "2022": 1
   },
-  "interval_n": 2,
+  "interval_n": 1,
   "interval_excluded": 0,
   "interval_points": [
     {
       "id": "2022-013",
       "days": 29
-    },
-    {
-      "id": "2026-012",
-      "days": -61
     }
   ],
   "interval_buckets": {
-    "Before publication": 1,
+    "Before publication": 0,
     "0-1mo": 1,
     "1-3mo": 0,
     "3-6mo": 0,
@@ -44,50 +35,40 @@
     "5y+": 0
   },
   "interval_summary": {
-    "pct_before_publication": 50,
-    "pct_within_6mo": 50,
+    "pct_before_publication": 0,
+    "pct_within_6mo": 100,
     "max_years": 0
   },
   "venues_per_year": {
-    "2022": 1,
-    "2026": 1
+    "2022": 1
   },
   "venues_cumulative": {
-    "2022": 1,
-    "2026": 1
+    "2022": 1
   },
-  "codechecker_count": 2,
+  "codechecker_count": 1,
   "codecheckers_per_year": {
-    "2022": 1,
-    "2026": 1
+    "2022": 1
   },
   "codecheckers_cumulative": {
-    "2022": 1,
-    "2026": 2
+    "2022": 1
   },
   "platform_per_year": {
     "2022": {
-      "osf": 1
-    },
-    "2026": {
       "osf": 1
     }
   },
   "platform_cumulative": {
     "2022": {
       "osf": 1
-    },
-    "2026": {
-      "osf": 2
     }
   },
   "venues_detail": [
     {
       "name": "AGILEGIS",
       "longname": "AGILE Conference on Geographic Information Science",
-      "year_range": "2022-2026",
+      "year_range": "2022",
       "label": "conference",
-      "cert_count": 2,
+      "cert_count": 1,
       "page_type": "conference",
       "page_type_plural": "conferences",
       "page_slug": "AGILEGIS",
@@ -101,7 +82,7 @@
     {
       "name": "AGILE (Association of Geographic Information Laboratories in Europe)",
       "venue_count": 1,
-      "cert_count": 2
+      "cert_count": 1
     }
   ]
 }

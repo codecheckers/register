@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Camerino, Italy"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/0005w8d69/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

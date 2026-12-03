@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-8904-8315",
       "name": "H. E. Smithson",
-      "sameAs": "https://www.wikidata.org/entity/Q50955629"
+      "sameAs": "https://www.wikidata.org/entity/Q50955629",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-8904-8315/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

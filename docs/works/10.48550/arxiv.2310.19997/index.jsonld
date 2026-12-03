@@ -18,7 +18,12 @@
           "name": "Anahita Jamshidnejad",
           "@id": "https://orcid.org/0000-0001-9151-2607"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.48550/arxiv.2310.19997/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

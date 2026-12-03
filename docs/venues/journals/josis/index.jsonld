@@ -19,7 +19,12 @@
           "value": "1948-660X",
           "url": "https://portal.issn.org/resource/ISSN/1948-660X"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/journals/josis/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

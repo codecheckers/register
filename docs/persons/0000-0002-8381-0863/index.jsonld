@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-8381-0863",
       "name": "Katharina Henggeler",
-      "sameAs": "https://www.wikidata.org/entity/Q127868083"
+      "sameAs": "https://www.wikidata.org/entity/Q127868083",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-8381-0863/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

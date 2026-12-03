@@ -13,7 +13,12 @@
           "name": "Inga Schlegel",
           "@id": "https://orcid.org/0000-0003-1468-4944"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-2-12-2021/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -25,7 +25,12 @@
           "value": "1095-9238",
           "url": "https://portal.issn.org/resource/ISSN/1095-9238"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/journals/j_archaeol_sci/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

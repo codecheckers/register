@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-2840-7561",
       "name": "Andrea Polini",
-      "sameAs": "https://www.wikidata.org/entity/Q122958130"
+      "sameAs": "https://www.wikidata.org/entity/Q122958130",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-2840-7561/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

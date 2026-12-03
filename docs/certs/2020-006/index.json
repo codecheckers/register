@@ -16,7 +16,9 @@
     "reference": "https://doi.org/10.5281/zenodo.1003214",
     "abstract": {
       "text": "A Generalized Linear Integrate-and-Fire Neural Model Produces Diverse Spiking Behaviors, ReScience 3(7), 2017",
-      "source": "OpenAlex"
+      "format": "text",
+      "source": "OpenAlex",
+      "record_url": "https://openalex.org/W3210493981"
     },
     "openalex": "https://openalex.org/W3210493981",
     "wikidata": "Q141269330"

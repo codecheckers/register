@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-5431-2729",
       "name": "Babak Naimi",
-      "sameAs": "https://www.wikidata.org/entity/Q57303479"
+      "sameAs": "https://www.wikidata.org/entity/Q57303479",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-5431-2729/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

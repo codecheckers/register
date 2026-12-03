@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2024-016/",
   "name": "CODECHECK of Integrating agent-based disease, mobility, and wastewater models",
   "url": "https://codecheck.org.uk/register/certs/2024-016/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2024-016/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",

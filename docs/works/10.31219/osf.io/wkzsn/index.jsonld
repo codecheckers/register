@@ -21,7 +21,12 @@
           "@type": "Person",
           "name": "Lydia Krabbendam"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.31219/osf.io/wkzsn/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

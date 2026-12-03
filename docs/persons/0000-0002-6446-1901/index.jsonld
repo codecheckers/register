@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-6446-1901",
       "name": "Lukas Röseler",
       "sameAs": ["https://github.com/LukasRoeseler", "https://www.wikidata.org/entity/Q137056329", "https://nerdculture.de/@aufdroeseler"],
-      "knowsAbout": ["psychology", "marketing", "economics", "meta-science", "R"]
+      "knowsAbout": ["psychology", "marketing", "economics", "meta-science", "R"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-6446-1901/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

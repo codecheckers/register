@@ -28,7 +28,12 @@
           "name": "Martin Werner",
           "@id": "https://orcid.org/0000-0002-6951-8022"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-7-13-2026/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

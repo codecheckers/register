@@ -33,7 +33,12 @@
           "name": "Zurita-Milla, Raul",
           "@id": "https://orcid.org/0000-0002-1769-6310"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5281/zenodo.13734819/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

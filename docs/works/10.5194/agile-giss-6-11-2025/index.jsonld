@@ -18,7 +18,12 @@
           "name": "Ana Basiri",
           "@id": "https://orcid.org/0000-0002-2399-1797"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-6-11-2025/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

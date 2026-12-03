@@ -17,7 +17,12 @@
           "name": "Dan F. M. Goodman",
           "@id": "https://orcid.org/0000-0003-1007-6474"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5281/zenodo.1327348/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

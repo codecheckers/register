@@ -28,7 +28,12 @@
           "name": "Anthony T Papenfuss",
           "@id": "https://orcid.org/0000-0002-1102-8506"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.46471/gigabyte.70/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -20,7 +20,12 @@
           "@type": "Person",
           "name": "Leslie S. Smith"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1088/0954-898x_3_1_008/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

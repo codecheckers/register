@@ -29,5 +29,10 @@
       "name": "CODECHECK Certificate 2023-006",
       "url": "https://codecheck.org.uk/register/certs/2023-006/"
     }
-  ]
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/02kkvpp62/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  }
 }

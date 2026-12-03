@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-5154-7178",
       "name": "Inge Stegeman",
-      "sameAs": "https://www.wikidata.org/entity/Q89914436"
+      "sameAs": "https://www.wikidata.org/entity/Q89914436",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-5154-7178/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-0453-8743",
       "name": "Lorenz Hurni",
-      "sameAs": "https://www.wikidata.org/entity/Q105672983"
+      "sameAs": "https://www.wikidata.org/entity/Q105672983",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-0453-8743/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

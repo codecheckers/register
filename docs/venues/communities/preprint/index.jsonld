@@ -5,7 +5,12 @@
       "@type": "Organization",
       "name": "Preprint",
       "@id": "https://codecheck.org.uk/register/venues/communities/preprint/",
-      "url": "https://codecheck.org.uk/register/venues/communities/preprint/"
+      "url": "https://codecheck.org.uk/register/venues/communities/preprint/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/communities/preprint/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

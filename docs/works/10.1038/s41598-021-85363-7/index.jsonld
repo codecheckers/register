@@ -18,7 +18,12 @@
           "name": "Thomas Abeel",
           "@id": "https://orcid.org/0000-0002-7205-7431"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1038/s41598-021-85363-7/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

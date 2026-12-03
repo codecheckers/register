@@ -45,7 +45,7 @@
       "conference": 10
     },
     "2026": {
-      "conference": 14
+      "conference": 11
     }
   },
   "checks_per_year": {
@@ -55,7 +55,7 @@
     "2023": 10,
     "2024": 8,
     "2025": 10,
-    "2026": 14
+    "2026": 11
   },
   "checks_cumulative": {
     "2020": 6,
@@ -64,10 +64,10 @@
     "2023": 41,
     "2024": 49,
     "2025": 59,
-    "2026": 73
+    "2026": 70
   },
-  "interval_n": 73,
-  "interval_excluded": 0,
+  "interval_n": 70,
+  "interval_excluded": 3,
   "interval_points": [
     {
       "id": "2020-018",
@@ -326,24 +326,12 @@
       "days": -71
     },
     {
-      "id": "2026-009",
-      "days": -83
-    },
-    {
       "id": "2026-010",
       "days": -65
     },
     {
       "id": "2026-011",
       "days": -71
-    },
-    {
-      "id": "2026-012",
-      "days": -61
-    },
-    {
-      "id": "2026-013",
-      "days": -89
     },
     {
       "id": "2026-014",
@@ -363,7 +351,7 @@
     }
   ],
   "interval_buckets": {
-    "Before publication": 31,
+    "Before publication": 28,
     "0-1mo": 42,
     "1-3mo": 0,
     "3-6mo": 0,
@@ -373,8 +361,8 @@
     "5y+": 0
   },
   "interval_summary": {
-    "pct_before_publication": 42,
-    "pct_within_6mo": 58,
+    "pct_before_publication": 40,
+    "pct_within_6mo": 60,
     "max_years": 0
   },
   "venues_per_year": {
@@ -395,7 +383,7 @@
     "2025": 1,
     "2026": 1
   },
-  "codechecker_count": 21,
+  "codechecker_count": 20,
   "codecheckers_per_year": {
     "2020": 3,
     "2021": 6,
@@ -403,7 +391,7 @@
     "2023": 7,
     "2024": 4,
     "2025": 8,
-    "2026": 9
+    "2026": 8
   },
   "codecheckers_cumulative": {
     "2020": 3,
@@ -412,7 +400,7 @@
     "2023": 12,
     "2024": 12,
     "2025": 17,
-    "2026": 21
+    "2026": 20
   },
   "platform_per_year": {
     "2020": {
@@ -435,7 +423,7 @@
       "researchequals": 2
     },
     "2026": {
-      "osf": 13,
+      "osf": 10,
       "researchequals": 1
     }
   },
@@ -465,7 +453,7 @@
       "researchequals": 2
     },
     "2026": {
-      "osf": 70,
+      "osf": 67,
       "researchequals": 3
     }
   },
@@ -475,7 +463,7 @@
       "longname": "AGILE Conference on Geographic Information Science",
       "year_range": "2020-2026",
       "label": "conference",
-      "cert_count": 73,
+      "cert_count": 70,
       "page_type": "conference",
       "page_type_plural": "conferences",
       "page_slug": "AGILEGIS",
@@ -489,7 +477,7 @@
     {
       "name": "AGILE (Association of Geographic Information Laboratories in Europe)",
       "venue_count": 1,
-      "cert_count": 73
+      "cert_count": 70
     }
   ]
 }

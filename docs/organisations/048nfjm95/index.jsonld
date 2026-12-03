@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Maynooth, Ireland"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/048nfjm95/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

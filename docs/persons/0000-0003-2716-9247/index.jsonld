@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-2716-9247",
       "name": "Silvana Di Sabatino",
-      "sameAs": "https://www.wikidata.org/entity/Q61821812"
+      "sameAs": "https://www.wikidata.org/entity/Q61821812",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-2716-9247/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

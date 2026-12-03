@@ -43,7 +43,12 @@
           "name": "Javier Nogueras-Iso",
           "@id": "https://orcid.org/0000-0002-1279-0367"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-5-5-2024/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECK Certificate 2026-007</title>
+<title>CODECHECK Certificate 2026-007 - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -78,6 +78,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2026-007/",
   "name": "Reproducibility Review Of: Analysis Of The Spatial And Temporal Pattern Of COVID-19 Incidence Rate Across Germany",
   "url": "https://codecheck.org.uk/register/certs/2026-007/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2026-007/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -110,7 +115,18 @@
         "@id": "https://orcid.org/0000-0003-4916-9838"
       }
     ],
-    "abstract": "<jats:p>Abstract. The COVID-19 pandemic has caused severe public health issues at a global scale. However, effects were not spatially homogeneous. We analyzed how five selects socio-economic factors (votes for right-winged populist party, share of foreigners, share of highly qualified employees, long-term unemployment rate, share of incoming commuters) shaped the incidence rate in Germany over the pandemic phase. The analysis was performed at the level of the 400 districts. In addition, we analyzed how spatial autocorrelation changed during the course of the pandemic. As regression residuals were positively spatially autocorrelated we applied a spatial eigenvector approach to derive unbiased estimates for our regression coefficients. We also tested for interactions of the regression coefficients with the selected spatial eigenvectors. With the exception of the votes for the rightwinged populist party all predictors showed significant interactions with the eigenvectors. The resulting spatially varying regression coefficients maps indicate that the relationship between incidence rate and the socioeconomic indicators might be less straight-forward than commonly assumed and seemed moderated by additional factors. The spatial clusters that emerged during the analysis provide a base for a more detailed analysis of the interplay of regional scale health politics and regional economic geography.  Reproducibility review available at: https://doi.org/10.17605/OSF.IO/DZURB<\/jats:p>",
+    "abstract": "Abstract. The COVID-19 pandemic has caused severe public health issues at a global scale. However, effects were not spatially homogeneous. We analyzed how five selects socio-economic factors (votes for right-winged populist party, share of foreigners, share of highly qualified employees, long-term unemployment rate, share of incoming commuters) shaped the incidence rate in Germany over the pandemic phase. The analysis was performed at the level of the 400 districts. In addition, we analyzed how spatial autocorrelation changed during the course of the pandemic. As regression residuals were positively spatially autocorrelated we applied a spatial eigenvector approach to derive unbiased estimates for our regression coefficients. We also tested for interactions of the regression coefficients with the selected spatial eigenvectors. With the exception of the votes for the rightwinged populist party all predictors showed significant interactions with the eigenvectors. The resulting spatially varying regression coefficients maps indicate that the relationship between incidence rate and the socioeconomic indicators might be less straight-forward than commonly assumed and seemed moderated by additional factors. The spatial clusters that emerged during the analysis provide a base for a more detailed analysis of the interplay of regional scale health politics and regional economic geography. Reproducibility review available at: https://doi.org/10.17605/OSF.IO/DZURB",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.5194/agile-giss-7-9-2026",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.5194/agile-giss-7-9-2026",
     "sameAs": ["https://doi.org/10.5194/agile-giss-7-9-2026", "https://openalex.org/W7164208595", "https://www.wikidata.org/entity/Q140232106"]
   },
@@ -259,9 +275,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -308,18 +324,23 @@ Previous
 Next
 </h4>
 </button>
+<a href="https://doi.org/10.17605/OSF.IO/DZURB" class="btn btn-codecheck mx-2" id="view-cert-btn" title="View full published certificate document" target="_blank" rel="noopener">
+<h4>
+View certificate
+</h4>
+</a>
 </div>
 <!-- Cert image -->
 <img class="card-img-top mb-3" src="cert_1.png" id="image-slider">
 </div>
 </div>
 </div>
-<!-- Right Side Content (Paper details + CODECHECK details) -->
+<!-- Right Side Content (Work details + CODECHECK details) -->
 <div class="col-md-6 d-flex flex-column">
 <div class="card mb-3 flex-grow-1">
 <div class="card-header pt-4">
 <h2 class="card-title cert-card-title">
-Paper details
+Work details
 </h2>
 </div>
 <div class="card-body d-flex flex-column">
@@ -342,35 +363,37 @@ href="../../persons/0000-0003-1825-9996/">Sven Lautenbach</a>
 <!-- Abstract section -->
 <div id="abstract-section" class="text-container">
 <p>
-<strong>Abstract</strong>: <i>Obtained from <a
-href="https://www.crossref.org">CrossRef</a></i>
+<strong>Abstract</strong>: <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
-<jats:p>Abstract. The COVID-19 pandemic has caused severe public health
-issues at a global scale. However, effects were not spatially
-homogeneous. We analyzed how five selects socio-economic factors (votes
-for right-winged populist party, share of foreigners, share of highly
-qualified employees, long-term unemployment rate, share of incoming
-commuters) shaped the incidence rate in Germany over the pandemic phase.
-The analysis was performed at the level of the 400 districts. In
-addition, we analyzed how spatial autocorrelation changed during the
-course of the pandemic. As regression residuals were positively
-spatially autocorrelated we applied a spatial eigenvector approach to
-derive unbiased estimates for our regression coefficients. We also
-tested for interactions of the regression coefficients with the selected
-spatial eigenvectors. With the exception of the votes for the
-rightwinged populist party all predictors showed significant
-interactions with the eigenvectors. The resulting spatially varying
-regression coefficients maps indicate that the relationship between
-incidence rate and the socioeconomic indicators might be less
-straight-forward than commonly assumed and seemed moderated by
-additional factors. The spatial clusters that emerged during the
-analysis provide a base for a more detailed analysis of the interplay of
-regional scale health politics and regional economic geography.
- Reproducibility review available at: <a
+Abstract. The COVID-19 pandemic has caused severe public health issues
+at a global scale. However, effects were not spatially homogeneous. We
+analyzed how five selects socio-economic factors (votes for right-winged
+populist party, share of foreigners, share of highly qualified
+employees, long-term unemployment rate, share of incoming commuters)
+shaped the incidence rate in Germany over the pandemic phase. The
+analysis was performed at the level of the 400 districts. In addition,
+we analyzed how spatial autocorrelation changed during the course of the
+pandemic. As regression residuals were positively spatially
+autocorrelated we applied a spatial eigenvector approach to derive
+unbiased estimates for our regression coefficients. We also tested for
+interactions of the regression coefficients with the selected spatial
+eigenvectors. With the exception of the votes for the rightwinged
+populist party all predictors showed significant interactions with the
+eigenvectors. The resulting spatially varying regression coefficients
+maps indicate that the relationship between incidence rate and the
+socioeconomic indicators might be less straight-forward than commonly
+assumed and seemed moderated by additional factors. The spatial clusters
+that emerged during the analysis provide a base for a more detailed
+analysis of the interplay of regional scale health politics and regional
+economic geography. Reproducibility review available at: <a
 href="https://doi.org/10.17605/OSF.IO/DZURB"
-class="uri">https://doi.org/10.17605/OSF.IO/DZURB</a></jats:p>
+class="uri">https://doi.org/10.17605/OSF.IO/DZURB</a>
 </p>
 </div>
 </div>
@@ -378,8 +401,8 @@ class="uri">https://doi.org/10.17605/OSF.IO/DZURB</a></jats:p>
 <strong>Work publication date</strong>: 2026-06-10
 </p>
 <p class="mt-3">
-<strong>OpenAlex</strong>:
-<a href="https://openalex.org/W7164208595">https://openalex.org/W7164208595</a>
+<a href="../../works/10.5194/agile-giss-7-9-2026/" class="btn btn-outline-secondary" id="work-page-btn" title="All details of the work, and every check of it">All
+details</a>
 </p>
 </div>
 </div>
@@ -412,7 +435,7 @@ href="https://doi.org/10.17605/OSF.IO/DZURB"
 class="uri">https://doi.org/10.17605/OSF.IO/DZURB</a>
 </p>
 <p>
-<strong>Certificate on Wikidata</strong>: <a
+<strong>Wikidata</strong>: <a
 href="https://www.wikidata.org/wiki/Q141269750">Q141269750</a>
 </p>
 <p>
@@ -515,16 +538,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

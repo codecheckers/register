@@ -28,7 +28,12 @@
           "name": "Maguelonne Teisseire",
           "@id": "https://orcid.org/0000-0001-9313-6414"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-2-2-2021/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0001-8250-4074",
       "name": "Bruno de Paula Kinoshita",
       "sameAs": "https://github.com/kinow",
-      "knowsAbout": ["workflows", "software engineering", "HPC", "earth sciences", "CWL", "Cylc", "ecFlow", "Autosubmit", "Java", "Python", "PHP", "Shell", "Prolog", "JavaScript", "C", "R"]
+      "knowsAbout": ["workflows", "software engineering", "HPC", "earth sciences", "CWL", "Cylc", "ecFlow", "Autosubmit", "Java", "Python", "PHP", "Shell", "Prolog", "JavaScript", "C", "R"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-8250-4074/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

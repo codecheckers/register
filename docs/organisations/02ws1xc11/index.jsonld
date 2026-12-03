@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Castellon, Spain"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/02ws1xc11/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

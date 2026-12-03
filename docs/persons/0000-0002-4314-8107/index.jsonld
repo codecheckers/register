@@ -4,7 +4,12 @@
     {
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-4314-8107",
-      "name": "Sophie Teichmann"
+      "name": "Sophie Teichmann",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-4314-8107/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",
@@ -35,16 +40,6 @@
         "@id": "https://orcid.org/0000-0002-4314-8107"
       },
       "datePublished": "2026-03-19"
-    },
-    {
-      "@type": "Review",
-      "@id": "https://codecheck.org.uk/register/certs/2026-012/",
-      "name": "CODECHECK Certificate 2026-012",
-      "url": "https://codecheck.org.uk/register/certs/2026-012/",
-      "author": {
-        "@id": "https://orcid.org/0000-0002-4314-8107"
-      },
-      "datePublished": "2026-04-10"
     }
   ]
 }

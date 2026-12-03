@@ -23,5 +23,10 @@
       "name": "CODECHECK Certificate 2026-017",
       "url": "https://codecheck.org.uk/register/certs/2026-017/"
     }
-  ]
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/02jgyam08/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  }
 }

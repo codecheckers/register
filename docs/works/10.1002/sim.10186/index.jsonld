@@ -28,7 +28,12 @@
           "name": "Thomas P A Debray",
           "@id": "https://orcid.org/0000-0002-1790-2719"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1002/sim.10186/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

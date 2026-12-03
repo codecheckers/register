@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2020-002/",
   "name": "CODECHECK Certificate 2020-002",
   "url": "https://codecheck.org.uk/register/certs/2020-002/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2020-002/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -39,6 +44,16 @@
       }
     ],
     "abstract": "A neural net was used to analyse samples of natural images and text. For the natural images, components resemble derivatives of Gaussian operators, similar to those found in visual cortex and inferred from psychophysics. While the results from natural images do not depend on scale, those from text images are highly scale dependent. Convolution of one of the text components with an original image shows that it is sensitive to inter-word gaps.",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "OpenAlex metadata record",
+      "url": "https://openalex.org/W2169326908",
+      "publisher": {
+        "@type": "Organization",
+        "name": "OpenAlex",
+        "url": "https://openalex.org/"
+      }
+    },
     "url": "https://doi.org/10.1088/0954-898X_3_1_008",
     "sameAs": ["https://doi.org/10.1088/0954-898X_3_1_008", "https://openalex.org/W2169326908", "https://www.wikidata.org/entity/Q141269327"]
   },

@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-2389-3783",
       "name": "Peter Mooney",
-      "sameAs": "https://www.wikidata.org/entity/Q135312091"
+      "sameAs": "https://www.wikidata.org/entity/Q135312091",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-2389-3783/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

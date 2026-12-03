@@ -40,7 +40,12 @@
           "name": "Amanda Henry",
           "@id": "https://orcid.org/0000-0002-2923-4199"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.24072/pcjournal.414/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

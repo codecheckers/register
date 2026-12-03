@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECK Certificate 2023-008</title>
+<title>CODECHECK Certificate 2023-008 - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -83,6 +83,11 @@ The authors have made significant efforts to improve their code and data sharing
   "@id": "https://codecheck.org.uk/register/certs/2023-008/",
   "name": "Reproducibility review of: Is it safe to be attractive? Disentangling the influence of streetscape features on the perceived safety and attractiveness of city streets",
   "url": "https://codecheck.org.uk/register/certs/2023-008/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2023-008/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -116,7 +121,18 @@ The authors have made significant efforts to improve their code and data sharing
         "name": "Achilleas Psyllidis"
       }
     ],
-    "abstract": "<jats:p>Abstract. City streets that feel safe and attractive motivate active travel behaviour and promote people’s well-being. However, determining what makes a street safe and attractive is a challenging task because subjective qualities of the streetscape are difficult to quantify. Existing evidence typically focuses on how different street features influence perceived safety or attractiveness, but little is known about what influences both. To fill this knowledge gap, we developed a crowdsourcing tool and conducted a study with 403 participants, who were asked to virtually navigate city streets in Frankfurt, Germany, through a sequence of street-level images, rate locations based on perceived safety and attractiveness, and explain their ratings. Our results contribute new insights regarding the key similarities and differences between the factors influencing perceived safety and attractiveness. We show that the presence of human activity is strongly related to perceived safety, whereas attractiveness is influenced primarily by aesthetic qualities, as well as the number and type of amenities along a street. Moreover, we demonstrate that the presence of construction sites and underpasses has a disproportionately negative impact on perceived safety and attractiveness, outweighing the influence of any other features. We use the results to make evidence-informed recommendations for designing safer and more attractive streets that encourage active travel modes and promote well-being. \n                    <\/jats:p>",
+    "abstract": "Abstract. City streets that feel safe and attractive motivate active travel behaviour and promote people’s well-being. However, determining what makes a street safe and attractive is a challenging task because subjective qualities of the streetscape are difficult to quantify. Existing evidence typically focuses on how different street features influence perceived safety or attractiveness, but little is known about what influences both. To fill this knowledge gap, we developed a crowdsourcing tool and conducted a study with 403 participants, who were asked to virtually navigate city streets in Frankfurt, Germany, through a sequence of street-level images, rate locations based on perceived safety and attractiveness, and explain their ratings. Our results contribute new insights regarding the key similarities and differences between the factors influencing perceived safety and attractiveness. We show that the presence of human activity is strongly related to perceived safety, whereas attractiveness is influenced primarily by aesthetic qualities, as well as the number and type of amenities along a street. Moreover, we demonstrate that the presence of construction sites and underpasses has a disproportionately negative impact on perceived safety and attractiveness, outweighing the influence of any other features. We use the results to make evidence-informed recommendations for designing safer and more attractive streets that encourage active travel modes and promote well-being.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.5194/agile-giss-4-8-2023",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.5194/agile-giss-4-8-2023",
     "sameAs": ["https://doi.org/10.5194/agile-giss-4-8-2023", "https://openalex.org/W4379802106", "https://www.wikidata.org/entity/Q135156243"]
   },
@@ -265,9 +281,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -314,18 +330,23 @@ Previous
 Next
 </h4>
 </button>
+<a href="https://doi.org/10.17605/osf.io/aqgxr" class="btn btn-codecheck mx-2" id="view-cert-btn" title="View full published certificate document" target="_blank" rel="noopener">
+<h4>
+View certificate
+</h4>
+</a>
 </div>
 <!-- Cert image -->
 <img class="card-img-top mb-3" src="cert_1.png" id="image-slider">
 </div>
 </div>
 </div>
-<!-- Right Side Content (Paper details + CODECHECK details) -->
+<!-- Right Side Content (Work details + CODECHECK details) -->
 <div class="col-md-6 d-flex flex-column">
 <div class="card mb-3 flex-grow-1">
 <div class="card-header pt-4">
 <h2 class="card-title cert-card-title">
-Paper details
+Work details
 </h2>
 </div>
 <div class="card-body d-flex flex-column">
@@ -344,34 +365,36 @@ Alessandro Bozzon, Achilleas Psyllidis
 <!-- Abstract section -->
 <div id="abstract-section" class="text-container">
 <p>
-<strong>Abstract</strong>: <i>Obtained from <a
-href="https://www.crossref.org">CrossRef</a></i>
+<strong>Abstract</strong>: <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
-<jats:p>Abstract. City streets that feel safe and attractive motivate
-active travel behaviour and promote people’s well-being. However,
-determining what makes a street safe and attractive is a challenging
-task because subjective qualities of the streetscape are difficult to
-quantify. Existing evidence typically focuses on how different street
-features influence perceived safety or attractiveness, but little is
-known about what influences both. To fill this knowledge gap, we
-developed a crowdsourcing tool and conducted a study with 403
-participants, who were asked to virtually navigate city streets in
-Frankfurt, Germany, through a sequence of street-level images, rate
-locations based on perceived safety and attractiveness, and explain
-their ratings. Our results contribute new insights regarding the key
-similarities and differences between the factors influencing perceived
-safety and attractiveness. We show that the presence of human activity
-is strongly related to perceived safety, whereas attractiveness is
-influenced primarily by aesthetic qualities, as well as the number and
-type of amenities along a street. Moreover, we demonstrate that the
-presence of construction sites and underpasses has a disproportionately
-negative impact on perceived safety and attractiveness, outweighing the
-influence of any other features. We use the results to make
-evidence-informed recommendations for designing safer and more
-attractive streets that encourage active travel modes and promote
-well-being. </jats:p>
+Abstract. City streets that feel safe and attractive motivate active
+travel behaviour and promote people’s well-being. However, determining
+what makes a street safe and attractive is a challenging task because
+subjective qualities of the streetscape are difficult to quantify.
+Existing evidence typically focuses on how different street features
+influence perceived safety or attractiveness, but little is known about
+what influences both. To fill this knowledge gap, we developed a
+crowdsourcing tool and conducted a study with 403 participants, who were
+asked to virtually navigate city streets in Frankfurt, Germany, through
+a sequence of street-level images, rate locations based on perceived
+safety and attractiveness, and explain their ratings. Our results
+contribute new insights regarding the key similarities and differences
+between the factors influencing perceived safety and attractiveness. We
+show that the presence of human activity is strongly related to
+perceived safety, whereas attractiveness is influenced primarily by
+aesthetic qualities, as well as the number and type of amenities along a
+street. Moreover, we demonstrate that the presence of construction sites
+and underpasses has a disproportionately negative impact on perceived
+safety and attractiveness, outweighing the influence of any other
+features. We use the results to make evidence-informed recommendations
+for designing safer and more attractive streets that encourage active
+travel modes and promote well-being.
 </p>
 </div>
 </div>
@@ -379,8 +402,8 @@ well-being. </jats:p>
 <strong>Work publication date</strong>: 2023-06-06
 </p>
 <p class="mt-3">
-<strong>OpenAlex</strong>:
-<a href="https://openalex.org/W4379802106">https://openalex.org/W4379802106</a>
+<a href="../../works/10.5194/agile-giss-4-8-2023/" class="btn btn-outline-secondary" id="work-page-btn" title="All details of the work, and every check of it">All
+details</a>
 </p>
 </div>
 </div>
@@ -412,7 +435,7 @@ href="https://doi.org/10.17605/osf.io/aqgxr"
 class="uri">https://doi.org/10.17605/osf.io/aqgxr</a>
 </p>
 <p>
-<strong>Certificate on Wikidata</strong>: <a
+<strong>Wikidata</strong>: <a
 href="https://www.wikidata.org/wiki/Q141269574">Q141269574</a>
 </p>
 <p>
@@ -524,16 +547,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECK Certificate 2026-025</title>
+<title>CODECHECK Certificate 2026-025 - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -78,6 +78,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2026-025/",
   "name": "CODECHECK Certificate 2026-025",
   "url": "https://codecheck.org.uk/register/certs/2026-025/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2026-025/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -110,7 +115,18 @@
         "@id": "https://orcid.org/0000-0002-8572-9268"
       }
     ],
-    "abstract": "<jats:title>Abstract<\/jats:title>\n                  <jats:p>Daily light exposure is temporally structured, yet calibrated spectral measurements are usually available only at selected locations and times. Turning such a sparse library into a schedule-resolved profile requires an assignment rule: a decision about which measurements may represent each unmeasured part of the day. We examined how much that decision matters. Sixty-three eye-level spectral irradiance measurements, collected across home, commute, office and lunch settings on three June days in Ottawa, were mapped onto a schedule of 22 half-hour slots. For each of six assignment rules we generated 100,000 profiles and computed melanopic dose and time above thresholds of 250, 1,000 and 10,000 melanopic lx. Indoor-only and outdoor-only assignments gave contrasting bounds, with median doses of 16,536 and 119,995 lx ⋅ h. Among the four rules that combined indoor and outdoor measurements, median dose varied only from 44,257 to 48,337 lx ⋅ h, whereas the central 95% of the generated dose distributions spanned ranges differing by nearly a factor of two. Central estimates were set largely by the composition of the eligible measurement pools rather than by the structure a rule preserved; the rule mainly determined spread. Targeted substitutions, in which only commute and lunch conditions were changed, raised median dose by 28,600 lx ⋅ h, with outdoor lunch contributing more cumulative dose and outdoor commuting more time above 10,000 lx. The framework supports sensitivity and scenario analysis rather than reconstruction of continuous personal exposure, and shows why the assignment step must be reported explicitly for a constructed profile to be interpretable.<\/jats:p>",
+    "abstract": "Daily light exposure is temporally structured, yet calibrated spectral measurements are usually available only at selected locations and times. Turning such a sparse library into a schedule-resolved profile requires an assignment rule: a decision about which measurements may represent each unmeasured part of the day. We examined how much that decision matters. Sixty-three eye-level spectral irradiance measurements, collected across home, commute, office and lunch settings on three June days in Ottawa, were mapped onto a schedule of 22 half-hour slots. For each of six assignment rules we generated 100,000 profiles and computed melanopic dose and time above thresholds of 250, 1,000 and 10,000 melanopic lx. Indoor-only and outdoor-only assignments gave contrasting bounds, with median doses of 16,536 and 119,995 lx ⋅ h. Among the four rules that combined indoor and outdoor measurements, median dose varied only from 44,257 to 48,337 lx ⋅ h, whereas the central 95% of the generated dose distributions spanned ranges differing by nearly a factor of two. Central estimates were set largely by the composition of the eligible measurement pools rather than by the structure a rule preserved; the rule mainly determined spread. Targeted substitutions, in which only commute and lunch conditions were changed, raised median dose by 28,600 lx ⋅ h, with outdoor lunch contributing more cumulative dose and outdoor commuting more time above 10,000 lx. The framework supports sensitivity and scenario analysis rather than reconstruction of continuous personal exposure, and shows why the assignment step must be reported explicitly for a constructed profile to be interpretable.",
+    "license": "https://creativecommons.org/licenses/by/4.0",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.1038/s44323-026-00108-x",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.1038/s44323-026-00108-x",
     "sameAs": ["https://doi.org/10.1038/s44323-026-00108-x", "https://openalex.org/W7222584248", "https://www.wikidata.org/entity/Q141668950"]
   },
@@ -259,9 +275,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -308,18 +324,23 @@ Previous
 Next
 </h4>
 </button>
+<a href="https://doi.org/10.5281/zenodo.22935939" class="btn btn-codecheck mx-2" id="view-cert-btn" title="View full published certificate document" target="_blank" rel="noopener">
+<h4>
+View certificate
+</h4>
+</a>
 </div>
 <!-- Cert image -->
 <img class="card-img-top mb-3" src="cert_1.png" id="image-slider">
 </div>
 </div>
 </div>
-<!-- Right Side Content (Paper details + CODECHECK details) -->
+<!-- Right Side Content (Work details + CODECHECK details) -->
 <div class="col-md-6 d-flex flex-column">
 <div class="card mb-3 flex-grow-1">
 <div class="card-header pt-4">
 <h2 class="card-title cert-card-title">
-Paper details
+Work details
 </h2>
 </div>
 <div class="card-body d-flex flex-column">
@@ -342,36 +363,38 @@ href="../../persons/0000-0002-7971-8589/">Niloufar Tabandeh</a>
 <!-- Abstract section -->
 <div id="abstract-section" class="text-container">
 <p>
-<strong>Abstract</strong>: <i>Obtained from <a
-href="https://www.crossref.org">CrossRef</a></i>
+<strong>Abstract</strong>: <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
-<jats:title>Abstract</jats:title> <jats:p>Daily light exposure is
-temporally structured, yet calibrated spectral measurements are usually
-available only at selected locations and times. Turning such a sparse
-library into a schedule-resolved profile requires an assignment rule: a
-decision about which measurements may represent each unmeasured part of
-the day. We examined how much that decision matters. Sixty-three
-eye-level spectral irradiance measurements, collected across home,
-commute, office and lunch settings on three June days in Ottawa, were
-mapped onto a schedule of 22 half-hour slots. For each of six assignment
-rules we generated 100,000 profiles and computed melanopic dose and time
-above thresholds of 250, 1,000 and 10,000 melanopic lx. Indoor-only and
-outdoor-only assignments gave contrasting bounds, with median doses of
-16,536 and 119,995 lx ⋅ h. Among the four rules that combined indoor and
-outdoor measurements, median dose varied only from 44,257 to 48,337
-lx ⋅ h, whereas the central 95% of the generated dose distributions
-spanned ranges differing by nearly a factor of two. Central estimates
-were set largely by the composition of the eligible measurement pools
-rather than by the structure a rule preserved; the rule mainly
-determined spread. Targeted substitutions, in which only commute and
-lunch conditions were changed, raised median dose by 28,600 lx ⋅ h, with
-outdoor lunch contributing more cumulative dose and outdoor commuting
-more time above 10,000 lx. The framework supports sensitivity and
-scenario analysis rather than reconstruction of continuous personal
-exposure, and shows why the assignment step must be reported explicitly
-for a constructed profile to be interpretable.</jats:p>
+Daily light exposure is temporally structured, yet calibrated spectral
+measurements are usually available only at selected locations and times.
+Turning such a sparse library into a schedule-resolved profile requires
+an assignment rule: a decision about which measurements may represent
+each unmeasured part of the day. We examined how much that decision
+matters. Sixty-three eye-level spectral irradiance measurements,
+collected across home, commute, office and lunch settings on three June
+days in Ottawa, were mapped onto a schedule of 22 half-hour slots. For
+each of six assignment rules we generated 100,000 profiles and computed
+melanopic dose and time above thresholds of 250, 1,000 and 10,000
+melanopic lx. Indoor-only and outdoor-only assignments gave contrasting
+bounds, with median doses of 16,536 and 119,995 lx ⋅ h. Among the four
+rules that combined indoor and outdoor measurements, median dose varied
+only from 44,257 to 48,337 lx ⋅ h, whereas the central 95% of the
+generated dose distributions spanned ranges differing by nearly a factor
+of two. Central estimates were set largely by the composition of the
+eligible measurement pools rather than by the structure a rule
+preserved; the rule mainly determined spread. Targeted substitutions, in
+which only commute and lunch conditions were changed, raised median dose
+by 28,600 lx ⋅ h, with outdoor lunch contributing more cumulative dose
+and outdoor commuting more time above 10,000 lx. The framework supports
+sensitivity and scenario analysis rather than reconstruction of
+continuous personal exposure, and shows why the assignment step must be
+reported explicitly for a constructed profile to be interpretable.
 </p>
 </div>
 </div>
@@ -379,8 +402,8 @@ for a constructed profile to be interpretable.</jats:p>
 <strong>Work publication date</strong>: 2026-10-16
 </p>
 <p class="mt-3">
-<strong>OpenAlex</strong>:
-<a href="https://openalex.org/W7222584248">https://openalex.org/W7222584248</a>
+<a href="../../works/10.1038/s44323-026-00108-x/" class="btn btn-outline-secondary" id="work-page-btn" title="All details of the work, and every check of it">All
+details</a>
 </p>
 </div>
 </div>
@@ -413,7 +436,7 @@ href="https://doi.org/10.5281/zenodo.22935939"
 class="uri">https://doi.org/10.5281/zenodo.22935939</a>
 </p>
 <p>
-<strong>Certificate on Wikidata</strong>: <a
+<strong>Wikidata</strong>: <a
 href="https://www.wikidata.org/wiki/Q141668973">Q141668973</a>
 </p>
 <p>
@@ -525,16 +548,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

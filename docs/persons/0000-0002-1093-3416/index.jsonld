@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-1093-3416",
       "name": "Peter Kedron",
-      "sameAs": "https://www.wikidata.org/entity/Q61830012"
+      "sameAs": "https://www.wikidata.org/entity/Q61830012",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-1093-3416/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

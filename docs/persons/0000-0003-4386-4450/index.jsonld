@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-4386-4450",
       "name": "Alexander Kmoch",
-      "sameAs": ["https://github.com/allixender", "https://www.wikidata.org/entity/Q91522366", "https://fosstodon.org/@allixender"]
+      "sameAs": ["https://github.com/allixender", "https://www.wikidata.org/entity/Q91522366", "https://fosstodon.org/@allixender"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-4386-4450/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

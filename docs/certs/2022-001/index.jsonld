@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2022-001/",
   "name": "CODECHECK Certificate 2022-001",
   "url": "https://codecheck.org.uk/register/certs/2022-001/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2022-001/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",

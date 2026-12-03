@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-9837-0207",
       "name": "Abdulkareem, Shaheen A.",
-      "sameAs": "https://www.wikidata.org/entity/Q88111068"
+      "sameAs": "https://www.wikidata.org/entity/Q88111068",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-9837-0207/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

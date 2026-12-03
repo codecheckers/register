@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0009-0001-3200-7202",
       "name": "Ioanna Gogousou",
-      "sameAs": "https://www.wikidata.org/entity/Q126454727"
+      "sameAs": "https://www.wikidata.org/entity/Q126454727",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0001-3200-7202/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

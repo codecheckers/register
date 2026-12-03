@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-7498-3607",
       "name": "Mathias Jehling",
-      "sameAs": "https://www.wikidata.org/entity/Q136487862"
+      "sameAs": "https://www.wikidata.org/entity/Q136487862",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-7498-3607/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

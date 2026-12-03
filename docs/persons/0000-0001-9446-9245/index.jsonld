@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-9446-9245",
       "name": "A. G. Toxopeus",
-      "sameAs": "https://www.wikidata.org/entity/Q66310498"
+      "sameAs": "https://www.wikidata.org/entity/Q66310498",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-9446-9245/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

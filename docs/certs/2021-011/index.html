@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECK Certificate 2021-011</title>
+<title>CODECHECK Certificate 2021-011 - CODECHECK Register</title>
 
 <script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -78,6 +78,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2021-011/",
   "name": "CODECHECK Certificate 2021-011",
   "url": "https://codecheck.org.uk/register/certs/2021-011/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2021-011/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -110,7 +115,18 @@
         "@id": "https://orcid.org/0000-0002-2484-8191"
       }
     ],
-    "abstract": "<jats:p>In this study, we demonstrate that the Google Earth Engine (GEE) dataset of Sentinel-3 Ocean and Land Color Instrument (OLCI) level-1 deviates from the original Copernicus Open Access Data Hub Service (DHUS) data by 10–20 W m−2 sr−1μμm−1 per pixel per band. We compared GEE and DHUS single pixel time series for the period from April 2016 to September 2020 and identified two sources of this discrepancy: the ground pixel position and reprojection. The ground pixel position of OLCI product can be determined in two ways: from geo-coordinates (DHUS) or from tie-point coordinates (GEE). We recommend using geo-coordinates for pixel extraction from the original data. When the Sentinel Application Platform (SNAP) Pixel Extraction Tool is used, an additional distance check has to be conducted to exclude pixels that lay further than 212 m from the point of interest. Even geo-coordinates-based pixel extraction requires the homogeneity of the target area at a 700 m diameter (49 ha) footprint (double of the pixel resolution). The GEE OLCI dataset can be safely used if the homogeneity assumption holds at 2700 m diameter (9-by-9 OLCI pixels) or if the uncertainty in the radiance of 10% is not critical for the application. Further analysis showed that the scaling factors reported in the GEE dataset description must not be used. Finally, observation geometry and meteorological data are not present in the GEE OLCI dataset, but they are crucial for most applications. Therefore, we propose to calculate angles and extraterrestrial solar fluxes and to use an alternative data source—the Copernicus Atmosphere Monitoring Service (CAMS) dataset—for meteodata.<\/jats:p>",
+    "abstract": "In this study, we demonstrate that the Google Earth Engine (GEE) dataset of Sentinel-3 Ocean and Land Color Instrument (OLCI) level-1 deviates from the original Copernicus Open Access Data Hub Service (DHUS) data by 10–20 W m−2 sr−1μμm−1 per pixel per band. We compared GEE and DHUS single pixel time series for the period from April 2016 to September 2020 and identified two sources of this discrepancy: the ground pixel position and reprojection. The ground pixel position of OLCI product can be determined in two ways: from geo-coordinates (DHUS) or from tie-point coordinates (GEE). We recommend using geo-coordinates for pixel extraction from the original data. When the Sentinel Application Platform (SNAP) Pixel Extraction Tool is used, an additional distance check has to be conducted to exclude pixels that lay further than 212 m from the point of interest. Even geo-coordinates-based pixel extraction requires the homogeneity of the target area at a 700 m diameter (49 ha) footprint (double of the pixel resolution). The GEE OLCI dataset can be safely used if the homogeneity assumption holds at 2700 m diameter (9-by-9 OLCI pixels) or if the uncertainty in the radiance of 10% is not critical for the application. Further analysis showed that the scaling factors reported in the GEE dataset description must not be used. Finally, observation geometry and meteorological data are not present in the GEE OLCI dataset, but they are crucial for most applications. Therefore, we propose to calculate angles and extraterrestrial solar fluxes and to use an alternative data source—the Copernicus Atmosphere Monitoring Service (CAMS) dataset—for meteodata.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.3390/rs13061098",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.3390/rs13061098",
     "sameAs": ["https://doi.org/10.3390/rs13061098", "https://openalex.org/W3138799110", "https://www.wikidata.org/entity/Q142282836"]
   },
@@ -259,9 +275,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../works/index.html" class="nav-link" title="Browse checked papers">Works</a>
-      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../works/index.html" class="nav-link" title="Browse checked works">Works</a>
+      <a href="../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -308,18 +324,23 @@ Previous
 Next
 </h4>
 </button>
+<a href="https://doi.org/10.5281/zenodo.5106408" class="btn btn-codecheck mx-2" id="view-cert-btn" title="View full published certificate document" target="_blank" rel="noopener">
+<h4>
+View certificate
+</h4>
+</a>
 </div>
 <!-- Cert image -->
 <img class="card-img-top mb-3" src="cert_1.png" id="image-slider">
 </div>
 </div>
 </div>
-<!-- Right Side Content (Paper details + CODECHECK details) -->
+<!-- Right Side Content (Work details + CODECHECK details) -->
 <div class="col-md-6 d-flex flex-column">
 <div class="card mb-3 flex-grow-1">
 <div class="card-header pt-4">
 <h2 class="card-title cert-card-title">
-Paper details
+Work details
 </h2>
 </div>
 <div class="card-body d-flex flex-column">
@@ -341,36 +362,38 @@ href="../../persons/0000-0002-7331-7004/">Egor Prikaziuk</a>
 <!-- Abstract section -->
 <div id="abstract-section" class="text-container">
 <p>
-<strong>Abstract</strong>: <i>Obtained from <a
-href="https://www.crossref.org">CrossRef</a></i>
+<strong>Abstract</strong>: <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
-<jats:p>In this study, we demonstrate that the Google Earth Engine (GEE)
-dataset of Sentinel-3 Ocean and Land Color Instrument (OLCI) level-1
-deviates from the original Copernicus Open Access Data Hub Service
-(DHUS) data by 10–20 W m−2 sr−1μμm−1 per pixel per band. We compared GEE
-and DHUS single pixel time series for the period from April 2016 to
-September 2020 and identified two sources of this discrepancy: the
-ground pixel position and reprojection. The ground pixel position of
-OLCI product can be determined in two ways: from geo-coordinates (DHUS)
-or from tie-point coordinates (GEE). We recommend using geo-coordinates
-for pixel extraction from the original data. When the Sentinel
-Application Platform (SNAP) Pixel Extraction Tool is used, an additional
-distance check has to be conducted to exclude pixels that lay further
-than 212 m from the point of interest. Even geo-coordinates-based pixel
-extraction requires the homogeneity of the target area at a 700 m
-diameter (49 ha) footprint (double of the pixel resolution). The GEE
-OLCI dataset can be safely used if the homogeneity assumption holds at
-2700 m diameter (9-by-9 OLCI pixels) or if the uncertainty in the
-radiance of 10% is not critical for the application. Further analysis
-showed that the scaling factors reported in the GEE dataset description
-must not be used. Finally, observation geometry and meteorological data
-are not present in the GEE OLCI dataset, but they are crucial for most
-applications. Therefore, we propose to calculate angles and
-extraterrestrial solar fluxes and to use an alternative data source—the
-Copernicus Atmosphere Monitoring Service (CAMS) dataset—for
-meteodata.</jats:p>
+In this study, we demonstrate that the Google Earth Engine (GEE) dataset
+of Sentinel-3 Ocean and Land Color Instrument (OLCI) level-1 deviates
+from the original Copernicus Open Access Data Hub Service (DHUS) data by
+10–20 W m−2 sr−1μμm−1 per pixel per band. We compared GEE and DHUS
+single pixel time series for the period from April 2016 to September
+2020 and identified two sources of this discrepancy: the ground pixel
+position and reprojection. The ground pixel position of OLCI product can
+be determined in two ways: from geo-coordinates (DHUS) or from tie-point
+coordinates (GEE). We recommend using geo-coordinates for pixel
+extraction from the original data. When the Sentinel Application
+Platform (SNAP) Pixel Extraction Tool is used, an additional distance
+check has to be conducted to exclude pixels that lay further than 212 m
+from the point of interest. Even geo-coordinates-based pixel extraction
+requires the homogeneity of the target area at a 700 m diameter (49 ha)
+footprint (double of the pixel resolution). The GEE OLCI dataset can be
+safely used if the homogeneity assumption holds at 2700 m diameter
+(9-by-9 OLCI pixels) or if the uncertainty in the radiance of 10% is not
+critical for the application. Further analysis showed that the scaling
+factors reported in the GEE dataset description must not be used.
+Finally, observation geometry and meteorological data are not present in
+the GEE OLCI dataset, but they are crucial for most applications.
+Therefore, we propose to calculate angles and extraterrestrial solar
+fluxes and to use an alternative data source—the Copernicus Atmosphere
+Monitoring Service (CAMS) dataset—for meteodata.
 </p>
 </div>
 </div>
@@ -378,8 +401,8 @@ meteodata.</jats:p>
 <strong>Work publication date</strong>: 2021-03-13
 </p>
 <p class="mt-3">
-<strong>OpenAlex</strong>:
-<a href="https://openalex.org/W3138799110">https://openalex.org/W3138799110</a>
+<a href="../../works/10.3390/rs13061098/" class="btn btn-outline-secondary" id="work-page-btn" title="All details of the work, and every check of it">All
+details</a>
 </p>
 </div>
 </div>
@@ -412,7 +435,7 @@ href="https://doi.org/10.5281/zenodo.5106408"
 class="uri">https://doi.org/10.5281/zenodo.5106408</a>
 </p>
 <p>
-<strong>Certificate on Wikidata</strong>: <a
+<strong>Wikidata</strong>: <a
 href="https://www.wikidata.org/wiki/Q142285461">Q142285461</a>
 </p>
 <p>
@@ -519,16 +542,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

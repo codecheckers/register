@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-8584-4736",
       "name": "Aysun Urhan",
-      "sameAs": "https://github.com/aysunrhn"
+      "sameAs": "https://github.com/aysunrhn",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-8584-4736/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

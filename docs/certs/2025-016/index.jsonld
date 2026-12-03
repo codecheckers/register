@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2025-016/",
   "name": "Reproducibility Review of: Changes in Road Centrality and Hospital Access Redundancy: Impacts of the 2024 Flood in the Metropolitan Core of Porto Alegre, Brazil",
   "url": "https://codecheck.org.uk/register/certs/2025-016/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2025-016/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -46,7 +51,18 @@
         "@id": "https://orcid.org/0000-0003-4916-9838"
       }
     ],
-    "abstract": "<jats:p>Abstract. In view of climate change driving extreme events such as floods, assessing urban infrastructure resilience is critical for disaster response and urban planning. We investigated how flooding in Rio Grande do Sul affected road network connectivity and urban resilience in terms of lack of redundancy to healthcare facilities. We performed centrality analysis using the edge betweenness indicator to identify urban arteries critical for connectivity at metropolitan and intracity scales and compared alternative routes to assess healthcare facilities resilience. Understanding how floods disrupt road connectivity and mobility is critical for identifying vulnerable areas and improving disaster response planning. The results revealed that just 71 km—or 2% of the total analysed network—accounted for 12% of core-metropolitan connectivity prior to the floods. These high-centrality urban arteries, including the BR-290 Freeway, were disproportionately affected: they lost approximately 92% of their total centrality after the flooding. Overall, the road network experienced a 59% reduction in betweenness centrality at the core metropolitan scale. At the municipal level, impacts varied. For example, Canoas experienced a 59% loss in intracity connectivity, while Nova Santa lost only 14%, despite a larger flooded area (113 km2 versus 65 km2). Regarding the analysis of urban resilience to access healthcare facilities, the results revealed higher deficits in peripheral hospitals, such as Hospital Restinga e Extremo Sul, indicating a lower resilience. These results indicate the importance of multi-scale analyses to reveal spatial disparities and inform disaster risk management. This study provides actionable insights to support decision-makers in improving emergency responses and strengthening infrastructure resilience to future climate-related disasters.<\/jats:p>",
+    "abstract": "Abstract. In view of climate change driving extreme events such as floods, assessing urban infrastructure resilience is critical for disaster response and urban planning. We investigated how flooding in Rio Grande do Sul affected road network connectivity and urban resilience in terms of lack of redundancy to healthcare facilities. We performed centrality analysis using the edge betweenness indicator to identify urban arteries critical for connectivity at metropolitan and intracity scales and compared alternative routes to assess healthcare facilities resilience. Understanding how floods disrupt road connectivity and mobility is critical for identifying vulnerable areas and improving disaster response planning. The results revealed that just 71 km—or 2% of the total analysed network—accounted for 12% of core-metropolitan connectivity prior to the floods. These high-centrality urban arteries, including the BR-290 Freeway, were disproportionately affected: they lost approximately 92% of their total centrality after the flooding. Overall, the road network experienced a 59% reduction in betweenness centrality at the core metropolitan scale. At the municipal level, impacts varied. For example, Canoas experienced a 59% loss in intracity connectivity, while Nova Santa lost only 14%, despite a larger flooded area (113 km2 versus 65 km2). Regarding the analysis of urban resilience to access healthcare facilities, the results revealed higher deficits in peripheral hospitals, such as Hospital Restinga e Extremo Sul, indicating a lower resilience. These results indicate the importance of multi-scale analyses to reveal spatial disparities and inform disaster risk management. This study provides actionable insights to support decision-makers in improving emergency responses and strengthening infrastructure resilience to future climate-related disasters.",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.5194/agile-giss-6-10-2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.5194/agile-giss-6-10-2025",
     "sameAs": ["https://doi.org/10.5194/agile-giss-6-10-2025", "https://openalex.org/W4411154888", "https://www.wikidata.org/entity/Q141269460"]
   },

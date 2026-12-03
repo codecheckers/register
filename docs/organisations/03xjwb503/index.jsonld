@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Gif-sur-Yvette, France"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/03xjwb503/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

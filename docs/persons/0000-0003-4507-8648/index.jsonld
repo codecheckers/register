@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-4507-8648",
       "name": "Claudia Clopath",
-      "sameAs": "https://www.wikidata.org/entity/Q49268055"
+      "sameAs": "https://www.wikidata.org/entity/Q49268055",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-4507-8648/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

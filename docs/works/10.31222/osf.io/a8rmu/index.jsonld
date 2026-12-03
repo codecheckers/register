@@ -52,7 +52,12 @@
           "@type": "Person",
           "name": "Mariska M.G. Leeflang"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.31222/osf.io/a8rmu/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

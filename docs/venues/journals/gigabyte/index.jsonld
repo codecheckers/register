@@ -19,7 +19,12 @@
           "value": "2709-4715",
           "url": "https://portal.issn.org/resource/ISSN/2709-4715"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/venues/journals/gigabyte/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

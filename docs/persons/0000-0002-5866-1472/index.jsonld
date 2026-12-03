@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-5866-1472",
       "name": "Simon Christ",
       "sameAs": ["https://github.com/BeastyBlacksmith", "https://www.wikidata.org/entity/Q92483556"],
-      "knowsAbout": ["physics", "biophysics", "simulations", "julia", "Matlab", "Mathematica", "C", "C++", "Python", "R"]
+      "knowsAbout": ["physics", "biophysics", "simulations", "julia", "Matlab", "Mathematica", "C", "C++", "Python", "R"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-5866-1472/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

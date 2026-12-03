@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-0852-9219",
       "name": "Leila Iñigo de la Cruz",
-      "sameAs": "https://github.com/leilaicruz"
+      "sameAs": "https://github.com/leilaicruz",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-0852-9219/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

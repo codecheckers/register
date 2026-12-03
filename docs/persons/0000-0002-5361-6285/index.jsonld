@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-5361-6285",
       "name": "Iain Davies",
       "sameAs": "https://github.com/IainDaviesMaths",
-      "knowsAbout": ["neuroscience", "MATLAB (intermediate)", "familiar with Python and C"]
+      "knowsAbout": ["neuroscience", "MATLAB (intermediate)", "familiar with Python and C"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-5361-6285/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

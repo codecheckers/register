@@ -23,7 +23,12 @@
           "name": "Christiaan van der Tol",
           "@id": "https://orcid.org/0000-0002-2484-8191"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.3390/rs13061098/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

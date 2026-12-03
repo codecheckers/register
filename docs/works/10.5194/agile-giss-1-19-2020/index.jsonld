@@ -22,7 +22,12 @@
           "name": "Sreten Cvetojevic",
           "@id": "https://orcid.org/0000-0001-6069-5324"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-1-19-2020/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

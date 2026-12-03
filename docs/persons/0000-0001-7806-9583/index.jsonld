@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-7806-9583",
       "name": "Malte Elson",
-      "sameAs": "https://www.wikidata.org/entity/Q59600868"
+      "sameAs": "https://www.wikidata.org/entity/Q59600868",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-7806-9583/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

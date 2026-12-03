@@ -4,6 +4,11 @@
   "@id": "https://codecheck.org.uk/register/certs/2026-017/",
   "name": "Reproducibility review of: OpenStreetMap Suitability Analysis for Wheelchair Routing",
   "url": "https://codecheck.org.uk/register/certs/2026-017/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2026-017/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
   "inLanguage": "en",
   "publisher": {
     "@type": "Organization",
@@ -35,7 +40,18 @@
         "@id": "https://orcid.org/0000-0002-3212-8864"
       }
     ],
-    "abstract": "<jats:p>Abstract. Navigation and wayfinding are essential for modern mobility and are readily available for vehicles and pedestrians. However, the process can be more challenging for wheelchair users, as the availability of suitable services may be limited. This study investigates the suitability of OpenStreetMap (OSM) for wheelchair navigation. The primary goal is to identify OSM tags (i.e., key-value combinations) that are particularly relevant for wheelchair users. Previous research has shown that the street type, surface, gradient, and barriers are particularly challenging factors for wheelchair navigation and are therefore analyzed in more detail here. Particular emphasis is placed on analyzing pavement conditions and the related challenges in urban infrastructure. Additionally, an area of interest in the city of Graz is selected for a detailed analysis and case study. Another aspect of this work focuses on generating a network specifically for wheelchair users using open-source data and tools. This study highlights the distinctions between pedestrian and wheelchair navigation and demonstrates this quantitatively by comparing their respective routes for numerous origin-destination pairs. Additionally, a performance evaluation is conducted on the established wheelchair network.  Reproducibility review available at: https://doi.org/10.17605/OSF.IO/8c3vf<\/jats:p>",
+    "abstract": "Abstract. Navigation and wayfinding are essential for modern mobility and are readily available for vehicles and pedestrians. However, the process can be more challenging for wheelchair users, as the availability of suitable services may be limited. This study investigates the suitability of OpenStreetMap (OSM) for wheelchair navigation. The primary goal is to identify OSM tags (i.e., key-value combinations) that are particularly relevant for wheelchair users. Previous research has shown that the street type, surface, gradient, and barriers are particularly challenging factors for wheelchair navigation and are therefore analyzed in more detail here. Particular emphasis is placed on analyzing pavement conditions and the related challenges in urban infrastructure. Additionally, an area of interest in the city of Graz is selected for a detailed analysis and case study. Another aspect of this work focuses on generating a network specifically for wheelchair users using open-source data and tools. This study highlights the distinctions between pedestrian and wheelchair navigation and demonstrates this quantitatively by comparing their respective routes for numerous origin-destination pairs. Additionally, a performance evaluation is conducted on the established wheelchair network. Reproducibility review available at: https://doi.org/10.17605/OSF.IO/8c3vf",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.5194/agile-giss-7-12-2026",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
     "url": "https://doi.org/10.5194/agile-giss-7-12-2026",
     "sameAs": ["https://doi.org/10.5194/agile-giss-7-12-2026", "https://openalex.org/W7164128034", "https://www.wikidata.org/entity/Q140361385"]
   },

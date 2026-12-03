@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-2260-2777",
       "name": "Umair Ahmed",
-      "sameAs": "https://www.wikidata.org/entity/Q124003667"
+      "sameAs": "https://www.wikidata.org/entity/Q124003667",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-2260-2777/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

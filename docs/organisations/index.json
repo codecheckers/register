@@ -5,7 +5,7 @@
     "Country": "The Netherlands",
     "Works authored": 6,
     "Checks conducted": 13,
-    "People": 9
+    "People": 8
   },
   {
     "Organisation": "Delft University of Technology",
@@ -19,9 +19,9 @@
     "Organisation": "University of Münster",
     "ROR": "00pd74e08",
     "Country": "Germany",
-    "Works authored": 3,
+    "Works authored": 4,
     "Checks conducted": 8,
-    "People": 4
+    "People": 5
   },
   {
     "Organisation": "Technische Universität Dresden",
@@ -70,14 +70,6 @@
     "Works authored": 1,
     "Checks conducted": 2,
     "People": 3
-  },
-  {
-    "Organisation": "University of Tartu",
-    "ROR": "03z77qz90",
-    "Country": "Estonia",
-    "Works authored": 1,
-    "Checks conducted": 2,
-    "People": 5
   },
   {
     "Organisation": "Utrecht University",
@@ -155,6 +147,14 @@
     "Organisation": "Politecnico di Torino",
     "ROR": "00bgk9508",
     "Country": "Italy",
+    "Works authored": 0,
+    "Checks conducted": 1,
+    "People": 1
+  },
+  {
+    "Organisation": "Technische Universität Braunschweig",
+    "ROR": "010nsgg66",
+    "Country": "Germany",
     "Works authored": 0,
     "Checks conducted": 1,
     "People": 1
@@ -240,14 +240,6 @@
     "People": 2
   },
   {
-    "Organisation": "Université de Montpellier",
-    "ROR": "051escj72",
-    "Country": "France",
-    "Works authored": 2,
-    "Checks conducted": 0,
-    "People": 2
-  },
-  {
     "Organisation": "Aalborg University",
     "ROR": "04m5j1k67",
     "Country": "Denmark",
@@ -304,14 +296,6 @@
     "People": 2
   },
   {
-    "Organisation": "HafenCity University Hamburg",
-    "ROR": "01fzsd381",
-    "Country": "Germany",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "People": 2
-  },
-  {
     "Organisation": "Helmholtz-Zentrum Hereon",
     "ROR": "03qjp1d79",
     "Country": "Germany",
@@ -352,14 +336,6 @@
     "People": 1
   },
   {
-    "Organisation": "Institut National de Recherche pour l'Agriculture, l'Alimentation et l'Environnement",
-    "ROR": "003vg9w96",
-    "Country": "France",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "People": 1
-  },
-  {
     "Organisation": "Interdisciplinary Transformation University Austria",
     "ROR": "03jzk4720",
     "Country": "Austria",
@@ -387,14 +363,6 @@
     "Organisation": "Leiden University",
     "ROR": "027bh9e22",
     "Country": "The Netherlands",
-    "Works authored": 1,
-    "Checks conducted": 0,
-    "People": 1
-  },
-  {
-    "Organisation": "Leipzig University",
-    "ROR": "03s7gtk40",
-    "Country": "Germany",
     "Works authored": 1,
     "Checks conducted": 0,
     "People": 1
@@ -544,6 +512,14 @@
     "People": 1
   },
   {
+    "Organisation": "Université de Montpellier",
+    "ROR": "051escj72",
+    "Country": "France",
+    "Works authored": 1,
+    "Checks conducted": 0,
+    "People": 1
+  },
+  {
     "Organisation": "Université de Rennes",
     "ROR": "015m7wh34",
     "Country": "France",
@@ -622,6 +598,14 @@
     "Works authored": 1,
     "Checks conducted": 0,
     "People": 1
+  },
+  {
+    "Organisation": "University of Tartu",
+    "ROR": "03z77qz90",
+    "Country": "Estonia",
+    "Works authored": 1,
+    "Checks conducted": 0,
+    "People": 4
   },
   {
     "Organisation": "University of Washington",

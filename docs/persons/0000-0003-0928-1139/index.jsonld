@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0003-0928-1139",
       "name": "Eftychia Koukouraki",
-      "sameAs": ["https://github.com/EftyK", "https://mastodon.social/@eftyk"]
+      "sameAs": ["https://github.com/EftyK", "https://mastodon.social/@eftyk"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0003-0928-1139/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

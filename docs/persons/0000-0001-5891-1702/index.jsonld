@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-5891-1702",
       "name": "Tiziano Zito",
-      "sameAs": "https://www.wikidata.org/entity/Q103811805"
+      "sameAs": "https://www.wikidata.org/entity/Q103811805",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-5891-1702/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

@@ -22,7 +22,12 @@
           "name": "Ewoud Smeur",
           "@id": "https://orcid.org/0000-0002-0060-6526"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.48550/arxiv.2507.03456/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

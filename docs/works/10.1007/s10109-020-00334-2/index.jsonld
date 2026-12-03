@@ -18,7 +18,12 @@
           "name": "Alexis Comber",
           "@id": "https://orcid.org/0000-0002-3652-7846"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1007/s10109-020-00334-2/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

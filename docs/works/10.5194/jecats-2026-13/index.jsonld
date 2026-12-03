@@ -47,7 +47,12 @@
           "name": "Volker Grewe",
           "@id": "https://orcid.org/0000-0002-8012-6783"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/jecats-2026-13/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

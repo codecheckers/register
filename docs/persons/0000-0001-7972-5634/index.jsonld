@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-7972-5634",
       "name": "Rafael Lazar",
-      "sameAs": "https://www.wikidata.org/entity/Q91158871"
+      "sameAs": "https://www.wikidata.org/entity/Q91158871",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-7972-5634/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

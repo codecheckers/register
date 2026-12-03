@@ -6,7 +6,12 @@
       "@id": "https://orcid.org/0000-0002-5464-2442",
       "name": "Jan Haacker",
       "sameAs": "https://github.com/j-haacker",
-      "knowsAbout": ["remote sensing", "climate research", "geosciences", "Python"]
+      "knowsAbout": ["remote sensing", "climate research", "geosciences", "Python"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-5464-2442/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

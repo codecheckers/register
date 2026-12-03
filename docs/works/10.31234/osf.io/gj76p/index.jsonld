@@ -13,7 +13,12 @@
           "name": "Lukas Röseler",
           "@id": "https://orcid.org/0000-0002-6446-1901"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.31234/osf.io/gj76p/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

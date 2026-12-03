@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-6693-2316",
       "name": "Elena Arsevska",
-      "sameAs": "https://www.wikidata.org/entity/Q59685494"
+      "sameAs": "https://www.wikidata.org/entity/Q59685494",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-6693-2316/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

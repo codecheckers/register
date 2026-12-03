@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0001-8286-1995",
       "name": "Nicholas J DeVito",
-      "sameAs": "https://www.wikidata.org/entity/Q57066311"
+      "sameAs": "https://www.wikidata.org/entity/Q57066311",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0001-8286-1995/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

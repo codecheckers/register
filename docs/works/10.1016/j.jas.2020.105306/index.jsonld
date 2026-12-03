@@ -33,7 +33,12 @@
           "name": "Roger S. Bivand",
           "@id": "https://orcid.org/0000-0003-2392-6140"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.1016/j.jas.2020.105306/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",
