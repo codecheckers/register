@@ -50,6 +50,26 @@ jobs:
           curl -s -H "Authorization: token $GITHUB_PAT" -H "Accept: application/vnd.github.v3+json" https://api.github.com/rate_limit | head -20
         env:
           GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+      - name: Cache period
+        id: cache-period
+        # the ISO week, e.g. 2026-W49, see the next step
+        run: echo "period=$(date -u +%G-W%V)" >> "$GITHUB_OUTPUT"
+      - name: Restore resolved certificate PDF links
+        # Only the lookup of each report's file URL is kept between runs: it asks
+        # Zenodo, OSF and ResearchEquals about every certificate (~2 minutes) and
+        # the URL of a published report does not change. The PDFs themselves are
+        # committed under docs/certs/ and downloaded again only when the report
+        # in a codecheck.yml changes (see cert-source.json), and every other
+        # lookup (codecheck.yml files, OpenAlex, ORCID, ...) starts empty so the
+        # register picks up changes at the source. R.cache entries never expire,
+        # so the age is limited by the key: a run restores the newest cache of
+        # the current week and saves its own, and a new week starts without any,
+        # so no entry is older than a week.
+        uses: actions/cache/restore@v6
+        with:
+          path: /tmp/codecheck/cert_link
+          key: cert-link-${{ steps.cache-period.outputs.period }}-${{ github.run_id }}
+          restore-keys: cert-link-${{ steps.cache-period.outputs.period }}-
       - name: Render
         # register_render() fails when a lookup of a remote resource failed, as
         # during an OSF outage, which would otherwise commit a register that
@@ -70,6 +90,13 @@ jobs:
           exit 1
         env:
           GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save resolved certificate PDF links
+        # also after a failed render: the links it did resolve spare the next run
+        if: ${{ !cancelled() }}
+        uses: actions/cache/save@v6
+        with:
+          path: /tmp/codecheck/cert_link
+          key: cert-link-${{ steps.cache-period.outputs.period }}-${{ github.run_id }}
       - name: Check for stray render files
         # temporary page inputs or page-local libs/ must not be committed
         run: ./test/stray_files.sh
