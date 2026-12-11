@@ -10,6 +10,15 @@ assignees: nuest
 
 <!-- Certificate identifier in the form `YYYY-NNN` is documented in the issue title; try to derive the next certificate identifier, the CODECHECK editor will double check; if you need to enter a range, separate the first and last complete ID by a "/", e.g., 2025-111/2025-222 -->
 
+<!-- Community CODECHECKs are only for published works with public code and data, see https://codecheck.org.uk/get-involved/#what-we-accept-for-community-codechecks .
+Requests outside these criteria may be closed by a CODECHECK editor.
+Please tick the boxes and fill in the links. -->
+
+- [ ] The work is published: journal article, conference paper, or preprint on a discipline-specific/curated preprint server or in a Zenodo community with independent curation.
+  Link: ...
+- [ ] Code and data are public. Link: ...
+- [ ] I am an author of the work, or I have talked to the authors.
+
 **Repository**: ... <!-- link to the repository in the codecheckers organisation with the code; if you do not have access reach out to Daniel (https://github.com/nuest/) please. -->
 
 **Workflow**: ... <!-- short description of the code to be checked, e.g., title of the paper, link to preprint or published article, extra links to data repositories, etc. -->
