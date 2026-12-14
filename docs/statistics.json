@@ -1,6 +1,6 @@
 {
   "source": "https://codecheck.org.uk/register/register.json",
-  "cert_count": 140,
+  "cert_count": 142,
   "venue_count": 14,
   "venues_per_type": {
     "community": 4,
@@ -44,9 +44,9 @@
     },
     "2026": {
       "community": 5,
-      "conference": 11,
+      "conference": 14,
       "institution": 3,
-      "journal": 1
+      "journal": 3
     }
   },
   "checks_per_year": {
@@ -57,7 +57,7 @@
     "2023": 12,
     "2024": 24,
     "2025": 26,
-    "2026": 20
+    "2026": 25
   },
   "checks_cumulative": {
     "2019": 1,
@@ -67,10 +67,10 @@
     "2023": 67,
     "2024": 91,
     "2025": 117,
-    "2026": 137
+    "2026": 142
   },
-  "interval_n": 135,
-  "interval_excluded": 5,
+  "interval_n": 140,
+  "interval_excluded": 2,
   "interval_points": [
     {
       "id": "2020-001",
@@ -390,7 +390,7 @@
     },
     {
       "id": "2024-014",
-      "days": -97
+      "days": -623
     },
     {
       "id": "2024-015",
@@ -557,12 +557,24 @@
       "days": -71
     },
     {
+      "id": "2026-009",
+      "days": -83
+    },
+    {
       "id": "2026-010",
       "days": -65
     },
     {
       "id": "2026-011",
       "days": -71
+    },
+    {
+      "id": "2026-012",
+      "days": -61
+    },
+    {
+      "id": "2026-013",
+      "days": -89
     },
     {
       "id": "2026-014",
@@ -609,22 +621,30 @@
       "days": 161
     },
     {
+      "id": "2026-029",
+      "days": 42
+    },
+    {
+      "id": "2026-032",
+      "days": 145
+    },
+    {
       "id": "2026-033",
       "days": 146
     }
   ],
   "interval_buckets": {
-    "Before publication": 46,
+    "Before publication": 49,
     "0-1mo": 50,
-    "1-3mo": 9,
-    "3-6mo": 10,
+    "1-3mo": 10,
+    "3-6mo": 11,
     "6-12mo": 8,
     "1-2y": 1,
     "2-5y": 6,
     "5y+": 5
   },
   "interval_summary": {
-    "pct_before_publication": 34,
+    "pct_before_publication": 35,
     "pct_within_6mo": 51,
     "max_years": 38
   },
@@ -636,7 +656,7 @@
     "2023": 2,
     "2024": 5,
     "2025": 7,
-    "2026": 6
+    "2026": 7
   },
   "venues_cumulative": {
     "2019": 1,
@@ -648,7 +668,7 @@
     "2025": 14,
     "2026": 14
   },
-  "codechecker_count": 69,
+  "codechecker_count": 72,
   "codecheckers_per_year": {
     "2019": 1,
     "2020": 5,
@@ -657,7 +677,7 @@
     "2023": 8,
     "2024": 31,
     "2025": 25,
-    "2026": 17
+    "2026": 20
   },
   "codecheckers_cumulative": {
     "2019": 1,
@@ -667,7 +687,7 @@
     "2023": 17,
     "2024": 43,
     "2025": 61,
-    "2026": 69
+    "2026": 72
   },
   "platform_per_year": {
     "2019": {
@@ -699,9 +719,9 @@
       "zenodo": 15
     },
     "2026": {
-      "osf": 10,
+      "osf": 13,
       "researchequals": 1,
-      "zenodo": 9
+      "zenodo": 11
     }
   },
   "platform_cumulative": {
@@ -741,9 +761,9 @@
       "zenodo": 54
     },
     "2026": {
-      "osf": 70,
+      "osf": 73,
       "researchequals": 4,
-      "zenodo": 63
+      "zenodo": 65
     }
   },
   "venues_detail": [
@@ -808,7 +828,7 @@
       "longname": "AGILE Conference on Geographic Information Science",
       "year_range": "2020-2026",
       "label": "conference",
-      "cert_count": 70,
+      "cert_count": 73,
       "page_type": "conference",
       "page_type_plural": "conferences",
       "page_slug": "AGILEGIS",
@@ -890,9 +910,9 @@
     {
       "name": "Lifecycle Journal",
       "longname": "Lifecycle Journal",
-      "year_range": "2025",
+      "year_range": "2025-2026",
       "label": "lifecycle journal",
-      "cert_count": 2,
+      "cert_count": 4,
       "page_type": "journal",
       "page_type_plural": "journals",
       "page_slug": "Lifecycle%20Journal",
@@ -948,7 +968,7 @@
     {
       "name": "AGILE (Association of Geographic Information Laboratories in Europe)",
       "venue_count": 1,
-      "cert_count": 70
+      "cert_count": 73
     },
     {
       "name": "Elsevier",
@@ -978,7 +998,7 @@
     {
       "name": "unknown",
       "venue_count": 7,
-      "cert_count": 58
+      "cert_count": 60
     }
   ]
 }

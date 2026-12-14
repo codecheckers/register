@@ -28,7 +28,12 @@
           "name": "Sarah Valentin",
           "@id": "https://orcid.org/0000-0002-9028-681X"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-7-16-2026/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",

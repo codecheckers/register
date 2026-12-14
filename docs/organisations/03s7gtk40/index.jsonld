@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Leipzig, Germany"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/03s7gtk40/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

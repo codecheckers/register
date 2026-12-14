@@ -1,10 +1,11 @@
 {
   "source": "https://codecheck.org.uk/register/organisations/02kkvpp62/register.json",
-  "cert_count": 10,
-  "venue_count": 4,
+  "cert_count": 11,
+  "venue_count": 5,
   "venues_per_type": {
     "community": 3,
-    "conference": 1
+    "conference": 1,
+    "journal": 1
   },
   "checks_per_type_per_year": {
     "2023": {
@@ -16,20 +17,21 @@
     },
     "2026": {
       "community": 3,
-      "conference": 2
+      "conference": 2,
+      "journal": 1
     }
   },
   "checks_per_year": {
     "2023": 3,
     "2024": 2,
-    "2026": 5
+    "2026": 6
   },
   "checks_cumulative": {
     "2023": 3,
     "2024": 5,
-    "2026": 10
+    "2026": 11
   },
-  "interval_n": 10,
+  "interval_n": 11,
   "interval_excluded": 0,
   "interval_points": [
     {
@@ -71,12 +73,16 @@
     {
       "id": "2026-025",
       "days": -26
+    },
+    {
+      "id": "2026-029",
+      "days": 42
     }
   ],
   "interval_buckets": {
     "Before publication": 7,
     "0-1mo": 3,
-    "1-3mo": 0,
+    "1-3mo": 1,
     "3-6mo": 0,
     "6-12mo": 0,
     "1-2y": 0,
@@ -84,30 +90,30 @@
     "5y+": 0
   },
   "interval_summary": {
-    "pct_before_publication": 70,
-    "pct_within_6mo": 30,
+    "pct_before_publication": 64,
+    "pct_within_6mo": 36,
     "max_years": 0
   },
   "venues_per_year": {
     "2023": 1,
     "2024": 2,
-    "2026": 3
+    "2026": 4
   },
   "venues_cumulative": {
     "2023": 1,
     "2024": 2,
-    "2026": 4
+    "2026": 5
   },
-  "codechecker_count": 7,
+  "codechecker_count": 8,
   "codecheckers_per_year": {
     "2023": 2,
     "2024": 2,
-    "2026": 4
+    "2026": 5
   },
   "codecheckers_cumulative": {
     "2023": 2,
     "2024": 4,
-    "2026": 7
+    "2026": 8
   },
   "platform_per_year": {
     "2023": {
@@ -119,7 +125,7 @@
     },
     "2026": {
       "osf": 2,
-      "zenodo": 3
+      "zenodo": 4
     }
   },
   "platform_cumulative": {
@@ -133,7 +139,7 @@
     },
     "2026": {
       "osf": 6,
-      "zenodo": 4
+      "zenodo": 5
     }
   },
   "venues_detail": [
@@ -192,6 +198,20 @@
       "website_url": null,
       "policy_url": null,
       "publisher": null
+    },
+    {
+      "name": "Lifecycle Journal",
+      "longname": "Lifecycle Journal",
+      "year_range": "2026",
+      "label": "lifecycle journal",
+      "cert_count": 1,
+      "page_type": "journal",
+      "page_type_plural": "journals",
+      "page_slug": "Lifecycle%20Journal",
+      "logo_url": "https://codecheck.org.uk/img/lifecyclejournal_logo.png",
+      "website_url": "https://lifecyclejournal.org/",
+      "policy_url": null,
+      "publisher": null
     }
   ],
   "publishers": [
@@ -202,8 +222,8 @@
     },
     {
       "name": "unknown",
-      "venue_count": 3,
-      "cert_count": 4
+      "venue_count": 4,
+      "cert_count": 5
     }
   ]
 }

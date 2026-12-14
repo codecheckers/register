@@ -1,0 +1,75 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Review",
+  "@id": "https://codecheck.org.uk/register/certs/2026-029/",
+  "name": "CODECHECK Certificate 2026-029",
+  "url": "https://codecheck.org.uk/register/certs/2026-029/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2026-029/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CODECHECK Initiative"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Nataliia Petliak",
+      "@id": "https://orcid.org/0009-0008-3939-1244"
+    }
+  ],
+  "itemReviewed": {
+    "@type": "ScholarlyArticle",
+    "name": "Do Laypeople Endorse the Axioms of Inequality Measurement? Outcomes Report of a Preregistered Replication and Extension of Amiel and Cowell (1992) in a U.S. General-Population Sample",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Cristóbal Moya",
+        "@id": "https://orcid.org/0000-0002-7176-4775"
+      },
+      {
+        "@type": "Person",
+        "name": "Carsten Schröder",
+        "@id": "https://orcid.org/0000-0002-6406-595X"
+      },
+      {
+        "@type": "Person",
+        "name": "Philipp Lersch",
+        "@id": "https://orcid.org/0000-0003-3863-8301"
+      }
+    ],
+    "abstract": "The transfer principle is foundational to inequality measurement: a rank-preserving transfer of income from a richer to a poorer person must reduce inequality. Yet Amiel and Cowell (1992) found that only 35% of surveyed students endorsed it in numeric form. We test whether this finding generalizes to the U.S. adult population (H1), whether the transfer principle is the least supported of five core axioms (H2), and whether endorsing it predicts redistribution preferences (H3) or inequality aversion (H4). In a preregistered study (OSF registration 10.17605/OSF.IO/82DJS), 3,695 respondents completed the original questionnaire. Two experimental treatments—proportional visual aids and a performance bonus—tested whether low measured support is an artifact of presentation or effort. A robustness sample (N = 2,125) applies the registered attention-check and speeding exclusions. Tests comprised one-tailed proportion tests (H1), a logistic mixed model over axioms with respondent random intercepts (H2), and regressions of redistribution preferences, tolerated efficiency losses in a leaky-bucket task, and incentivized donation on transfer-principle support (H3, H4). Numeric transfer-principle support was 26.3% (95% CI [24.9%, 27.8%]) and verbal support 30.0%, both below H1’s 66% threshold; all four other axioms drew significantly more support (numeric-format support 32.1%–55.9%), so H1 and H2 were supported. Transfer-principle support did not predict public and private redistribution preferences, tolerated efficiency losses, or donation of an earned bonus; H3 and H4 were not supported. In the case of redistribution preferences and efficiency-loss outcomes, the confidence intervals exclude positive differences larger than 0.26 scale points (1–7) and 0.05 (0–1 index). The same pattern holds in the robustness sample. Low support for the transfer principle generalizes beyond student samples, but endorsement predicts neither redistributive preferences nor behavior.",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.71240/lcyc.829503",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
+    "url": "https://doi.org/10.71240/lcyc.829503",
+    "sameAs": ["https://doi.org/10.71240/lcyc.829503", "https://openalex.org/W7212045021"]
+  },
+  "reviewBody": "The authors' computational reproduction workflow completed successfully and generated the expected PDF report. An initial Docker build issue was resolved by explicitly selecting the target platform.",
+  "datePublished": "2026-10-22",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.23666248"
+  },
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "url": "https://doi.org/10.5281/zenodo.23666248"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://codecheck.org.uk/register/certs/2026-029/cert.pdf"
+  }
+}

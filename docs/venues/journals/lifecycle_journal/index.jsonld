@@ -57,6 +57,38 @@
         "sameAs": "https://doi.org/10.71240/lcyc.66O7260"
       },
       "datePublished": "2025-11-04"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2026-029/",
+      "name": "CODECHECK Certificate 2026-029",
+      "url": "https://codecheck.org.uk/register/certs/2026-029/",
+      "itemReviewed": {
+        "@type": "ScholarlyArticle",
+        "isPartOf": {
+          "@id": "https://portal.issn.org/resource/ISSN/3069-2229"
+        },
+        "name": "Do Laypeople Endorse the Axioms of Inequality Measurement? Outcomes Report of a Preregistered Replication and Extension of Amiel and Cowell (1992) in a U.S. General-Population Sample",
+        "url": "https://doi.org/10.71240/lcyc.829503",
+        "sameAs": "https://doi.org/10.71240/lcyc.829503"
+      },
+      "datePublished": "2026-10-22"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2026-032/",
+      "name": "CODECHECK Certificate 2026-032",
+      "url": "https://codecheck.org.uk/register/certs/2026-032/",
+      "itemReviewed": {
+        "@type": "ScholarlyArticle",
+        "isPartOf": {
+          "@id": "https://portal.issn.org/resource/ISSN/3069-2229"
+        },
+        "name": "Consciousness and Emotions in Non-Human Animals: Are Laypeople More or Less Skeptical than Experts?\n",
+        "url": "https://doi.org/10.71240/lcyc.238674",
+        "sameAs": "https://doi.org/10.71240/lcyc.238674"
+      },
+      "datePublished": "2026-10-26"
     }
   ]
 }

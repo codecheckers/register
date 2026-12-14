@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0000-0002-6406-595X",
+      "name": "Carsten Schröder",
+      "sameAs": "https://www.wikidata.org/entity/Q137130225",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-6406-595X/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.71240/lcyc.829503",
+      "url": "https://doi.org/10.71240/lcyc.829503",
+      "author": {
+        "@id": "https://orcid.org/0000-0002-6406-595X"
+      },
+      "name": "Do Laypeople Endorse the Axioms of Inequality Measurement? Outcomes Report of a Preregistered Replication and Extension of Amiel and Cowell (1992) in a U.S. General-Population Sample"
+    }
+  ]
+}

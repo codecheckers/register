@@ -1,27 +1,27 @@
 {
   "source": "https://codecheck.org.uk/register/organisations/03z77qz90/register.json",
-  "cert_count": 4,
+  "cert_count": 6,
   "venue_count": 1,
   "venues_per_type": {
     "conference": 1
   },
   "checks_per_type_per_year": {
     "2026": {
-      "conference": 4
+      "conference": 6
     }
   },
   "checks_per_year": {
-    "2026": 4
+    "2026": 6
   },
   "checks_cumulative": {
-    "2026": 4
+    "2026": 6
   },
-  "interval_n": 4,
+  "interval_n": 6,
   "interval_excluded": 0,
   "interval_points": [
     {
-      "id": "2026-011",
-      "days": -71
+      "id": "2026-009",
+      "days": -83
     },
     {
       "id": "2026-011",
@@ -34,10 +34,18 @@
     {
       "id": "2026-011",
       "days": -71
+    },
+    {
+      "id": "2026-011",
+      "days": -71
+    },
+    {
+      "id": "2026-013",
+      "days": -89
     }
   ],
   "interval_buckets": {
-    "Before publication": 4,
+    "Before publication": 6,
     "0-1mo": 0,
     "1-3mo": 0,
     "3-6mo": 0,
@@ -57,21 +65,21 @@
   "venues_cumulative": {
     "2026": 1
   },
-  "codechecker_count": 1,
+  "codechecker_count": 2,
   "codecheckers_per_year": {
-    "2026": 1
+    "2026": 2
   },
   "codecheckers_cumulative": {
-    "2026": 1
+    "2026": 2
   },
   "platform_per_year": {
     "2026": {
-      "osf": 4
+      "osf": 6
     }
   },
   "platform_cumulative": {
     "2026": {
-      "osf": 4
+      "osf": 6
     }
   },
   "venues_detail": [
@@ -80,7 +88,7 @@
       "longname": "AGILE Conference on Geographic Information Science",
       "year_range": "2026",
       "label": "conference",
-      "cert_count": 4,
+      "cert_count": 6,
       "page_type": "conference",
       "page_type_plural": "conferences",
       "page_slug": "AGILEGIS",
@@ -94,7 +102,7 @@
     {
       "name": "AGILE (Association of Geographic Information Laboratories in Europe)",
       "venue_count": 1,
-      "cert_count": 4
+      "cert_count": 6
     }
   ]
 }

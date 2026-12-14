@@ -1,0 +1,63 @@
+{
+  "certificate": {
+    "id": "2026-032",
+    "title": "CODECHECK Certificate 2026-032",
+    "url": "https://codecheck.org.uk/register/certs/2026-032/"
+  },
+  "paper": {
+    "title": "Consciousness and Emotions in Non-Human Animals: Are Laypeople More or Less Skeptical than Experts?\n",
+    "authors": [
+      {
+        "name": "Bastian Jaeger",
+        "orcid": "0000-0002-4398-9731"
+      },
+      {
+        "name": "Stefan Leach"
+      },
+      {
+        "name": "Matthew Zipple"
+      }
+    ],
+    "reference": "https://doi.org/10.71240/lcyc.238674",
+    "abstract": {
+      "text": "Consciousness and the ability to experience affective states and emotions, such as pain, pleasure, fear, and hunger (i.e., sentience) are widely seen as key determinants of an individual’s moral status, a view that is shared by scientists, philosophers, and laypeople. Whether (and which) animals are believed to possess these capacities can have important consequences for how they are treated. For example, these beliefs can influence people’s support for animal welfare laws, the perceived acceptability of meat consumption, and other important outcomes. It is therefore important to know if people overattribute (as suggested by research on anthropomorphizing) or underattribute these mental capacities to animals (as suggested by research on motivated mind denial). Animal consciousness and emotions are famously challenging to study. In the absence of an unambiguous benchmark against which people’s beliefs could be compared, the present study will test whether laypeople, a nationally representative sample of 444 U.S. participants, are more or less skeptical about animal consciousness and emotions than experts, a sample of 100 behavioral ecologists, evolutionary biologists, and other animal researchers.",
+      "format": "text",
+      "source": "Crossref",
+      "record_url": "https://api.crossref.org/works/10.71240/lcyc.238674"
+    },
+    "reference_type": "Preprint",
+    "openalex": "https://openalex.org/W4417442808"
+  },
+  "codecheck": {
+    "codecheckers": [
+      {
+        "name": "Karla Lozano Gonzalez",
+        "orcid": "0000-0003-0329-4668"
+      }
+    ],
+    "check_time": "2026-10-26T10:00:00",
+    "repository": "github::codecheckers/jaeger-2026-codecheck",
+    "report": "https://doi.org/10.5281/zenodo.23670626",
+    "type": "journal",
+    "venue": "Lifecycle Journal",
+    "summary": "Tables S1-S4 of the supplemental materials (multilevel regression models model3a, model3b, model4a, model4b) were successfully reproduced from analysis code.R and the provided data.\n",
+    "manifest": [
+      {
+        "file": "codecheck/outputs/table_S1_model3a.txt",
+        "comment": "Table S1 (consciousness attributions, multilevel logistic regression) - output of summary(model3a)"
+      },
+      {
+        "file": "codecheck/outputs/table_S2_model3b.txt",
+        "comment": "Table S2 (emotion attributions, multilevel logistic regression) - output of summary(model3b)"
+      },
+      {
+        "file": "codecheck/outputs/table_S3_model4a.txt",
+        "comment": "Table S3 (confidence in consciousness beliefs, multilevel linear regression) - output of summary(model4a)"
+      },
+      {
+        "file": "codecheck/outputs/table_S4_model4b.txt",
+        "comment": "Table S4 (confidence in emotion beliefs, multilevel linear regression) - output of summary(model4b)"
+      }
+    ]
+  }
+}

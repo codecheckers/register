@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.71240/lcyc.238674",
+      "url": "https://doi.org/10.71240/lcyc.238674",
+      "sameAs": ["https://doi.org/10.71240/lcyc.238674", "https://openalex.org/W4417442808"],
+      "name": "Consciousness and Emotions in Non-Human Animals: Are Laypeople More or Less Skeptical than Experts? ",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Bastian Jaeger",
+          "@id": "https://orcid.org/0000-0002-4398-9731"
+        },
+        {
+          "@type": "Person",
+          "name": "Stefan Leach"
+        },
+        {
+          "@type": "Person",
+          "name": "Matthew Zipple"
+        }
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.71240/lcyc.238674/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
+    },
+    {
+      "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2026-032/",
+      "name": "CODECHECK Certificate 2026-032",
+      "url": "https://codecheck.org.uk/register/certs/2026-032/",
+      "itemReviewed": {
+        "@id": "https://doi.org/10.71240/lcyc.238674"
+      },
+      "datePublished": "2026-10-26"
+    }
+  ]
+}

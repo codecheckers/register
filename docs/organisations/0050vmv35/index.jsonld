@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0050vmv35",
+  "name": "German Institute for Economic Research",
+  "identifier": "https://ror.org/0050vmv35",
+  "url": "https://codecheck.org.uk/register/organisations/0050vmv35/",
+  "sameAs": "https://www.diw.de",
+  "location": {
+    "@type": "Place",
+    "address": "Berlin, Germany"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/0050vmv35/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  }
+}

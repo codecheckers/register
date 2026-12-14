@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0008-3939-1244",
+      "name": "Nataliia Petliak",
+      "sameAs": "https://github.com/natuthepatatu",
+      "knowsAbout": ["research software engineering", "digital health", "data analysis and ML with Python (intermediate)", "R (basic)"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0008-3939-1244/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
+    },
+    {
+      "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2026-029/",
+      "name": "CODECHECK Certificate 2026-029",
+      "url": "https://codecheck.org.uk/register/certs/2026-029/",
+      "author": {
+        "@id": "https://orcid.org/0009-0008-3939-1244"
+      },
+      "datePublished": "2026-10-22"
+    }
+  ]
+}

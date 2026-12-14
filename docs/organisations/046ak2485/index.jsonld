@@ -1,0 +1,18 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/046ak2485",
+  "name": "Freie Universität Berlin",
+  "identifier": "https://ror.org/046ak2485",
+  "url": "https://codecheck.org.uk/register/organisations/046ak2485/",
+  "sameAs": "https://www.fu-berlin.de",
+  "location": {
+    "@type": "Place",
+    "address": "Berlin, Germany"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/046ak2485/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  }
+}

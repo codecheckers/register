@@ -28,6 +28,12 @@
       "@id": "https://codecheck.org.uk/register/certs/2023-006/",
       "name": "CODECHECK Certificate 2023-006",
       "url": "https://codecheck.org.uk/register/certs/2023-006/"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2026-029/",
+      "name": "CODECHECK Certificate 2026-029",
+      "url": "https://codecheck.org.uk/register/certs/2026-029/"
     }
   ],
   "mainEntityOfPage": {

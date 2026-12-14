@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0000-0002-4398-9731",
+      "name": "Bastian Jaeger",
+      "sameAs": "https://www.wikidata.org/entity/Q63368324",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-4398-9731/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://doi.org/10.71240/lcyc.238674",
+      "url": "https://doi.org/10.71240/lcyc.238674",
+      "author": {
+        "@id": "https://orcid.org/0000-0002-4398-9731"
+      },
+      "name": "Consciousness and Emotions in Non-Human Animals: Are Laypeople More or Less Skeptical than Experts? "
+    }
+  ]
+}

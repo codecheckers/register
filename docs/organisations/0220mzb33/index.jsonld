@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/0220mzb33",
+  "name": "King's College London",
+  "identifier": "https://ror.org/0220mzb33",
+  "url": "https://codecheck.org.uk/register/organisations/0220mzb33/",
+  "sameAs": "https://www.kcl.ac.uk/",
+  "location": {
+    "@type": "Place",
+    "address": "London, United Kingdom"
+  },
+  "subjectOf": [
+    {
+      "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2026-032/",
+      "name": "CODECHECK Certificate 2026-032",
+      "url": "https://codecheck.org.uk/register/certs/2026-032/"
+    }
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/0220mzb33/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  }
+}

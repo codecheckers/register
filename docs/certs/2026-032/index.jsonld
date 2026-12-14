@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Review",
+  "@id": "https://codecheck.org.uk/register/certs/2026-032/",
+  "name": "CODECHECK Certificate 2026-032",
+  "url": "https://codecheck.org.uk/register/certs/2026-032/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2026-032/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CODECHECK Initiative"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Karla Lozano Gonzalez",
+      "@id": "https://orcid.org/0000-0003-0329-4668"
+    }
+  ],
+  "itemReviewed": {
+    "@type": "ScholarlyArticle",
+    "name": "Consciousness and Emotions in Non-Human Animals: Are Laypeople More or Less Skeptical than Experts?\n",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Bastian Jaeger",
+        "@id": "https://orcid.org/0000-0002-4398-9731"
+      },
+      {
+        "@type": "Person",
+        "name": "Stefan Leach"
+      },
+      {
+        "@type": "Person",
+        "name": "Matthew Zipple"
+      }
+    ],
+    "abstract": "Consciousness and the ability to experience affective states and emotions, such as pain, pleasure, fear, and hunger (i.e., sentience) are widely seen as key determinants of an individual’s moral status, a view that is shared by scientists, philosophers, and laypeople. Whether (and which) animals are believed to possess these capacities can have important consequences for how they are treated. For example, these beliefs can influence people’s support for animal welfare laws, the perceived acceptability of meat consumption, and other important outcomes. It is therefore important to know if people overattribute (as suggested by research on anthropomorphizing) or underattribute these mental capacities to animals (as suggested by research on motivated mind denial). Animal consciousness and emotions are famously challenging to study. In the absence of an unambiguous benchmark against which people’s beliefs could be compared, the present study will test whether laypeople, a nationally representative sample of 444 U.S. participants, are more or less skeptical about animal consciousness and emotions than experts, a sample of 100 behavioral ecologists, evolutionary biologists, and other animal researchers.",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.71240/lcyc.238674",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
+    "url": "https://doi.org/10.71240/lcyc.238674",
+    "sameAs": ["https://doi.org/10.71240/lcyc.238674", "https://openalex.org/W4417442808"]
+  },
+  "reviewBody": "Tables S1-S4 of the supplemental materials (multilevel regression models model3a, model3b, model4a, model4b) were successfully reproduced from analysis code.R and the provided data.\n",
+  "datePublished": "2026-10-26T10:00:00",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.23670626"
+  },
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "url": "https://doi.org/10.5281/zenodo.23670626"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://codecheck.org.uk/register/certs/2026-032/cert.pdf"
+  }
+}

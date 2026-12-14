@@ -770,14 +770,14 @@
   {
     "Certificate ID": "2026-009",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2026-009/",
-    "Certificate PDF": null,
+    "Certificate PDF": "https://osf.io/download/9w2r4/",
     "Repository": "osf::kcpze",
     "Repository Link": "https://osf.io/kcpze",
-    "Report": null,
-    "Title": null,
-    "Work reference": null,
+    "Report": "https://doi.org/10.17605/OSF.IO/KCPZE",
+    "Title": "Enhancing the Potential of a Tangible-Digital Planning Interface through User Evaluation",
+    "Work reference": "https://doi.org/10.5194/agile-giss-7-5-2026",
     "OpenAlex": "https://openalex.org/W7164168945",
-    "Check date": null
+    "Check date": "2026-03-19"
   },
   {
     "Certificate ID": "2026-010",
@@ -806,26 +806,26 @@
   {
     "Certificate ID": "2026-012",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2026-012/",
-    "Certificate PDF": null,
+    "Certificate PDF": "https://osf.io/download/8wqxn/",
     "Repository": "osf::bv4mk",
     "Repository Link": "https://osf.io/bv4mk",
-    "Report": null,
-    "Title": null,
-    "Work reference": null,
+    "Report": "https://doi.org/10.17605/OSF.IO/BV4MK",
+    "Title": "Spatio-Temporal Knowledge Graph from Unstructured Texts: A Multi-Scale Approach for Food Security Monitoring",
+    "Work reference": "https://doi.org/10.5194/agile-giss-7-16-2026",
     "OpenAlex": "https://openalex.org/W7164184955",
-    "Check date": null
+    "Check date": "2026-04-10"
   },
   {
     "Certificate ID": "2026-013",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2026-013/",
-    "Certificate PDF": null,
+    "Certificate PDF": "https://osf.io/download/jwnf7/",
     "Repository": "osf::hetv8",
     "Repository Link": "https://osf.io/hetv8",
-    "Report": null,
-    "Title": null,
-    "Work reference": null,
+    "Report": "https://doi.org/10.17605/OSF.IO/HETV8",
+    "Title": "Maximizing Data Coverage: Fusing Street View and Oblique Imagery to Quantify Vertical Greenery Potential in Urban Areas",
+    "Work reference": "https://doi.org/10.5194/agile-giss-7-8-2026",
     "OpenAlex": "https://openalex.org/W7164179951",
-    "Check date": null
+    "Check date": "2026-03-13"
   },
   {
     "Certificate ID": "2026-014",

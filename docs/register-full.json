@@ -3143,9 +3143,9 @@
     "Venue": "codecheck NL",
     "Check date": "2024-09-26",
     "OpenAlex": "https://openalex.org/W7199288874",
-    "Work ISSN": null,
-    "Work venue": "CGSPace A Repository of Agricultural Research Outputs (Consultative Group for International Agricultural Research)",
-    "Work publication date": "2025-01-01",
+    "Work ISSN": "1866-3508",
+    "Work venue": "Earth system science data",
+    "Work publication date": "2026-06-11",
     "Check time": "2024-09-26",
     "Report": "https://doi.org/10.17605/OSF.IO/spxt5",
     "Title": "CY-Bench : A comprehensive benchmark dataset for sub-national crop yield forecasting",
@@ -3978,7 +3978,7 @@
     "Type": "journal",
     "Venue": "Lifecycle Journal",
     "Check date": "2025-05-15",
-    "OpenAlex": "https://openalex.org/W4409718072",
+    "OpenAlex": "https://openalex.org/W4408260519",
     "Work ISSN": "3069-2229",
     "Work venue": "Lifecycle Journal",
     "Work publication date": "2025-05-28",
@@ -4534,7 +4534,7 @@
     "Type": "institution",
     "Venue": "TU Delft DCC",
     "Check date": "2025-06-11",
-    "OpenAlex": "https://openalex.org/W4411175514",
+    "OpenAlex": "https://openalex.org/W7128507750",
     "Work ISSN": "2331-8422",
     "Work venue": "arXiv",
     "Work publication date": "2025-03-27",
@@ -5026,17 +5026,36 @@
     "Repository Link": "https://osf.io/kcpze",
     "Type": "conference",
     "Venue": "AGILEGIS",
-    "Check date": null,
+    "Check date": "2026-03-19",
     "OpenAlex": "https://openalex.org/W7164168945",
     "Work ISSN": "2700-8150",
     "Work venue": "AGILE GIScience Series",
     "Work publication date": "2026-06-10",
-    "Report": null,
-    "Title": null,
-    "Work reference": null,
-    "Work authors": [],
-    "Codecheckers": [],
-    "Summary": null,
+    "Check time": "2026-03-19T12:00:00",
+    "Report": "https://doi.org/10.17605/OSF.IO/KCPZE",
+    "Title": "Enhancing the Potential of a Tangible-Digital Planning Interface through User Evaluation",
+    "Work reference": "https://doi.org/10.5194/agile-giss-7-5-2026",
+    "Work authors": [
+      {
+        "name": "Vincent Holtorf",
+        "orcid": "0009-0008-4486-531X"
+      },
+      {
+        "name": "Maria Moleiro Dale",
+        "orcid": "0000-0001-7655-1309"
+      },
+      {
+        "name": "Jörg Rainer Noennig",
+        "orcid": "0000-0002-1681-7635"
+      }
+    ],
+    "Codecheckers": [
+      {
+        "name": "Jeonghwan Choi",
+        "orcid": "0009-0002-5027-1151"
+      }
+    ],
+    "Summary": "Full reproduction. The submission is based on a qualitative framework and spreadsheet-based analysis rather than custom programming. The reviewer reviewed the materials in the repository (data and analysis materials archived at https://doi.org/10.5281/zenodo.18195076) and reproduced the reported figures.\n",
     "Source": null
   },
   {
@@ -5129,17 +5148,40 @@
     "Repository Link": "https://osf.io/bv4mk",
     "Type": "conference",
     "Venue": "AGILEGIS",
-    "Check date": null,
+    "Check date": "2026-04-10",
     "OpenAlex": "https://openalex.org/W7164184955",
     "Work ISSN": "2700-8150",
     "Work venue": "AGILE GIScience Series",
     "Work publication date": "2026-06-10",
-    "Report": null,
-    "Title": null,
-    "Work reference": null,
-    "Work authors": [],
-    "Codecheckers": [],
-    "Summary": null,
+    "Check time": "2026-04-10T12:00:00",
+    "Report": "https://doi.org/10.17605/OSF.IO/BV4MK",
+    "Title": "Spatio-Temporal Knowledge Graph from Unstructured Texts: A Multi-Scale Approach for Food Security Monitoring",
+    "Work reference": "https://doi.org/10.5194/agile-giss-7-16-2026",
+    "Work authors": [
+      {
+        "name": "Charles Abdoulaye Ngom",
+        "orcid": "0009-0007-4540-4112"
+      },
+      {
+        "name": "Landy Rajaonarivo",
+        "orcid": "0000-0003-1831-270X"
+      },
+      {
+        "name": "Maguelonne Teisseire",
+        "orcid": "0000-0001-9313-6414"
+      },
+      {
+        "name": "Sarah Valentin",
+        "orcid": "0000-0002-9028-681X"
+      }
+    ],
+    "Codecheckers": [
+      {
+        "name": "Sophie Teichmann",
+        "orcid": "0000-0002-4314-8107"
+      }
+    ],
+    "Summary": "Partial reproduction. The authors provided a well-documented GitHub repository with detailed instructions; Table 2 was recreated with the provided script. A full reproduction requires substantial computational resources (in particular the fine-tuning in Step 2).\n",
     "Source": null
   },
   {
@@ -5148,17 +5190,34 @@
     "Repository Link": "https://osf.io/hetv8",
     "Type": "conference",
     "Venue": "AGILEGIS",
-    "Check date": null,
+    "Check date": "2026-03-13",
     "OpenAlex": "https://openalex.org/W7164179951",
     "Work ISSN": "2700-8150",
     "Work venue": "AGILE GIScience Series",
     "Work publication date": "2026-06-10",
-    "Report": null,
-    "Title": null,
-    "Work reference": null,
-    "Work authors": [],
-    "Codecheckers": [],
-    "Summary": null,
+    "Check time": "2026-03-13T12:00:00",
+    "Report": "https://doi.org/10.17605/OSF.IO/HETV8",
+    "Title": "Maximizing Data Coverage: Fusing Street View and Oblique Imagery to Quantify Vertical Greenery Potential in Urban Areas",
+    "Work reference": "https://doi.org/10.5194/agile-giss-7-8-2026",
+    "Work authors": [
+      {
+        "name": "Aruscha Kramm",
+        "orcid": "0009-0002-7801-9388"
+      },
+      {
+        "name": "André Ludwig"
+      },
+      {
+        "name": "Bogdan Franczyk"
+      }
+    ],
+    "Codecheckers": [
+      {
+        "name": "Jeonghwan Choi",
+        "orcid": "0009-0002-5027-1151"
+      }
+    ],
+    "Summary": "Partially reproducible. The LoD2 preprocessing step (distribution of façade orientations) was reproduced successfully, confirming successful preprocessing; other manuscript outputs could be reproduced only partially.\n",
     "Source": null
   },
   {
@@ -5685,6 +5744,80 @@
       }
     ],
     "Summary": "Partial reproduction. The gt package could not be installed in the Amsterdam UMC myDRE environment (Error: Chrome debugging port not open after 10 seconds), so the gtsave() lines were commented out and the tables saved manually. Only the first rows of each table could be viewed and these were reproducible; reproducibility of the complete tables could not be verified. Two minor modifications to the original code were needed: installing missing packages and loading stringr.\n",
+    "Source": null
+  },
+  {
+    "Certificate ID": "2026-029",
+    "Repository": "github::codecheckers/Moya-2026",
+    "Repository Link": "https://github.com/codecheckers/Moya-2026",
+    "Type": "journal",
+    "Venue": "Lifecycle Journal",
+    "Check date": "2026-10-22",
+    "OpenAlex": "https://openalex.org/W7212045021",
+    "Work ISSN": "3069-2229",
+    "Work venue": "Lifecycle Journal",
+    "Work publication date": "2026-09-10",
+    "Check time": "2026-10-22",
+    "Report": "https://doi.org/10.5281/zenodo.23666248",
+    "Title": "Do Laypeople Endorse the Axioms of Inequality Measurement? Outcomes Report of a Preregistered Replication and Extension of Amiel and Cowell (1992) in a U.S. General-Population Sample",
+    "Work reference": "https://doi.org/10.71240/lcyc.829503",
+    "Work authors": [
+      {
+        "name": "Cristóbal Moya",
+        "orcid": "0000-0002-7176-4775"
+      },
+      {
+        "name": "Carsten Schröder",
+        "orcid": "0000-0002-6406-595X"
+      },
+      {
+        "name": "Philipp Lersch",
+        "orcid": "0000-0003-3863-8301"
+      }
+    ],
+    "Codecheckers": [
+      {
+        "name": "Nataliia Petliak",
+        "orcid": "0009-0008-3939-1244"
+      }
+    ],
+    "Summary": "The authors' computational reproduction workflow completed successfully and generated the expected PDF report. An initial Docker build issue was resolved by explicitly selecting the target platform.",
+    "Source": null
+  },
+  {
+    "Certificate ID": "2026-032",
+    "Repository": "github::codecheckers/jaeger-2026-codecheck",
+    "Repository Link": "https://github.com/codecheckers/jaeger-2026-codecheck",
+    "Type": "journal",
+    "Venue": "Lifecycle Journal",
+    "Check date": "2026-10-26",
+    "OpenAlex": "https://openalex.org/W4417442808",
+    "Work ISSN": "3069-2229",
+    "Work venue": "Lifecycle Journal",
+    "Work publication date": "2026-06-03",
+    "Check time": "2026-10-26T10:00:00",
+    "Report": "https://doi.org/10.5281/zenodo.23670626",
+    "Title": "Consciousness and Emotions in Non-Human Animals: Are Laypeople More or Less Skeptical than Experts?",
+    "Work reference": "https://doi.org/10.71240/lcyc.238674",
+    "Work authors": [
+      {
+        "name": "Bastian Jaeger",
+        "orcid": "0000-0002-4398-9731"
+      },
+      {
+        "name": "Stefan Leach"
+      },
+      {
+        "name": "Matthew Zipple"
+      }
+    ],
+    "Codecheckers": [
+      {
+        "name": "Karla Lozano Gonzalez",
+        "orcid": "0000-0003-0329-4668"
+      }
+    ],
+    "Summary": "Tables S1-S4 of the supplemental materials (multilevel regression models model3a, model3b, model4a, model4b) were successfully reproduced from analysis code.R and the provided data.\n",
     "Source": null
   },
   {

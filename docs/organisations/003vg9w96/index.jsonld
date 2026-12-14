@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Paris, France"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/003vg9w96/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }

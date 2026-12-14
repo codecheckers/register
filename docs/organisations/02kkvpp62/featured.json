@@ -1,5 +1,19 @@
 [
   {
+    "Certificate ID": "2026-029",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2026-029/",
+    "Certificate PDF": "https://zenodo.org/api/records/23666248/files/codecheck.pdf/content",
+    "Repository": "github::codecheckers/Moya-2026",
+    "Repository Link": "https://github.com/codecheckers/Moya-2026",
+    "Report": "https://doi.org/10.5281/zenodo.23666248",
+    "Title": "Do Laypeople Endorse the Axioms of Inequality Measurement? Outcomes Report of a Preregistered Replication and Extension of Amiel and Cowell (1992) in a U.S. General-Population Sample",
+    "Work reference": "https://doi.org/10.71240/lcyc.829503",
+    "OpenAlex": "https://openalex.org/W7212045021",
+    "Type": "journal",
+    "Venue": "Lifecycle Journal",
+    "Check date": "2026-10-22"
+  },
+  {
     "Certificate ID": "2026-025",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2026-025/",
     "Certificate PDF": "https://zenodo.org/api/records/22935939/files/codecheck.pdf/content",
@@ -121,20 +135,6 @@
     "Title": "Advancing Forest Monitoring and Assessment Through Immersive Virtual Reality",
     "Work reference": "https://doi.org/10.5194/agile-giss-4-15-2023",
     "OpenAlex": "https://openalex.org/W4379647154",
-    "Type": "conference",
-    "Venue": "AGILEGIS",
-    "Check date": "2023-06-13"
-  },
-  {
-    "Certificate ID": "2023-006",
-    "Certificate Link": "https://codecheck.org.uk/register/certs/2023-006/",
-    "Certificate PDF": "https://osf.io/download/75bu6/",
-    "Repository": "osf::d2shf",
-    "Repository Link": "https://osf.io/d2shf",
-    "Report": "https://doi.org/10.17605/OSF.IO/D2SHF",
-    "Title": "Semantic complexity of geographic questions - A comparison in terms of conceptual transformations of answers",
-    "Work reference": "https://doi.org/10.5194/agile-giss-4-10-2023",
-    "OpenAlex": "https://openalex.org/W4379794592",
     "Type": "conference",
     "Venue": "AGILEGIS",
     "Check date": "2023-06-13"

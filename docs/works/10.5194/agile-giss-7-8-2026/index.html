@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="en" xml:lang="en">
 
 <head>
 
@@ -11,7 +11,7 @@
 
 
 
-<title>CODECHECKs of Maximizing Data Coverage: Fusing Street View and Oblique Imagery to Quantify Vertical Greenery Potential in Urban Areas</title>
+<title>CODECHECKs of Maximizing Data Coverage: Fusing Street View and Oblique Imagery to Quantify Vertical Greenery Potential in Urban Areas - CODECHECK Register</title>
 
 <script src="../../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,11 +33,11 @@
 
 <link rel="stylesheet" href="../../../assets/codecheck-register.css">
 
-<meta property="og:title" content="CODECHECK Register">
+<meta property="og:title" content="CODECHECKs of Maximizing Data Coverage: Fusing Street View and Oblique Imagery to Quantify Vertical Greenery Potential in Urban Areas">
 <meta name="author" content="Stephen Eglen &amp; Daniel Nüst">
 <meta name="generator" content="codecheck">
 
-<meta property="og:url" content="https://codecheck.org.uk/register/">
+<meta property="og:url" content="https://codecheck.org.uk/register/works/10.5194/agile-giss-7-8-2026/">
 <meta property="og:site_name" content="CODECHECK Register">
 <meta property="og:description" content="CODECHECK is a process for independent execution of computations underlying scholarly research articles.">
 <meta property="og:type" content="website">
@@ -54,7 +54,7 @@
 <link rel="describedby" href="https://www.wikidata.org/wiki/Special:EntityData/Q141269478.json" type="application/json">
 <link rel="alternate" href="register.json" type="application/json">
 <link rel="alternate" href="register.md" type="text/markdown">
-<link rel="license" href="https://opendatacommons.org/licenses/by/1-0/">
+<link rel="license" href="https://creativecommons.org/publicdomain/zero/1.0/">
 
 <!-- Schema.org metadata for CODECHECK certificate -->
 <script type="application/ld+json">{
@@ -80,7 +80,12 @@
           "@type": "Person",
           "name": "Bogdan Franczyk"
         }
-      ]
+      ],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/works/10.5194/agile-giss-7-8-2026/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "Review",
@@ -220,9 +225,9 @@ pre code {
     <nav class="navbar-menu">
       <a href="../../../index.html" class="nav-link" title="Browse all CODECHECK certificates">Checks</a>
       <a href="../../../venues/index.html" class="nav-link" title="Browse venues that have hosted a CODECHECK">Venues</a>
-      <a href="../../../works/index.html" class="nav-link active" title="Browse checked papers">Works</a>
-      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a paper">People</a>
-      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a paper">Organisations</a>
+      <a href="../../../works/index.html" class="nav-link active" title="Browse checked works">Works</a>
+      <a href="../../../persons/index.html" class="nav-link" title="Browse people who authored or checked a work">People</a>
+      <a href="../../../organisations/index.html" class="nav-link" title="Browse organisations whose people authored or checked a work">Organisations</a>
       <a href="../../../statistics/index.html" class="nav-link" title="View register statistics">Statistics</a>
       <a href="https://codecheck.org.uk/" class="nav-link" title="About the CODECHECK project">About</a>
     </nav>
@@ -249,6 +254,7 @@ Potential in Urban Areas</h1>
 
 
 <div class="venue-metadata">
+<div class="work-metadata-columns">
 <div class="venue-metadata-text">
 <ul class="venue-metadata-list">
 <li>
@@ -258,8 +264,7 @@ Potential in Urban Areas</h1>
 title="Type from the DOI&#39;s Crossref record">Journal article</span>
 </li>
 <li>
-<span class="venue-metadata-label">Work publication date:</span>
-2026-06-10
+<span class="venue-metadata-label">Publication:</span> 2026-06-10
 </li>
 <li>
 <span class="venue-metadata-label">OpenAlex:</span>
@@ -281,6 +286,51 @@ Ludwig, Bogdan Franczyk
 <span class="venue-metadata-label">Checked:</span> 1 time on 2026-03-13
 </li>
 </ul>
+</div>
+<div id="work-abstract" class="work-abstract">
+<p>
+<span class="venue-metadata-label">Abstract:</span> <i>Obtained from
+<a href="https://www.crossref.org/">Crossref</a>
+<a class="license-link" href="../../../licensing/index.html#crossref" title="Licensing of data from Crossref" aria-label="Licensing of data from Crossref">⚖️</a>.
+Licence of the work:
+<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
+</p>
+<div class="text-box work-abstract-text">
+Abstract. As urbanization intensifies globally, the Urban Heat Island
+(UHI) effect has emerged as a critical environmental challenge, inducing
+higher energy demands, compromised air quality, and significant public
+health risks. Vertical Greenery Systems (VGS) such as green facades and
+living walls, offer a spatially efficient adaptation strategy by
+utilizing vertical surface areas of the built environment for thermal
+regulation and microclimatic improvement, yet the absence of
+data-integrative methods hinders large-scale evaluation of factors
+defining a surface’s suitability for VGS. Previous methodologies for
+estimating city-wide greening potential have successfully integrated
+semantic 3D city models (LoD2) with Street View Imagery (SVI) to derive
+key suitability factors such as Window-to-Wall Ratio (WWR) and Solid
+Wall Area (SWA). However, these approaches are inherently limited by the
+sparse spatial coverage of SVI, which is restricted to navigable road
+networks, leaving rear facades and inner courtyards unassessed, and
+which is frequently obstructed by foreground occlusion, leading to
+errors in the factor calculation. This consecutive work introduces a
+robust computational method that enhances the existing LoD2-SVI pipeline
+with Oblique Aerial Imagery extending the potential estimation to over
+90% of the urban building stock. To mitigate occlusion and resolution
+disparities, we propose a multi-view fusion algorithm that aggregates
+detections across multiple views within one perspective and further
+across two perspectives. Our evaluation demonstrates that both data
+sources deliver comparable results when assessing identical facades.
+Further, our fusion approach significantly reduces systematic biases
+found in single-source estimations. Ultimately, while the fusion
+approach maximizes assessment reliability for walls with dual coverage,
+the integration of oblique imagery remains critical for scalability.
+Although it yields lower feature fidelity than street view, it provides
+the only viable means to assess surfaces lying beyond the navigable road
+network. Reproducibility review available at: <a
+href="https://doi.org/10.17605/OSF.IO/HETV8"
+class="uri">https://doi.org/10.17605/OSF.IO/HETV8</a>
+</div>
+</div>
 </div>
 </div>
 <table>
@@ -329,16 +379,12 @@ href="../../../venues/conferences">Conference</a></td>
 
 <!-- based on footer from https://codecheck.org.uk/ on 2020-04-14 -->
 <div class="footer-content">
-    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a
-            href="https://github.com/codecheckers/"><i class="fa fa-github"></i> codecheckers</a> | <a
-            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo"></i> Zenodo Community</a> | <a
-            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask"></i> ResearchEquals Collection</a></p>
+    <p><strong><a href="https://codecheck.org.uk/">https://codecheck.org.uk/</a></strong> | <a class="footer-icon-link"
+            href="https://github.com/codecheckers/"><i class="fa fa-github footer-icon" aria-hidden="true"></i>codecheckers</a> | <a class="footer-icon-link"
+            href="https://zenodo.org/communities/codecheck/"><i class="ai ai-zenodo footer-icon" aria-hidden="true"></i>Zenodo Community</a> | <a class="footer-icon-link"
+            href="https://doi.org/10.53962/qtrx-1a"><i class="fa fa-flask footer-icon" aria-hidden="true"></i>ResearchEquals Collection</a></p>
 
-    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Published under <a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    <p><a
-            href="https://creativecommons.org/licenses/by-sa/4.0/"><img title="license logo CC BY-SA 4.0"
-                src="https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg"></a>
-    </p>
+    <p>© <a href="mailto:team@cdchck.science">team@cdchck.science</a> | Register data dedicated to the public domain under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> | <a class="footer-icon-link" href="../../../licensing/index.html"><span class="footer-icon" aria-hidden="true">&#9878;&#65039;</span>Licensing and data sources</a></p>
 
     <p><a href="https://doi.org/10.5281/zenodo.4059767"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.4059767.svg" alt="DOI of Zenodo Deposit"></a></p>
 

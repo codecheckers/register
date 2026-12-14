@@ -5,7 +5,12 @@
       "@type": "Person",
       "@id": "https://orcid.org/0000-0002-9028-681X",
       "name": "Sarah Valentin",
-      "sameAs": "https://www.wikidata.org/entity/Q97591213"
+      "sameAs": "https://www.wikidata.org/entity/Q97591213",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0000-0002-9028-681X/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
     },
     {
       "@type": "ScholarlyArticle",

@@ -9,5 +9,10 @@
   "location": {
     "@type": "Place",
     "address": "Hamburg, Germany"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/01fzsd381/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
   }
 }
