@@ -1,6 +1,6 @@
 {
   "source": "https://codecheck.org.uk/register/persons/0000-0002-0024-5046/register.json",
-  "cert_count": 26,
+  "cert_count": 27,
   "person": {
     "name": "Daniel Nüst",
     "orcid": "0000-0002-0024-5046",
@@ -10,7 +10,7 @@
     "fields": ["geospatial data analysis", "containers"],
     "languages": ["R", "Python", "JavaScript", "Java"],
     "works_authored": 1,
-    "checks_conducted": 25,
+    "checks_conducted": 26,
     "venues": [
       {
         "name": "AGILEGIS",
@@ -30,7 +30,7 @@
       {
         "name": "Lifecycle Journal",
         "type": "journal",
-        "cert_count": 1
+        "cert_count": 2
       },
       {
         "name": "codecheck",
@@ -60,7 +60,7 @@
     "2025": {
       "community": 1,
       "conference": 2,
-      "journal": 1
+      "journal": 2
     },
     "2026": {
       "conference": 1,
@@ -71,17 +71,17 @@
     "2020": 12,
     "2021": 5,
     "2022": 3,
-    "2025": 4,
+    "2025": 5,
     "2026": 2
   },
   "checks_cumulative": {
     "2020": 12,
     "2021": 17,
     "2022": 20,
-    "2025": 24,
-    "2026": 26
+    "2025": 25,
+    "2026": 27
   },
-  "interval_n": 26,
+  "interval_n": 27,
   "interval_excluded": 0,
   "interval_points": [
     {
@@ -169,6 +169,10 @@
       "days": 29
     },
     {
+      "id": "2025-005",
+      "days": -13
+    },
+    {
       "id": "2025-008",
       "days": -3
     },
@@ -190,7 +194,7 @@
     }
   ],
   "interval_buckets": {
-    "Before publication": 11,
+    "Before publication": 12,
     "0-1mo": 10,
     "1-3mo": 1,
     "3-6mo": 0,
@@ -200,8 +204,8 @@
     "5y+": 4
   },
   "interval_summary": {
-    "pct_before_publication": 42,
-    "pct_within_6mo": 42,
+    "pct_before_publication": 44,
+    "pct_within_6mo": 41,
     "max_years": 38
   },
   "venues_per_year": {
@@ -246,7 +250,7 @@
     },
     "2025": {
       "researchequals": 3,
-      "zenodo": 1
+      "zenodo": 2
     },
     "2026": {
       "researchequals": 1,
@@ -272,12 +276,12 @@
     "2025": {
       "osf": 14,
       "researchequals": 3,
-      "zenodo": 7
+      "zenodo": 8
     },
     "2026": {
       "osf": 14,
       "researchequals": 4,
-      "zenodo": 8
+      "zenodo": 9
     }
   },
   "venues_detail": [
@@ -342,7 +346,7 @@
       "longname": "Lifecycle Journal",
       "year_range": "2025",
       "label": "lifecycle journal",
-      "cert_count": 1,
+      "cert_count": 2,
       "page_type": "journal",
       "page_type_plural": "journals",
       "page_slug": "Lifecycle%20Journal",
@@ -390,7 +394,7 @@
     {
       "name": "unknown",
       "venue_count": 2,
-      "cert_count": 5
+      "cert_count": 6
     }
   ]
 }

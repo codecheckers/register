@@ -50,7 +50,7 @@
     "repository": "github::codecheckers/HeinrichsEtAl_JVis_2026",
     "report": "https://doi.org/10.5281/zenodo.22094773",
     "type": "community",
-    "venue": "preprint",
+    "venue": "codecheck",
     "summary": "The bulk of this project is a set of Rscripts. There is also a python package that comes in the authors’ repository, and some Juypyter notebooks. There was some work involved to reproduce the environment on my machine (a mac laptop). However, following feeback with the authors, these issues were resolved and the reproduction was successful.\n",
     "manifest": [
       {

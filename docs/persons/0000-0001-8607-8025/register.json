@@ -55,7 +55,7 @@
     "Work reference": "https://web.archive.org/web/20200420185137/https://cmmid.github.io/topics/covid19/control-measures/report/uk_scenario_modelling_preprint_2020_04_01.pdf",
     "OpenAlex": null,
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-04-09",
     "Role": "codechecker"
   },
@@ -70,7 +70,7 @@
     "Work reference": "https://cmmid.github.io/topics/covid19/reports/bbc_contact_tracing.pdf",
     "OpenAlex": null,
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-04-26",
     "Role": "codechecker"
   },
@@ -85,7 +85,7 @@
     "Work reference": "https://doi.org/10.25561/77482",
     "OpenAlex": "https://openalex.org/W3023441241",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-05-29",
     "Role": "codechecker"
   },
@@ -115,7 +115,7 @@
     "Work reference": "https://doi.org/10.25561/79231",
     "OpenAlex": "https://openalex.org/W3034840651",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-06-14",
     "Role": "codechecker"
   },
@@ -145,7 +145,7 @@
     "Work reference": "https://doi.org/10.48550/arXiv.2104.00718",
     "OpenAlex": "https://openalex.org/W3152182812",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2021-04-27",
     "Role": "author"
   },
@@ -175,7 +175,7 @@
     "Work reference": "https://doi.org/10.1101/2023.07.11.548542",
     "OpenAlex": "https://openalex.org/W4389166412",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2023-09-18",
     "Role": "codechecker"
   },
@@ -190,7 +190,7 @@
     "Work reference": "https://doi.org/10.1038/s41598-023-48241-y",
     "OpenAlex": "https://openalex.org/W4389674756",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2023-11-26",
     "Role": "codechecker"
   },
@@ -205,7 +205,7 @@
     "Work reference": "https://doi.org/10.1098/rsos.191613",
     "OpenAlex": "https://openalex.org/W4399759705",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2024-03-15",
     "Role": "codechecker"
   },
@@ -265,7 +265,7 @@
     "Work reference": "https://doi.org/10.1167/jov.26.10.14",
     "OpenAlex": "https://openalex.org/W7221791361",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2026-08-21",
     "Role": "codechecker"
   }

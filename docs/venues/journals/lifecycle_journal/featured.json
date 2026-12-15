@@ -38,13 +38,13 @@
   {
     "Certificate ID": "2025-005",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2025-005/",
-    "Certificate PDF": null,
+    "Certificate PDF": "https://zenodo.org/api/records/15323262/files/codecheck.pdf/content",
     "Repository": "zenodo::15323262",
     "Repository Link": "https://zenodo.org/records/15323262",
-    "Report": null,
-    "Title": null,
-    "Work reference": null,
+    "Report": "https://doi.org/10.5281/zenodo.15323262",
+    "Title": "Verification Report of Zhao et al. (2023) ‘Effect of Acceptance and Commitment Therapy for depressive disorders: a meta-analysis’",
+    "Work reference": "https://doi.org/10.71240/lcyc.052239",
     "OpenAlex": "https://openalex.org/W4408260519",
-    "Check date": null
+    "Check date": "2025-05-15"
   }
 ]

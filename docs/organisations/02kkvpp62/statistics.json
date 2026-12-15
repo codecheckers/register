@@ -1,9 +1,9 @@
 {
   "source": "https://codecheck.org.uk/register/organisations/02kkvpp62/register.json",
   "cert_count": 11,
-  "venue_count": 5,
+  "venue_count": 4,
   "venues_per_type": {
-    "community": 3,
+    "community": 2,
     "conference": 1,
     "journal": 1
   },
@@ -97,12 +97,12 @@
   "venues_per_year": {
     "2023": 1,
     "2024": 2,
-    "2026": 4
+    "2026": 3
   },
   "venues_cumulative": {
     "2023": 1,
     "2024": 2,
-    "2026": 5
+    "2026": 4
   },
   "codechecker_count": 8,
   "codecheckers_per_year": {
@@ -162,7 +162,7 @@
       "longname": "CODECHECK",
       "year_range": "2026",
       "label": "community",
-      "cert_count": 2,
+      "cert_count": 3,
       "page_type": "community",
       "page_type_plural": "communities",
       "page_slug": "codecheck",
@@ -180,20 +180,6 @@
       "page_type": "community",
       "page_type_plural": "communities",
       "page_slug": "codecheck%20NL",
-      "logo_url": null,
-      "website_url": null,
-      "policy_url": null,
-      "publisher": null
-    },
-    {
-      "name": "preprint",
-      "longname": "Preprint",
-      "year_range": "2026",
-      "label": "preprint",
-      "cert_count": 1,
-      "page_type": "community",
-      "page_type_plural": "communities",
-      "page_slug": "preprint",
       "logo_url": null,
       "website_url": null,
       "policy_url": null,
@@ -222,7 +208,7 @@
     },
     {
       "name": "unknown",
-      "venue_count": 4,
+      "venue_count": 3,
       "cert_count": 5
     }
   ]

@@ -43,7 +43,7 @@
     "repository": "github::codecheckers/LazarEtAl_RSocOpenSci_2024",
     "report": "https://doi.org/10.5281/zenodo.10823246",
     "type": "community",
-    "venue": "preprint",
+    "venue": "codecheck",
     "summary": "R code to generate all of the key figures in the paper.\n",
     "manifest": [
       {

@@ -47,7 +47,7 @@
     "repository": "github::codecheckers/Spitschan2020_bioRxiv",
     "report": "https://doi.org/10.5281/zenodo.3947959",
     "type": "community",
-    "venue": "preprint",
+    "venue": "codecheck",
     "summary": "This reproduction successfully reproduced all figures output by the original code. All original MATLAB code was provided and the reproduction had a small compute time.\n",
     "manifest": [
       {

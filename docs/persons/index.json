@@ -13,11 +13,11 @@
     "Name": "Daniel Nüst",
     "ORCID": "0000-0002-0024-5046",
     "Works authored": 1,
-    "Checks conducted": 25,
+    "Checks conducted": 26,
     "Check types": {
       "conference": 17,
-      "community": 4,
-      "journal": 4
+      "journal": 5,
+      "community": 4
     }
   },
   {
@@ -1499,6 +1499,20 @@
   {
     "Name": "David Prinsloo",
     "ORCID": "0000-0001-6052-9692",
+    "Works authored": 1,
+    "Checks conducted": 0,
+    "Check types": []
+  },
+  {
+    "Name": "Ian Hussey",
+    "ORCID": "0000-0001-8906-7559",
+    "Works authored": 1,
+    "Checks conducted": 0,
+    "Check types": []
+  },
+  {
+    "Name": "Malte Elson",
+    "ORCID": "0000-0001-7806-9583",
     "Works authored": 1,
     "Checks conducted": 0,
     "Check types": []

@@ -7,7 +7,7 @@
     "title": "Beyond colour gamuts: Novel metrics for the reproduction of photoreceptor signals",
     "openalex": "https://openalex.org/W3133925542",
     "wikidata": "Q141668949",
-    "venues": "preprint",
+    "venues": "codecheck",
     "check_count": 1,
     "authors": [
       {
@@ -92,16 +92,16 @@
   },
   "venues_detail": [
     {
-      "name": "preprint",
-      "longname": "Preprint",
+      "name": "codecheck",
+      "longname": "CODECHECK",
       "year_range": "2026",
-      "label": "preprint",
+      "label": "community",
       "cert_count": 1,
       "page_type": "community",
       "page_type_plural": "communities",
-      "page_slug": "preprint",
-      "logo_url": null,
-      "website_url": null,
+      "page_slug": "codecheck",
+      "logo_url": "https://codecheck.org.uk/img/codecheck_logo.svg",
+      "website_url": "https://codecheck.org.uk",
       "policy_url": null,
       "publisher": null
     }

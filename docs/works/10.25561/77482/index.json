@@ -7,7 +7,7 @@
     "title": "Report 9: Impact of non-pharmaceutical interventions (NPIs) to reduce COVID-19 mortality and healthcare demand. March 16, 2020.",
     "openalex": "https://openalex.org/W3023441241",
     "wikidata": "Q87803531",
-    "venues": "preprint",
+    "venues": "codecheck",
     "check_count": 1,
     "authors": [
       {
@@ -84,16 +84,16 @@
   },
   "venues_detail": [
     {
-      "name": "preprint",
-      "longname": "Preprint",
+      "name": "codecheck",
+      "longname": "CODECHECK",
       "year_range": "2020",
-      "label": "preprint",
+      "label": "community",
       "cert_count": 1,
       "page_type": "community",
       "page_type_plural": "communities",
-      "page_slug": "preprint",
-      "logo_url": null,
-      "website_url": null,
+      "page_slug": "codecheck",
+      "logo_url": "https://codecheck.org.uk/img/codecheck_logo.svg",
+      "website_url": "https://codecheck.org.uk",
       "policy_url": null,
       "publisher": null
     }

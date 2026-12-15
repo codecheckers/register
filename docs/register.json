@@ -132,7 +132,7 @@
     "Work venue": null,
     "Work publication date": "2020-04-04",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-04-09"
   },
   {
@@ -149,7 +149,7 @@
     "Work venue": null,
     "Work publication date": "2020-05-27",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-04-26"
   },
   {
@@ -166,7 +166,7 @@
     "Work venue": "Spiral (Imperial College London)",
     "Work publication date": "2020-03-16",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-05-29"
   },
   {
@@ -200,7 +200,7 @@
     "Work venue": "Spiral (Imperial College London)",
     "Work publication date": "2020-12-03",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-06-14"
   },
   {
@@ -217,7 +217,7 @@
     "Work venue": "bioRxiv (Cold Spring Harbor Laboratory)",
     "Work publication date": "2020-06-03",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-07-14"
   },
   {
@@ -438,7 +438,7 @@
     "Work venue": "arXiv",
     "Work publication date": "2021-04-01",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2021-04-27"
   },
   {
@@ -1135,7 +1135,7 @@
     "Work venue": "bioRxiv (Cold Spring Harbor Laboratory)",
     "Work publication date": "2023-07-12",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2023-09-18"
   },
   {
@@ -1152,7 +1152,7 @@
     "Work venue": "Scientific Reports",
     "Work publication date": "2023-12-13",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2023-11-26"
   },
   {
@@ -1169,7 +1169,7 @@
     "Work venue": "Royal Society Open Science",
     "Work publication date": "2024-06-01",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2024-03-15"
   },
   {
@@ -1634,19 +1634,19 @@
   {
     "Certificate ID": "2025-005",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2025-005/",
-    "Certificate PDF": null,
+    "Certificate PDF": "https://zenodo.org/api/records/15323262/files/codecheck.pdf/content",
     "Repository": "zenodo::15323262",
     "Repository Link": "https://zenodo.org/records/15323262",
-    "Report": null,
-    "Title": null,
-    "Work reference": null,
+    "Report": "https://doi.org/10.5281/zenodo.15323262",
+    "Title": "Verification Report of Zhao et al. (2023) ‘Effect of Acceptance and Commitment Therapy for depressive disorders: a meta-analysis’",
+    "Work reference": "https://doi.org/10.71240/lcyc.052239",
     "OpenAlex": "https://openalex.org/W4408260519",
-    "Work ISSN": null,
-    "Work venue": "PsyArXiv (OSF Preprints)",
-    "Work publication date": "2025-03-09",
+    "Work ISSN": "3069-2229",
+    "Work venue": "Lifecycle Journal",
+    "Work publication date": "2025-05-28",
     "Type": "journal",
     "Venue": "Lifecycle Journal",
-    "Check date": null
+    "Check date": "2025-05-15"
   },
   {
     "Certificate ID": "2025-006",
@@ -2308,7 +2308,7 @@
     "Work venue": "Journal of Vision",
     "Work publication date": "2026-10-14",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2026-08-21"
   },
   {
@@ -2325,7 +2325,7 @@
     "Work venue": "bioRxiv (Cold Spring Harbor Laboratory)",
     "Work publication date": "2021-03-01",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2026-09-26"
   },
   {

@@ -55,12 +55,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://codecheck.org.uk/register/venues/communities/preprint/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://codecheck.org.uk/register/venues/communities/nature/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -644,6 +638,12 @@
   </url>
   <url>
     <loc>https://codecheck.org.uk/register/works/10.5281/zenodo.1327348/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codecheck.org.uk/register/works/10.71240/lcyc.052239/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2155,6 +2155,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://codecheck.org.uk/register/persons/0000-0001-8906-7559/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codecheck.org.uk/register/persons/0000-0001-7806-9583/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://codecheck.org.uk/register/persons/0000-0003-2873-0139/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -3266,6 +3278,12 @@
   </url>
   <url>
     <loc>https://codecheck.org.uk/register/organisations/042aqky30/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://codecheck.org.uk/register/organisations/02k7v4d05/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

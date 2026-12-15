@@ -41,7 +41,7 @@
     "repository": "github::codecheckers/covid-report9",
     "report": "https://doi.org/10.5281/zenodo.3865491",
     "type": "community",
-    "venue": "preprint",
+    "venue": "codecheck",
     "summary": "Replication of key findings from Report 9 using CovidSim reimplementation.\n",
     "manifest": [
       {

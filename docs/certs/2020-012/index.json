@@ -43,7 +43,7 @@
     "repository": "github::codecheckers/covid19model-report23",
     "report": "https://doi.org/10.5281/zenodo.3893617",
     "type": "community",
-    "venue": "preprint",
+    "venue": "codecheck",
     "summary": "R code for this paper shared with an earlier codecheck certifice (2020-011) from the same codebase.\n",
     "manifest": [
       {

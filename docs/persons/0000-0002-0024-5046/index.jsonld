@@ -225,6 +225,16 @@
     },
     {
       "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2025-005/",
+      "name": "CODECHECK Certificate 2025-005",
+      "url": "https://codecheck.org.uk/register/certs/2025-005/",
+      "author": {
+        "@id": "https://orcid.org/0000-0002-0024-5046"
+      },
+      "datePublished": "2025-05-15"
+    },
+    {
+      "@type": "Review",
       "@id": "https://codecheck.org.uk/register/certs/2025-008/",
       "name": "CODECHECK Certificate 2025-008",
       "url": "https://codecheck.org.uk/register/certs/2025-008/",

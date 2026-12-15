@@ -40,7 +40,7 @@
     "repository": "github::codecheckers/covid-uk",
     "report": "http://doi.org/10.5281/zenodo.3746024",
     "type": "community",
-    "venue": "preprint",
+    "venue": "codecheck",
     "summary": "Analysis steps took several days; otherwise mostly straightforward.",
     "manifest": [
       {

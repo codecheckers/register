@@ -68,7 +68,7 @@
     "repository": "github::codecheckers/leba-manuscript",
     "report": "https://doi.org/10.5281/zenodo.10213244",
     "type": "community",
-    "venue": "preprint",
+    "venue": "codecheck",
     "summary": "Comprehensive reproduction of RMarkdown document; biggest concerns found with Linux versions of R package \"gt\".\n",
     "manifest": [
       {

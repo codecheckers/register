@@ -13,9 +13,9 @@
     "checks_conducted": 0,
     "venues": []
   },
-  "venue_count": 3,
+  "venue_count": 2,
   "venues_per_type": {
-    "community": 3
+    "community": 2
   },
   "checks_per_type_per_year": {
     "2020": {
@@ -102,13 +102,13 @@
     "2020": 1,
     "2023": 1,
     "2024": 2,
-    "2026": 2
+    "2026": 1
   },
   "venues_cumulative": {
     "2020": 1,
     "2023": 1,
     "2024": 2,
-    "2026": 3
+    "2026": 2
   },
   "codechecker_count": 5,
   "codecheckers_per_year": {
@@ -155,9 +155,9 @@
     {
       "name": "codecheck",
       "longname": "CODECHECK",
-      "year_range": "2026",
+      "year_range": "2020-2026",
       "label": "community",
-      "cert_count": 2,
+      "cert_count": 8,
       "page_type": "community",
       "page_type_plural": "communities",
       "page_slug": "codecheck",
@@ -179,26 +179,12 @@
       "website_url": null,
       "policy_url": null,
       "publisher": null
-    },
-    {
-      "name": "preprint",
-      "longname": "Preprint",
-      "year_range": "2020-2026",
-      "label": "preprint",
-      "cert_count": 6,
-      "page_type": "community",
-      "page_type_plural": "communities",
-      "page_slug": "preprint",
-      "logo_url": null,
-      "website_url": null,
-      "policy_url": null,
-      "publisher": null
     }
   ],
   "publishers": [
     {
       "name": "unknown",
-      "venue_count": 3,
+      "venue_count": 2,
       "cert_count": 9
     }
   ]

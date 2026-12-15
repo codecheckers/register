@@ -12,6 +12,18 @@
     "Check date": "2026-11-03"
   },
   {
+    "Certificate ID": "2026-024",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2026-024/",
+    "Certificate PDF": "https://zenodo.org/api/records/23166593/files/codecheck.pdf/content",
+    "Repository": "github::codecheckers/SchneiderMorimotoEtAl_ColorResAppl_2026",
+    "Repository Link": "https://github.com/codecheckers/SchneiderMorimotoEtAl_ColorResAppl_2026",
+    "Report": "https://doi.org/10.5281/zenodo.23166593",
+    "Title": "Beyond colour gamuts: Novel metrics for the reproduction of photoreceptor signals",
+    "Work reference": "https://doi.org/10.1101/2021.02.27.433203",
+    "OpenAlex": "https://openalex.org/W3133925542",
+    "Check date": "2026-09-26"
+  },
+  {
     "Certificate ID": "2026-025",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2026-025/",
     "Certificate PDF": "https://zenodo.org/api/records/22935939/files/codecheck.pdf/content",
@@ -22,6 +34,18 @@
     "Work reference": "https://doi.org/10.1038/s44323-026-00108-x",
     "OpenAlex": "https://openalex.org/W7222584248",
     "Check date": "2026-09-20"
+  },
+  {
+    "Certificate ID": "2026-023",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2026-023/",
+    "Certificate PDF": "https://zenodo.org/api/records/22094773/files/codecheck.pdf/content",
+    "Repository": "github::codecheckers/HeinrichsEtAl_JVis_2026",
+    "Repository Link": "https://github.com/codecheckers/HeinrichsEtAl_JVis_2026",
+    "Report": "https://doi.org/10.5281/zenodo.22094773",
+    "Title": "Circadian timing does not modulate human temporal contrast sensitivity",
+    "Work reference": "https://doi.org/10.1167/jov.26.10.14",
+    "OpenAlex": "https://openalex.org/W7221791361",
+    "Check date": "2026-08-21"
   },
   {
     "Certificate ID": "2026-019",
@@ -72,51 +96,27 @@
     "Check date": "2024-10-15"
   },
   {
-    "Certificate ID": "2022-001",
-    "Certificate Link": "https://codecheck.org.uk/register/certs/2022-001/",
-    "Certificate PDF": "https://zenodo.org/api/records/6043785/files/codecheck.pdf/content",
-    "Repository": "github::codecheckers/GWR-in-educational-planning",
-    "Repository Link": "https://github.com/codecheckers/GWR-in-educational-planning",
-    "Report": "https://doi.org/10.5281/zenodo.6043785",
-    "Title": "Geographically Weighted Regressions for prioritizing educational planning, policies, and interventions",
-    "Work reference": "http://www.iiep.unesco.org/en/publication/geographically-weighted-regressions-prioritizing-educational-planning-policies-and",
-    "OpenAlex": null,
-    "Check date": "2022-01-19"
+    "Certificate ID": "2024-001",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2024-001/",
+    "Certificate PDF": "https://zenodo.org/api/records/10823246/files/codecheck.pdf/content",
+    "Repository": "github::codecheckers/LazarEtAl_RSocOpenSci_2024",
+    "Repository Link": "https://github.com/codecheckers/LazarEtAl_RSocOpenSci_2024",
+    "Report": "https://doi.org/10.5281/zenodo.10823246",
+    "Title": "Regulation of pupil size in natural vision across the human lifespan",
+    "Work reference": "https://doi.org/10.1098/rsos.191613",
+    "OpenAlex": "https://openalex.org/W4399759705",
+    "Check date": "2024-03-15"
   },
   {
-    "Certificate ID": "2020-015",
-    "Certificate Link": "https://codecheck.org.uk/register/certs/2020-015/",
-    "Certificate PDF": "https://zenodo.org/api/records/3978402/files/codecheck.pdf/content",
-    "Repository": "github::codecheckers/Liou-and-Bateman",
-    "Repository Link": "https://github.com/codecheckers/Liou-and-Bateman",
-    "Report": "https://doi.org/10.5281/zenodo.3978402",
-    "Title": "A model for focal seizure onset, propagation, evolution, and progression",
-    "Work reference": "https://doi.org/10.7554/eLife.50927",
-    "OpenAlex": "https://openalex.org/W3012706327",
-    "Check date": "2020-08-04"
-  },
-  {
-    "Certificate ID": "2020-014",
-    "Certificate Link": "https://codecheck.org.uk/register/certs/2020-014/",
-    "Certificate PDF": "https://zenodo.org/api/records/3967326/files/codecheck.pdf/content",
-    "Repository": "github::codecheckers/Sadeh-and-Clopath",
-    "Repository Link": "https://github.com/codecheckers/Sadeh-and-Clopath",
-    "Report": "https://doi.org/10.5281/zenodo.3967326",
-    "Title": "Patterned perturbation of inhibition can reveal the dynamical structure of neural processing",
-    "Work reference": "https://doi.org/10.7554/eLife.52757",
-    "OpenAlex": "https://openalex.org/W3008505973",
-    "Check date": "2020-07-28"
-  },
-  {
-    "Certificate ID": "2020-005",
-    "Certificate Link": "https://codecheck.org.uk/register/certs/2020-005/",
-    "Certificate PDF": "https://zenodo.org/api/records/3959175/files/codecheck.pdf/content",
-    "Repository": "github::codecheckers/Larisch-reproduction",
-    "Repository Link": "https://github.com/codecheckers/Larisch-reproduction",
-    "Report": "https://doi.org/10.5281/zenodo.3959175",
-    "Title": "[Re] Connectivity reflects coding: a model of voltage-based STDP with homeostasis",
-    "Work reference": "https://doi.org/10.5281/zenodo.3538217",
-    "OpenAlex": "https://openalex.org/W3206275069",
-    "Check date": "2020-07-23"
+    "Certificate ID": "2023-012",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2023-012/",
+    "Certificate PDF": "https://zenodo.org/api/records/10213244/files/codecheck.pdf/content",
+    "Repository": "github::codecheckers/leba-manuscript",
+    "Repository Link": "https://github.com/codecheckers/leba-manuscript",
+    "Report": "https://doi.org/10.5281/zenodo.10213244",
+    "Title": "An inventory of human light exposure related behaviour",
+    "Work reference": "https://doi.org/10.1038/s41598-023-48241-y",
+    "OpenAlex": "https://openalex.org/W4389674756",
+    "Check date": "2023-11-26"
   }
 ]

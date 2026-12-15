@@ -10,7 +10,7 @@
     "Work reference": "https://doi.org/10.1101/2021.02.27.433203",
     "OpenAlex": "https://openalex.org/W3133925542",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2026-09-26",
     "Role": "author"
   },
@@ -40,7 +40,7 @@
     "Work reference": "https://doi.org/10.1167/jov.26.10.14",
     "OpenAlex": "https://openalex.org/W7221791361",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2026-08-21",
     "Role": "author"
   },
@@ -85,7 +85,7 @@
     "Work reference": "https://doi.org/10.1098/rsos.191613",
     "OpenAlex": "https://openalex.org/W4399759705",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2024-03-15",
     "Role": "author"
   },
@@ -100,7 +100,7 @@
     "Work reference": "https://doi.org/10.1038/s41598-023-48241-y",
     "OpenAlex": "https://openalex.org/W4389674756",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2023-11-26",
     "Role": "author"
   },
@@ -115,7 +115,7 @@
     "Work reference": "https://doi.org/10.1101/2020.06.02.129502",
     "OpenAlex": "https://openalex.org/W3183688969",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-07-14",
     "Role": "author"
   },
@@ -130,7 +130,7 @@
     "Work reference": "https://doi.org/10.1101/2020.06.02.129502",
     "OpenAlex": "https://openalex.org/W3183688969",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2020-07-14",
     "Role": "author"
   }

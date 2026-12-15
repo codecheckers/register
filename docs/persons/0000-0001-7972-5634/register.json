@@ -10,7 +10,7 @@
     "Work reference": "https://doi.org/10.1038/s41598-023-48241-y",
     "OpenAlex": "https://openalex.org/W4389674756",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2023-11-26",
     "Role": "author"
   },
@@ -25,7 +25,7 @@
     "Work reference": "https://doi.org/10.1098/rsos.191613",
     "OpenAlex": "https://openalex.org/W4399759705",
     "Type": "community",
-    "Venue": "preprint",
+    "Venue": "codecheck",
     "Check date": "2024-03-15",
     "Role": "author"
   }

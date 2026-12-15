@@ -1,13 +1,8 @@
 [
   {
     "Community name": "CODECHECK",
-    "No. of codechecks": 14,
+    "No. of codechecks": 25,
     "codechecks": "https://codecheck.org.uk/register/venues/communities/codecheck/register.json"
-  },
-  {
-    "Community name": "Preprint",
-    "No. of codechecks": 11,
-    "codechecks": "https://codecheck.org.uk/register/venues/communities/preprint/register.json"
   },
   {
     "Community name": "Nature",

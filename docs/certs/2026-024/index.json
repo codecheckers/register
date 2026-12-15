@@ -51,7 +51,7 @@
     "repository": "github::codecheckers/SchneiderMorimotoEtAl_ColorResAppl_2026",
     "report": "https://doi.org/10.5281/zenodo.23166593",
     "type": "community",
-    "venue": "preprint",
+    "venue": "codecheck",
     "summary": "The code check was straightforward. Only the toolboxes \"Statistics and Machine Learning\" and \"Image Processing\" needed to be added in contrast to what was stated in the README.\nAlso the preprint was not up-to-date with the code of the repository but the authors provided the current version upon request.\n",
     "manifest": [
       {
