@@ -13,21 +13,13 @@
 
 <title>CODECHECK Certificate 2024-023 - CODECHECK Register</title>
 
-<script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<link href="../../libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
-<script src="../../libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
-<script src="../../libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
-<script src="../../libs/bootstrap-3.3.5/shim/respond.min.js"></script>
-<style>h1 {font-size: 34px;}
-       h1.title {font-size: 38px;}
-       h2 {font-size: 30px;}
-       h3 {font-size: 24px;}
-       h4 {font-size: 18px;}
-       h5 {font-size: 16px;}
-       h6 {font-size: 12px;}
-       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
-       pre:not([class]) { background-color: white }</style>
+<script src="../../libs/jquery-3.7.1/jquery-3.7.1.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<link href="../../libs/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet" />
+<script src="../../libs/bootstrap-5.3.8/bootstrap.bundle.min.js"></script>
+<script src="../../libs/bs3compat-0.12.0/transition.js"></script>
+<script src="../../libs/bs3compat-0.12.0/tabs.js"></script>
+<script src="../../libs/bs3compat-0.12.0/bs3compat.js"></script>
 <script src="../../libs/navigation-1.1/tabsets.js"></script>
 <link rel="shortcut icon" type="image/png" href="../../favicon.png">
 
@@ -122,18 +114,7 @@ The code provided was supposed to produce figures 2-7 from the paper, and did so
         "@id": "https://orcid.org/0000-0002-7010-8370"
       }
     ],
-    "abstract": "Recent studies have highlighted the anatomy of the cochlear partition (CP), revealing insights into the flexible nature of the osseous spiral lamina (OSL) and the existence of a flexible cochlear partition bridge (CPB) between the OSL and the basilar membrane (BM). However, most existing inner ear models treat the OSL as a rigid structure and ignore the CPB, neglecting their potential impact on intracochlear sound pressure and motion of the BM. In this paper, we investigate the effect of the CP's flexibility by including the OSL and CPB as either rigid or flexible structures in a numerical anatomical model of the human inner ear. Our findings demonstrate that the flexibility of the OSL and the presence of the CPB significantly affect cochlear macro mechanisms, including differential intracochlear sound pressure, resistive behavior in cochlear impedances, CP stiffness, and BM velocity. These results emphasize the importance of considering the flexibility of the entire CP to enhance our understanding of cochlear function and to accurately interpret experimental data on inner ear mechanics.",
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "subjectOf": {
-      "@type": "CreativeWork",
-      "name": "OpenAlex metadata record",
-      "url": "https://openalex.org/W4403117583",
-      "publisher": {
-        "@type": "Organization",
-        "name": "OpenAlex",
-        "url": "https://openalex.org/"
-      }
-    },
+    "abstract": "Recent studies have highlighted the anatomy of the cochlear partition (CP), revealing insights into the flexible nature of the osseous spiral lamina (OSL) and the existence of a flexible cochlear partition bridge (CPB) between the OSL and the basilar membrane (BM). However, most existing inner ear models treat the OSL as a rigid structure and ignore the CPB, neglecting their potential impact on intracochlear sound pressure and motion of the BM. In this paper, we investigate the effect of the CP’s flexibility by including the OSL and CPB as either rigid or flexible structures in a numerical anatomical model of the human inner ear. Our findings demonstrate that the flexibility of the OSL and the presence of the CPB significantly affect cochlear macro mechanisms, including differential intracochlear sound pressure, resistive behavior in cochlear impedances, CP stiffness, and BM velocity. These results emphasize the importance of considering the flexibility of the entire CP to enhance our understanding of cochlear function and to accurately interpret experimental data on inner ear mechanics. • A flexible osseous spiral lamina (OSL) explains resistivity in cochlear impedances. • A flexible OSL predominantly influences the cochlear partition stiffness towards the base. • The cochlear partition bridge increases the effective width of the basilar membrane. • Consequently, both the OSL and the bridge affect the motion of the basilar membrane.",
     "url": "https://doi.org/10.1016/j.heares.2024.109127",
     "sameAs": ["https://doi.org/10.1016/j.heares.2024.109127", "https://openalex.org/W4403117583", "https://www.wikidata.org/entity/Q141269446"]
   },
@@ -168,7 +149,8 @@ The code provided was supposed to produce figures 2-7 from the paper, and did so
   div.column{display: inline-block; vertical-align: top; width: 50%;}
   div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
   ul.task-list{list-style: none;}
-    </style>
+      .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
 
 
 
@@ -379,9 +361,7 @@ Vorländer</a>
 <p>
 <strong>Abstract</strong>: <i>Obtained from
 <a href="https://openalex.org/">OpenAlex</a>
-<a class="license-link" href="../../licensing/index.html#openalex" title="Licensing of data from OpenAlex" aria-label="Licensing of data from OpenAlex">⚖️</a>.
-Licence of the work:
-<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></i>
+<a class="license-link" href="../../licensing/index.html#openalex" title="Licensing of data from OpenAlex" aria-label="Licensing of data from OpenAlex">⚖️</a></i>
 </p>
 <div id="abstract-content" class="text-box">
 <p>
@@ -392,7 +372,7 @@ lamina (OSL) and the existence of a flexible cochlear partition bridge
 existing inner ear models treat the OSL as a rigid structure and ignore
 the CPB, neglecting their potential impact on intracochlear sound
 pressure and motion of the BM. In this paper, we investigate the effect
-of the CP's flexibility by including the OSL and CPB as either rigid or
+of the CP’s flexibility by including the OSL and CPB as either rigid or
 flexible structures in a numerical anatomical model of the human inner
 ear. Our findings demonstrate that the flexibility of the OSL and the
 presence of the CPB significantly affect cochlear macro mechanisms,
@@ -400,7 +380,12 @@ including differential intracochlear sound pressure, resistive behavior
 in cochlear impedances, CP stiffness, and BM velocity. These results
 emphasize the importance of considering the flexibility of the entire CP
 to enhance our understanding of cochlear function and to accurately
-interpret experimental data on inner ear mechanics.
+interpret experimental data on inner ear mechanics. • A flexible osseous
+spiral lamina (OSL) explains resistivity in cochlear impedances. • A
+flexible OSL predominantly influences the cochlear partition stiffness
+towards the base. • The cochlear partition bridge increases the
+effective width of the basilar membrane. • Consequently, both the OSL
+and the bridge affect the motion of the basilar membrane.
 </p>
 </div>
 </div>

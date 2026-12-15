@@ -1,28 +1,24 @@
 {
   "source": "https://codecheck.org.uk/register/organisations/04xfq0f34/register.json",
-  "cert_count": 4,
+  "cert_count": 3,
   "venue_count": 1,
   "venues_per_type": {
     "community": 1
   },
   "checks_per_type_per_year": {
     "2024": {
-      "community": 4
+      "community": 3
     }
   },
   "checks_per_year": {
-    "2024": 4
+    "2024": 3
   },
   "checks_cumulative": {
-    "2024": 4
+    "2024": 3
   },
-  "interval_n": 4,
+  "interval_n": 3,
   "interval_excluded": 0,
   "interval_points": [
-    {
-      "id": "2024-023",
-      "days": 35
-    },
     {
       "id": "2024-023",
       "days": 35
@@ -39,7 +35,7 @@
   "interval_buckets": {
     "Before publication": 0,
     "0-1mo": 0,
-    "1-3mo": 4,
+    "1-3mo": 3,
     "3-6mo": 0,
     "6-12mo": 0,
     "1-2y": 0,
@@ -66,12 +62,12 @@
   },
   "platform_per_year": {
     "2024": {
-      "zenodo": 4
+      "zenodo": 3
     }
   },
   "platform_cumulative": {
     "2024": {
-      "zenodo": 4
+      "zenodo": 3
     }
   },
   "venues_detail": [
@@ -80,7 +76,7 @@
       "longname": "CODECHECK NL",
       "year_range": "2024",
       "label": "check-nl",
-      "cert_count": 4,
+      "cert_count": 3,
       "page_type": "community",
       "page_type_plural": "communities",
       "page_slug": "codecheck%20NL",
@@ -94,7 +90,7 @@
     {
       "name": "unknown",
       "venue_count": 1,
-      "cert_count": 4
+      "cert_count": 3
     }
   ]
 }

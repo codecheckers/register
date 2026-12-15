@@ -41,16 +41,6 @@
       }
     ],
     "abstract": "A reference implementation of Spike Timing Dependent Plasticity Finds the Start of Repeating Patterns in Continuous Spike Trains, Masquelier T, Guyonneau R, Thorpe SJ, PLoS ONE 3(1): e1377, 2008. https://doi.org/10.1371/journal.pone.0001377",
-    "subjectOf": {
-      "@type": "CreativeWork",
-      "name": "OpenAlex metadata record",
-      "url": "https://openalex.org/W3033755496",
-      "publisher": {
-        "@type": "Organization",
-        "name": "OpenAlex",
-        "url": "https://openalex.org/"
-      }
-    },
     "url": "https://doi.org/10.5281/zenodo.1327348",
     "sameAs": ["https://doi.org/10.5281/zenodo.1327348", "https://openalex.org/W3033755496", "https://www.wikidata.org/entity/Q141269331"]
   },

@@ -47,17 +47,6 @@
       }
     ],
     "abstract": "Abstract. Spatial information has gained more attention in natural language processing tasks in different interdisciplinary domains. Moreover, the spatial information is available in two forms: Absolute Spatial Information (ASI) e.g., Paris, London, and Germany and Relative Spatial Information (RSI) e.g., south of Paris, north Madrid and 80 km from Rome. Therefore, it is challenging to extract RSI from textual data and compute its geotagging. This paper presents two strategies and the associated prototypes to address the following tasks: 1) extraction of relative spatial information from textual data and 2) geotagging of this relative spatial information. Experiments show promising results for RSI extraction and tagging.",
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "subjectOf": {
-      "@type": "CreativeWork",
-      "name": "Crossref metadata record",
-      "url": "https://api.crossref.org/works/10.5194/agile-giss-3-16-2022",
-      "publisher": {
-        "@type": "Organization",
-        "name": "Crossref",
-        "url": "https://www.crossref.org/"
-      }
-    },
     "url": "https://doi.org/10.5194/agile-giss-3-16-2022",
     "sameAs": ["https://doi.org/10.5194/agile-giss-3-16-2022", "https://openalex.org/W4281885045", "https://www.wikidata.org/entity/Q141269403"]
   },

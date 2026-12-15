@@ -13,21 +13,13 @@
 
 <title>CODECHECK Certificate 2025-018 - CODECHECK Register</title>
 
-<script src="../../libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<link href="../../libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
-<script src="../../libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
-<script src="../../libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
-<script src="../../libs/bootstrap-3.3.5/shim/respond.min.js"></script>
-<style>h1 {font-size: 34px;}
-       h1.title {font-size: 38px;}
-       h2 {font-size: 30px;}
-       h3 {font-size: 24px;}
-       h4 {font-size: 18px;}
-       h5 {font-size: 16px;}
-       h6 {font-size: 12px;}
-       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
-       pre:not([class]) { background-color: white }</style>
+<script src="../../libs/jquery-3.7.1/jquery-3.7.1.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<link href="../../libs/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet" />
+<script src="../../libs/bootstrap-5.3.8/bootstrap.bundle.min.js"></script>
+<script src="../../libs/bs3compat-0.12.0/transition.js"></script>
+<script src="../../libs/bs3compat-0.12.0/tabs.js"></script>
+<script src="../../libs/bs3compat-0.12.0/bs3compat.js"></script>
 <script src="../../libs/navigation-1.1/tabsets.js"></script>
 <link rel="shortcut icon" type="image/png" href="../../favicon.png">
 
@@ -116,16 +108,6 @@
       }
     ],
     "abstract": "This paper introduces a novel abstraction-based framework for controller synthesis of nonlinear discrete-time stochastic systems. The focus is on probabilistic reach-avoid specifications. The framework is based on abstracting a stochastic system into a new class of robust Markov models, called orthogonally decoupled Interval Markov Decision Processes (odIMDPs). Specifically, an odIMDPs is a class of robust Markov processes, where the transition probabilities between each pair of states are uncertain and have the product form. We show that such a specific form in the transition probabilities allows one to build compositional abstractions of stochastic systems that, for each state, are only required to store the marginal probability bounds of the original system. This leads to improved memory complexity for our approach compared to commonly employed abstraction-based approaches. Furthermore, we show that an optimal control strategy for a odIMDPs can be computed by solving a set of linear problems. When the resulting strategy is mapped back to the original system, it is guaranteed to lead to reduced conservatism compared to existing approaches. To test our theoretical framework, we perform an extensive empirical comparison of our methods against Interval Markov Decision Process- and Markov Decision Process-based approaches on various benchmarks including 7D systems. Our empirical analysis shows that our approach substantially outperforms state-of-the-art approaches in terms of both memory requirements and the conservatism of the results.",
-    "subjectOf": {
-      "@type": "CreativeWork",
-      "name": "OpenAlex metadata record",
-      "url": "https://openalex.org/W4410556140",
-      "publisher": {
-        "@type": "Organization",
-        "name": "OpenAlex",
-        "url": "https://openalex.org/"
-      }
-    },
     "url": "https://doi.org/10.48550/arXiv.2411.11803",
     "sameAs": ["https://doi.org/10.48550/arXiv.2411.11803", "https://openalex.org/W4410556140", "https://www.wikidata.org/entity/Q141269462"]
   },
@@ -160,7 +142,8 @@
   div.column{display: inline-block; vertical-align: top; width: 50%;}
   div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
   ul.task-list{list-style: none;}
-    </style>
+      .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
 
 
 

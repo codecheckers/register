@@ -32,7 +32,7 @@
   <div class="rules-container">
     <h1 class="rules-title">CODECHECK validation rules, specification 2.0</h1>
     <p>
-      The 66 rules that CODECHECK tooling applies to a <code>codecheck.yml</code>,
+      The 67 rules that CODECHECK tooling applies to a <code>codecheck.yml</code>,
       its bundle, the certificate and the register entry, for
       <a href="https://codecheck.org.uk/spec/config/2.0/">version 2.0 of the configuration file specification</a>
       (published 2026-09-11; rules updated 2026-11-17).
@@ -283,6 +283,13 @@
             <td><span class="rules-severity rules-severity-info">info</span></td>
             <td>spec/config/2.0#author-and-submission-metadata</td>
             <td>No reference-other entry repeats paper.reference or another entry</td>
+          </tr>
+          <tr id="CC-CFG-034">
+            <td><a href="#CC-CFG-034">CC-CFG-034</a></td>
+            <td><code>certificate-matches-reserved</code></td>
+            <td><span class="rules-severity rules-severity-error">error</span></td>
+            <td>practice</td>
+            <td>The certificate identifier is the one reserved for the check on its register issue, in the issue's record or as the identifier in the title of an issue labelled id assigned; a rule that skips where nothing is known to be reserved, as for a configuration read outside a check's issue</td>
           </tr>
         </tbody>
       </table>
@@ -569,7 +576,7 @@
     <p class="footer-description">CODECHECK is a process for independent execution of
         computations underlying scholarly research articles.</p>
 
-    <p class="build-info">Built: 2026-12-15 20:48:59 UTC | codecheck v0.36.0.9000 | register <a href="https://github.com/codecheckers/register/commit/b729982bbcb83f9925cf363481256d444ae2b705">b729982</a></p>
+    <p class="build-info">Built: 2026-12-15 22:50:41 CET | codecheck v0.36.0.9000 | register 134f4ab</p>
 </div>
   </div>
 </body>
