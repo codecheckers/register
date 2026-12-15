@@ -19,12 +19,6 @@
     },
     {
       "@type": "Review",
-      "@id": "https://codecheck.org.uk/register/certs/2025-005/",
-      "name": "CODECHECK Certificate 2025-005",
-      "url": "https://codecheck.org.uk/register/certs/2025-005/"
-    },
-    {
-      "@type": "Review",
       "@id": "https://codecheck.org.uk/register/certs/2025-008/",
       "name": "CODECHECK Certificate 2025-008",
       "url": "https://codecheck.org.uk/register/certs/2025-008/"

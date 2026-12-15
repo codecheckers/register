@@ -50,6 +50,16 @@ function updateButtonTitles() {
 }
 
 /**
+ * Show "Page x of y" below the paging buttons
+ */
+function updatePageCounter() {
+  var counter = document.getElementById('page-counter');
+  if (counter) {
+    counter.textContent = 'Page ' + (currentIndex + 1) + ' of ' + images.length;
+  }
+}
+
+/**
  * Image slider for certificate pages
  * @param {number} direction - Direction to move (-1 for previous, 1 for next)
  */
@@ -63,8 +73,10 @@ function changeImage(direction) {
   // Change the src image on click
   document.getElementById('image-slider').src = images[currentIndex];
 
-  // Update button titles with new page numbers
+  // Update button titles and the counter with the new page; the automatic
+  // advance calls this function too, so it moves the counter as well
   updateButtonTitles();
+  updatePageCounter();
 }
 
 /**

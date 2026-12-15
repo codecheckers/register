@@ -40,7 +40,7 @@
       "community": 4,
       "conference": 10,
       "institution": 9,
-      "journal": 3
+      "journal": 2
     },
     "2026": {
       "community": 5,
@@ -56,7 +56,7 @@
     "2022": 18,
     "2023": 12,
     "2024": 24,
-    "2025": 26,
+    "2025": 25,
     "2026": 25
   },
   "checks_cumulative": {
@@ -66,11 +66,11 @@
     "2022": 55,
     "2023": 67,
     "2024": 91,
-    "2025": 117,
-    "2026": 142
+    "2025": 116,
+    "2026": 141
   },
-  "interval_n": 140,
-  "interval_excluded": 2,
+  "interval_n": 139,
+  "interval_excluded": 3,
   "interval_points": [
     {
       "id": "2020-001",
@@ -453,10 +453,6 @@
       "days": 1741
     },
     {
-      "id": "2025-005",
-      "days": -13
-    },
-    {
       "id": "2025-006",
       "days": 1500
     },
@@ -634,7 +630,7 @@
     }
   ],
   "interval_buckets": {
-    "Before publication": 49,
+    "Before publication": 48,
     "0-1mo": 50,
     "1-3mo": 10,
     "3-6mo": 11,
@@ -716,7 +712,7 @@
     "2025": {
       "osf": 8,
       "researchequals": 3,
-      "zenodo": 15
+      "zenodo": 14
     },
     "2026": {
       "osf": 13,
@@ -758,12 +754,12 @@
     "2025": {
       "osf": 60,
       "researchequals": 3,
-      "zenodo": 54
+      "zenodo": 53
     },
     "2026": {
       "osf": 73,
       "researchequals": 4,
-      "zenodo": 65
+      "zenodo": 64
     }
   },
   "venues_detail": [
@@ -912,7 +908,7 @@
       "longname": "Lifecycle Journal",
       "year_range": "2025-2026",
       "label": "lifecycle journal",
-      "cert_count": 4,
+      "cert_count": 3,
       "page_type": "journal",
       "page_type_plural": "journals",
       "page_slug": "Lifecycle%20Journal",
@@ -998,7 +994,7 @@
     {
       "name": "unknown",
       "venue_count": 7,
-      "cert_count": 60
+      "cert_count": 59
     }
   ]
 }
