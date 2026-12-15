@@ -16,7 +16,7 @@ While iterating, skip the full build: `R CMD INSTALL --no-docs --no-byte-compile
 
 ## Workflow
 
-For regular CODECHECK editing, **CI renders the register**: `.github/workflows/render.yml` runs `register_render()` on every push to `master` that touches `register.csv`, `venues.csv` or `persons.csv`, and commits the result as "Update register renderings".
+For regular CODECHECK editing, **CI renders the register**: `.github/workflows/render.yml` runs `register_render()` on every push to `master` that touches `register.csv`, `venues.csv` or `persons.csv`, and commits the result as "Update register renderings". A newer render cancels one still running, and a render stops at once if its result could not be pushed (`test/push_preflight.sh`). A push that touches none of these files during a render still makes its final push fail; re-run it then.
 
 1. Edit `register.csv` to add or update certificates
 2. Validate the rows with `R -q -e 'codecheck::validate_register_rules()'` (seconds, no render)

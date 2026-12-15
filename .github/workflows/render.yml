@@ -39,12 +39,27 @@ jobs:
     # no file in this repository
     if: ${{ needs.changes.outputs.register == 'true' || github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
+    # a newer render covers everything an older one would, and its commit would
+    # make the older one's push fail; on this job, not the workflow, so that a
+    # push which skips rendering cancels nothing
+    concurrency:
+      group: render-${{ github.ref }}
+      cancel-in-progress: true
     container:
       image: codecheckers/register:latest
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+        with:
+          # the current tip, not the commit that triggered the run, which may be
+          # outdated after queueing or "Re-run jobs"
+          ref: ${{ github.ref_name }}
       - run: git config --system --add safe.directory /__w/register/register
+      - name: Check that the result can be pushed
+        # fail now rather than after a long render
+        run: |
+          ./test/push_preflight_test.sh
+          ./test/push_preflight.sh "$GITHUB_REF_NAME"
       - name: Rate before
         run: |
           curl -s -H "Authorization: token $GITHUB_PAT" -H "Accept: application/vnd.github.v3+json" https://api.github.com/rate_limit | head -20
