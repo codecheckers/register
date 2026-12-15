@@ -6,13 +6,6 @@ remove dependency on external CDNs.
 
 ## Installed Libraries
 
-### Bootstrap 5.3.3
-
-- **Description**: Front-end framework for web development
-- **License**: MIT
-- **License URL**: https://github.com/twbs/bootstrap/blob/v5.3.3/LICENSE
-- **Configured**: 2026-08-26
-
 ### Font Awesome 4.7.0
 
 - **Description**: Icon toolkit
