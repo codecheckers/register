@@ -11,5 +11,9 @@
       "Bash(make install_local)",
       "Bash(make zenodo_curate_all:*)"
     ]
+  },
+  "sandbox": {
+    "enabled": false,
+    "autoAllowBashIfSandboxed": false
   }
 }
