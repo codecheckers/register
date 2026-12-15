@@ -166,8 +166,7 @@ Render locally instead (steps as under "Running a render from Claude Code", then
 
 `register.csv` columns: `Certificate,Repository,Type,Venue,Issue,Wikidata`. `Wikidata` is the certificate's Wikidata item (see #50); it stays empty in a new row. `Venue` must be a `name` from `venues.csv`; a new venue needs a `venues.csv` row (`name,longname,label`; `fediverse` and `hashtags` optional, see README) first.
 
-- `community` + `codecheck` — community check published in the register itself
-- `community` + `preprint` — community check where the checked work is a preprint
+- `community` + `codecheck` — community check published in the register itself, also when the checked work is a preprint (there is no `preprint` venue: the certificate page shows the work's type from its DOI record)
 - `community` + `codecheck NL` — CODECHECK NL checks
 - `journal` + the journal short name (`JOSIS`, `GigaScience`, `Lifecycle Journal`, …)
 - `conference` + `AGILEGIS`
@@ -176,7 +175,7 @@ Render locally instead (steps as under "Running a render from Claude Code", then
 The GitHub issue labels mirror the row, and `CC-REG-008` checks that they do (#232):
 
 - exactly one **type label** - `community`, `journal`, `institution` or `conference` - equal to `Type`;
-- a **venue label** equal to the venue's `name` in `venues.csv` (`JOSIS`, `AUMC`, `TU Delft DCC`, …), or to its `label` there when that is not a type (`check-nl`, `lifecycle journal`, `preprint`);
+- a **venue label** equal to the venue's `name` in `venues.csv` (`JOSIS`, `AUMC`, `TU Delft DCC`, …), or to its `label` there when that is not a type (`check-nl`, `lifecycle journal`);
 - no venue label when the type label alone names the venue, which is when exactly one venue in `venues.csv` carries the type as its `label`: `community` names `codecheck`. A second venue with that `label` makes the venue label necessary for both, as `CHR` did for `AGILEGIS` (both `conference`).
 
 A new venue therefore needs a GitHub label named after it as well as its `venues.csv` row, unless it is the only one of its type. The labels are mirrored to `codecheckers/testing-dev-register`.

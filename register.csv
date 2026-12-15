@@ -5,12 +5,12 @@ Certificate,Repository,Type,Venue,Issue,Wikidata
 2020-004,github::codecheckers/Barto-Sutton-Anderson-1983,community,codecheck,4,Q141269514
 2020-005,github::codecheckers/Larisch-reproduction,community,codecheck,5,Q141269515
 2020-006,github::codecheckers/Detorakis-reproduction,community,codecheck,6,Q141269516
-2020-008,github::codecheckers/covid-uk,community,preprint,8,Q141269518
-2020-009,github::codecheckers/2020-cov-tracing,community,preprint,9,Q141269520
-2020-010,github::codecheckers/covid-report9,community,preprint,14,Q141269521
+2020-008,github::codecheckers/covid-uk,community,codecheck,8,Q141269518
+2020-009,github::codecheckers/2020-cov-tracing,community,codecheck,9,Q141269520
+2020-010,github::codecheckers/covid-report9,community,codecheck,14,Q141269521
 2020-011,github::codecheckers/covid19model-nature,community,Nature,18,Q141269522
-2020-012,github::codecheckers/covid19model-report23,community,preprint,19,Q141269523
-2020-013,github::codecheckers/Spitschan2020_bioRxiv,community,preprint,20,Q141269524
+2020-012,github::codecheckers/covid19model-report23,community,codecheck,19,Q141269523
+2020-013,github::codecheckers/Spitschan2020_bioRxiv,community,codecheck,20,Q141269524
 2020-014,github::codecheckers/Sadeh-and-Clopath,community,codecheck,21,Q141269526
 2020-015,github::codecheckers/Liou-and-Bateman,community,codecheck,22,Q141269527
 2020-016,github::codecheckers/OpeningPractice,journal,J Geogr Syst,15,Q141269528
@@ -23,7 +23,7 @@ Certificate,Repository,Type,Venue,Issue,Wikidata
 2020-023,github::reproducible-agile/Tracking-Hurricane-Dorian-in-GDELT-and-Twitter,conference,AGILEGIS,25,Q141269535
 2020-024,github::codecheckers/driftage,journal,GigaScience,31,Q141269536
 2020-025,github::codecheckers/LICD_article,journal,J Archaeol Sci,29,Q141269537
-2021-001,github::codecheckers/causality-review,community,preprint,35,Q141269538
+2021-001,github::codecheckers/causality-review,community,codecheck,35,Q141269538
 2021-002,osf::rsf4m,conference,AGILEGIS,38,Q141269539
 2021-003,osf::dx92a,conference,AGILEGIS,38,Q141269540
 2021-004,osf::2sc7g,conference,AGILEGIS,38,Q141269541
@@ -61,9 +61,9 @@ Certificate,Repository,Type,Venue,Issue,Wikidata
 2023-008,osf::aqgxr,conference,AGILEGIS,49,Q141269574
 2023-009,osf::9kp7u,conference,AGILEGIS,49,Q141269575
 2023-010,osf::8t3bh,conference,AGILEGIS,49,Q141269576
-2023-011,github::codecheckers/rmr-solver,community,preprint,56,Q141269577
-2023-012,github::codecheckers/leba-manuscript,community,preprint,59,Q141269578
-2024-001,github::codecheckers/LazarEtAl_RSocOpenSci_2024,community,preprint,60,Q141269579
+2023-011,github::codecheckers/rmr-solver,community,codecheck,56,Q141269577
+2023-012,github::codecheckers/leba-manuscript,community,codecheck,59,Q141269578
+2024-001,github::codecheckers/LazarEtAl_RSocOpenSci_2024,community,codecheck,60,Q141269579
 #2024-002,github::codecheckers/domestic.wastewater.variability,community,codecheck NL,61
 2024-003,github::codecheckers/sddtmpc,community,codecheck NL,66,Q141269580
 2024-004,github::codecheckers/scope,institution,AUMC,96,Q141269581
@@ -117,7 +117,7 @@ Certificate,Repository,Type,Venue,Issue,Wikidata
 2026-001,github::codecheckers/kite_piv_analysis,institution,TU Delft DCC,187,Q141269746
 2026-019,github::codecheckers/certificate-2026-019,community,codecheck,196,Q141269763
 2026-018,github::codecheckers/reproducible-research-giscience-longitudinal-study,journal,JOSIS,195,Q141269762
-2026-023,github::codecheckers/HeinrichsEtAl_JVis_2026,community,preprint,202,Q141269764
+2026-023,github::codecheckers/HeinrichsEtAl_JVis_2026,community,codecheck,202,Q141269764
 2026-004,github::reproducible-agile/reviews-2026|reports/007,conference,AGILEGIS,186,Q141269747
 2026-005,github::reproducible-agile/reviews-2026|reports/008,conference,AGILEGIS,186,Q141269748
 2026-006,osf::zpurt,conference,AGILEGIS,186,Q141269749
@@ -134,7 +134,7 @@ Certificate,Repository,Type,Venue,Issue,Wikidata
 2026-017,github::reproducible-agile/reviews-2026|reports/033,conference,AGILEGIS,186,Q141269761
 2026-025,github::codecheckers/TabandehEtAl_npjBiolTimingSleep_2026,community,codecheck,211,Q141668973
 2026-022,github::codecheckers/jecats-paper-climate-mitigation,institution,TU Delft DCC,201,Q141668971
-2026-024,github::codecheckers/SchneiderMorimotoEtAl_ColorResAppl_2026,community,preprint,203,Q141668972
+2026-024,github::codecheckers/SchneiderMorimotoEtAl_ColorResAppl_2026,community,codecheck,203,Q141668972
 2026-026,github::codecheckers/funders,institution,AUMC,214,Q141668974
 2021-011,github::codecheckers/open-science-itc|2021-011,institution,Open Science at ITC,233,Q142285461
 2021-012,github::codecheckers/open-science-itc|2021-012,institution,Open Science at ITC,234,Q142285462
