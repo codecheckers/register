@@ -245,6 +245,13 @@ rules:
     status: active
     reference: "spec/config/2.0#author-and-submission-metadata"
     description: "No reference-other entry repeats paper.reference or another entry"
+  - id: CC-CFG-034
+    name: certificate-matches-reserved
+    area: config
+    severity: error
+    status: active
+    reference: "practice"
+    description: "The certificate identifier is the one reserved for the check on its register issue, in the issue's record or as the identifier in the title of an issue labelled id assigned; a rule that skips where nothing is known to be reserved, as for a configuration read outside a check's issue"
 
   # --- metadata ---
   - id: CC-MET-001

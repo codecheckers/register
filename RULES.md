@@ -129,6 +129,13 @@ references to the work, a plain list for now:
 | `CC-MET-009` reference-other-resolves | warning | each entry resolves |
 | `CC-MET-010` reference-other-openalex-copies | info | every DOI the paper's OpenAlex record lists for the work is `reference` or an entry |
 
+New in 2.0, for the certificate identifier a check reserves on its register
+issue before the configuration is written:
+
+| Rule | Severity | |
+|---|---|---|
+| `CC-CFG-034` certificate-matches-reserved | error | `certificate` is the identifier reserved for the check; skipped where none is known to be |
+
 The `reference` wording follows
 [discussion#3](https://github.com/codecheckers/discussion/issues/3#issuecomment-2357812608):
 a reference MUST be provided, it SHOULD be a resolvable URL, and a DOI is
