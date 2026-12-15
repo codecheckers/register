@@ -6,7 +6,9 @@ This is the register of CODECHECK certificates, a dataset tracking reproducibili
 
 ## Committing
 
-**Never commit. Stage changes with `git add` and propose a commit message; the user commits.** This holds even in auto-accept mode and even when the change is trivial or the message was agreed beforehand. The same applies to pushing and to anything that publishes (Zenodo writes, GitHub issue comments): stage or draft it, then wait.
+<!-- own rule, 2026-12-15 (replaces "never commit": the user may now ask for a commit) -->
+
+**Commit only when the user explicitly tells you to, and show the full commit message in your reply before you run `git commit`.** Until then stage changes with `git add` and propose the message. This holds even in auto-accept mode and even when the change is trivial or a message was discussed earlier: an earlier agreement or a staged change is not a command, and an instruction to commit covers that one commit, not later ones. This applies to every repository you change, including the sibling `../codecheck/`. Stage files by name. Pushing and anything that publishes (Zenodo writes, GitHub issue comments) stay stage-or-draft-then-wait: committing does not allow them.
 
 ## Related projects
 
