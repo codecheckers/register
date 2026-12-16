@@ -69,8 +69,8 @@ copied into `docs/assets/` by every render. To iterate, edit it there, copy it
 over (`cp ../codecheck/inst/extdata/templates/assets/codecheck-register.css
 docs/assets/`) and re-run the checks - no re-render needed for a CSS-only
 change. Layout rules for the register live in that one file; the rendered
-pages are Bootstrap 3.3.5 via `rmarkdown::html_document`, while the plain
-templates (404, redirect pages) load only this stylesheet.
+pages are Bootstrap 5 via `rmarkdown::html_document` with a bslib theme, while
+the plain templates (404, redirect pages) load only this stylesheet.
 
 ## Profiling a render
 
