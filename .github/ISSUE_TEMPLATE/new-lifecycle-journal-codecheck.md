@@ -8,6 +8,8 @@ assignees: nuest
 
 **Submission**: ... <!-- submission identifier and/or link to the published preprint --->
 
+**Repository**: ... <!-- link to the one repository or project with the code, normally the author's own, e.g., on GitHub, GitLab, OSF or Zenodo; an editor or the codechecker makes a copy in the codecheckers organisation (or in the cdchck group on GitLab) before the certificate is registered. -->
+
 **Links to code and data**:
 
 - ...

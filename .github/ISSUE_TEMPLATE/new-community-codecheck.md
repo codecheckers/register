@@ -19,7 +19,7 @@ Please tick the boxes and fill in the links. -->
 - [ ] Code and data are public. Link: ...
 - [ ] I am an author of the work, or I have talked to the authors.
 
-**Repository**: ... <!-- link to the repository in the codecheckers organisation with the code; if you do not have access reach out to Daniel (https://github.com/nuest/) please. -->
+**Repository**: ... <!-- link to the repository with the code, normally the author's own. The author needs no access to the codecheckers organisation: an editor or the codechecker makes a copy there (or in the cdchck group on GitLab) before the certificate is registered. -->
 
 **Workflow**: ... <!-- short description of the code to be checked, e.g., title of the paper, link to preprint or published article, extra links to data repositories, etc. -->
 
