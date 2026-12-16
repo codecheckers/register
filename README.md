@@ -15,7 +15,7 @@ Here are some possible values or rules for the specific columns in the file:
   - `github::` for referencing a GitHub repository using `org/name`, e.g., `github::codecheckers/Piccolo-2020` from codecheckers organisation; you may also append a path seperated by a pipe character `|` within a GitHub repository if the `codecheck.yml` file is not in the root, e.g., `github::reproducible-agile/reviews-2025|reports/08`
   - `osf::` for referencing an OSF project using the project identifier, e.g., `osf::ZTC7M`
   - `zenodo::` for referencing a Zenodo record using the record identifier, e.g., `zenodo::1234567`
-  - `gitlab::` for referencing a GitLab repository using `org/name`, e.g., `gitlab::codecheckers/Piccolo-2020`
+  - `gitlab::` for referencing a GitLab repository using `org/name`, e.g., `gitlab::cdchck/community-codechecks/2022-svaRetro-svaNUMT`
 - `Type`: type of the check, e.g., solicited as part of peer review in a journal or conference, or initiated from the community; possible values:
   - `community` = check initiated independently by community members and following the [CODECHECK community workflow guide](https://codecheck.org.uk/guide/community-workflow); may be qualified further with a venue
   - `journal` = check conducted as part of a peer review process with a scientific journal, including a reference to the check in the published article
