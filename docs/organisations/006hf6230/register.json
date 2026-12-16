@@ -84,6 +84,20 @@
     "Check date": "2021-10-01"
   },
   {
+    "Certificate ID": "2021-013",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2021-013/",
+    "Certificate PDF": "https://zenodo.org/api/records/5574909/files/thomas_groen.pdf/content",
+    "Repository": "github::codecheckers/open-science-itc|2021-013",
+    "Repository Link": "https://github.com/codecheckers/open-science-itc|2021-013",
+    "Report": "https://doi.org/10.5281/zenodo.5574909",
+    "Title": "When is variable importance estimation in species distribution modelling affected by spatial correlation?",
+    "Work reference": "https://doi.org/10.1111/ecog.05534",
+    "OpenAlex": "https://openalex.org/W3129841042",
+    "Type": "institution",
+    "Venue": "Open Science at ITC",
+    "Check date": "2021-10-18"
+  },
+  {
     "Certificate ID": "2022-005",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2022-005/",
     "Certificate PDF": "https://osf.io/download/crgw6/",
@@ -110,20 +124,6 @@
     "Type": "conference",
     "Venue": "AGILEGIS",
     "Check date": "2022-07-09"
-  },
-  {
-    "Certificate ID": "2023-007",
-    "Certificate Link": "https://codecheck.org.uk/register/certs/2023-007/",
-    "Certificate PDF": "https://osf.io/download/z6bx3/",
-    "Repository": "osf::eu8kw",
-    "Repository Link": "https://osf.io/eu8kw",
-    "Report": "https://doi.org/10.17605/osf.io/eu8kw",
-    "Title": "Extreme heat alerts and impacts across Mozambique 2016 - 2022: gathering evidence from media articles",
-    "Work reference": "https://doi.org/10.5194/agile-giss-4-11-2023",
-    "OpenAlex": "https://openalex.org/W4379798521",
-    "Type": "conference",
-    "Venue": "AGILEGIS",
-    "Check date": "2023-06-13"
   },
   {
     "Certificate ID": "2023-007",

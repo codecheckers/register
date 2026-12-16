@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://ror.org/010nsgg66",
+  "name": "Technische Universität Braunschweig",
+  "identifier": "https://ror.org/010nsgg66",
+  "url": "https://codecheck.org.uk/register/organisations/010nsgg66/",
+  "sameAs": "https://www.tu-braunschweig.de/",
+  "location": {
+    "@type": "Place",
+    "address": "Braunschweig, Germany"
+  },
+  "subjectOf": [
+    {
+      "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2026-024/",
+      "name": "CODECHECK Certificate 2026-024",
+      "url": "https://codecheck.org.uk/register/certs/2026-024/"
+    }
+  ],
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/organisations/010nsgg66/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  }
+}

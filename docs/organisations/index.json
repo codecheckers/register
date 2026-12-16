@@ -3,7 +3,7 @@
     "Organisation": "University of Twente",
     "ROR": "006hf6230",
     "Country": "The Netherlands",
-    "Works authored": 5,
+    "Works authored": 6,
     "Checks conducted": 13,
     "People": 8
   },
@@ -19,9 +19,9 @@
     "Organisation": "University of Münster",
     "ROR": "00pd74e08",
     "Country": "Germany",
-    "Works authored": 3,
+    "Works authored": 4,
     "Checks conducted": 8,
-    "People": 4
+    "People": 5
   },
   {
     "Organisation": "Technische Universität Dresden",
@@ -117,7 +117,7 @@
     "Country": "Germany",
     "Works authored": 1,
     "Checks conducted": 1,
-    "People": 2
+    "People": 3
   },
   {
     "Organisation": "4TU.ResearchData",
@@ -163,6 +163,14 @@
     "Organisation": "Politecnico di Torino",
     "ROR": "00bgk9508",
     "Country": "Italy",
+    "Works authored": 0,
+    "Checks conducted": 1,
+    "People": 1
+  },
+  {
+    "Organisation": "Technische Universität Braunschweig",
+    "ROR": "010nsgg66",
+    "Country": "Germany",
     "Works authored": 0,
     "Checks conducted": 1,
     "People": 1
@@ -280,7 +288,7 @@
     "People": 1
   },
   {
-    "Organisation": "Amsterdam University Medical Centers",
+    "Organisation": "Amsterdam UMC",
     "ROR": "05grdyy37",
     "Country": "The Netherlands",
     "Works authored": 1,

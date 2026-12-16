@@ -1,6 +1,6 @@
 {
   "source": "https://codecheck.org.uk/register/organisations/00pd74e08/register.json",
-  "cert_count": 11,
+  "cert_count": 12,
   "venue_count": 3,
   "venues_per_type": {
     "community": 1,
@@ -16,7 +16,7 @@
     },
     "2024": {
       "community": 1,
-      "conference": 2
+      "conference": 3
     },
     "2025": {
       "community": 2
@@ -29,18 +29,18 @@
   "checks_per_year": {
     "2022": 3,
     "2023": 1,
-    "2024": 3,
+    "2024": 4,
     "2025": 2,
     "2026": 2
   },
   "checks_cumulative": {
     "2022": 3,
     "2023": 4,
-    "2024": 7,
-    "2025": 9,
-    "2026": 11
+    "2024": 8,
+    "2025": 10,
+    "2026": 12
   },
-  "interval_n": 11,
+  "interval_n": 12,
   "interval_excluded": 0,
   "interval_points": [
     {
@@ -62,6 +62,10 @@
     {
       "id": "2024-005",
       "days": 98
+    },
+    {
+      "id": "2024-007",
+      "days": -7
     },
     {
       "id": "2024-012",
@@ -89,7 +93,7 @@
     }
   ],
   "interval_buckets": {
-    "Before publication": 1,
+    "Before publication": 2,
     "0-1mo": 7,
     "1-3mo": 0,
     "3-6mo": 1,
@@ -99,8 +103,8 @@
     "5y+": 0
   },
   "interval_summary": {
-    "pct_before_publication": 9,
-    "pct_within_6mo": 73,
+    "pct_before_publication": 17,
+    "pct_within_6mo": 67,
     "max_years": 1
   },
   "venues_per_year": {
@@ -117,20 +121,20 @@
     "2025": 2,
     "2026": 3
   },
-  "codechecker_count": 5,
+  "codechecker_count": 6,
   "codecheckers_per_year": {
     "2022": 2,
     "2023": 1,
-    "2024": 2,
+    "2024": 3,
     "2025": 1,
     "2026": 2
   },
   "codecheckers_cumulative": {
     "2022": 2,
     "2023": 2,
-    "2024": 3,
-    "2025": 4,
-    "2026": 5
+    "2024": 4,
+    "2025": 5,
+    "2026": 6
   },
   "platform_per_year": {
     "2022": {
@@ -140,7 +144,7 @@
       "osf": 1
     },
     "2024": {
-      "osf": 2,
+      "osf": 3,
       "zenodo": 1
     },
     "2025": {
@@ -161,15 +165,15 @@
       "zenodo": 0
     },
     "2024": {
-      "osf": 6,
+      "osf": 7,
       "zenodo": 1
     },
     "2025": {
-      "osf": 6,
+      "osf": 7,
       "zenodo": 3
     },
     "2026": {
-      "osf": 7,
+      "osf": 8,
       "zenodo": 4
     }
   },
@@ -179,7 +183,7 @@
       "longname": "AGILE Conference on Geographic Information Science",
       "year_range": "2022-2026",
       "label": "conference",
-      "cert_count": 7,
+      "cert_count": 8,
       "page_type": "conference",
       "page_type_plural": "conferences",
       "page_slug": "AGILEGIS",
@@ -221,7 +225,7 @@
     {
       "name": "AGILE (Association of Geographic Information Laboratories in Europe)",
       "venue_count": 1,
-      "cert_count": 7
+      "cert_count": 8
     },
     {
       "name": "University of Maine",

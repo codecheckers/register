@@ -32,10 +32,10 @@
   <div class="rules-container">
     <h1 class="rules-title">CODECHECK validation rules, specification 1.0</h1>
     <p>
-      The 60 rules that CODECHECK tooling applies to a <code>codecheck.yml</code>,
+      The 61 rules that CODECHECK tooling applies to a <code>codecheck.yml</code>,
       its bundle, the certificate and the register entry, for
       <a href="https://codecheck.org.uk/spec/config/1.0/">version 1.0 of the configuration file specification</a>
-      (published 2020-02-06; rules updated 2026-10-20).
+      (published 2020-02-06; rules updated 2026-12-15).
       The rule file is the source of truth; see
       <a href="https://github.com/codecheckers/register/blob/master/RULES.md">RULES.md</a>
       for the identifier scheme.
@@ -506,6 +506,13 @@
             <td>practice</td>
             <td>The referenced issue carries exactly one type label, equal to Type, and its labels name the Venue: a label equal to the venue's name or to its label in venues.csv, or the type label alone when exactly one venue carries it</td>
           </tr>
+          <tr id="CC-REG-009">
+            <td><a href="#CC-REG-009">CC-REG-009</a></td>
+            <td><code>repository-in-organisation</code></td>
+            <td><span class="rules-severity rules-severity-warning">warning</span></td>
+            <td>practice</td>
+            <td>A GitHub or GitLab repository in the Repository column is in the codecheckers organisation on GitHub, the cdchck group on GitLab, or one of the organisations venues.csv lists for the Venue</td>
+          </tr>
         </tbody>
       </table>
     </div>
@@ -528,7 +535,7 @@
     <p class="footer-description">CODECHECK is a process for independent execution of
         computations underlying scholarly research articles.</p>
 
-    <p class="build-info">Built: 2026-12-15 23:21:38 CET | codecheck v0.36.0.9000 | register 97b58a5</p>
+    <p class="build-info">Built: 2026-12-16 09:43:45 UTC | codecheck v0.37.0.9000 | register <a href="https://github.com/codecheckers/register/commit/ef2ca45471e8eed722473898721a4c91444688c4">ef2ca45</a></p>
 </div>
   </div>
 </body>

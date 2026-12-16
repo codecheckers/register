@@ -98,6 +98,20 @@
     "Check date": "2024-05-30"
   },
   {
+    "Certificate ID": "2024-007",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2024-007/",
+    "Certificate PDF": "https://osf.io/download/3r9qu/",
+    "Repository": "osf::gvpd9",
+    "Repository Link": "https://osf.io/gvpd9",
+    "Report": "https://doi.org/10.17605/OSF.IO/GVPD9",
+    "Title": "FreeMapRetrieve: Freehand Gestures for Retrieve Operations in Large-Screen Map Environments",
+    "Work reference": "https://doi.org/10.5194/agile-giss-5-7-2024",
+    "OpenAlex": "https://openalex.org/W4399157471",
+    "Type": "conference",
+    "Venue": "AGILEGIS",
+    "Check date": "2024-05-23"
+  },
+  {
     "Certificate ID": "2023-007",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2023-007/",
     "Certificate PDF": "https://osf.io/download/z6bx3/",
@@ -121,20 +135,6 @@
     "Title": "Exploratory Analysis and Feature Selection for the Prediction of Nitrogen Dioxide",
     "Work reference": "https://doi.org/10.5194/agile-giss-3-6-2022",
     "OpenAlex": "https://openalex.org/W4281897965",
-    "Type": "conference",
-    "Venue": "AGILEGIS",
-    "Check date": "2022-07-09"
-  },
-  {
-    "Certificate ID": "2022-008",
-    "Certificate Link": "https://codecheck.org.uk/register/certs/2022-008/",
-    "Certificate PDF": "https://osf.io/download/w42nz/",
-    "Repository": "osf::K78EB",
-    "Repository Link": "https://osf.io/K78EB",
-    "Report": "https://doi.org/10.17605/OSF.IO/K78EB",
-    "Title": "Benchmarking Invasive Alien Species Image Recognition Models for a Citizen Science Based Spatial Distribution Monitoring",
-    "Work reference": "https://doi.org/10.5194/agile-giss-3-10-2022",
-    "OpenAlex": "https://openalex.org/W4281746077",
     "Type": "conference",
     "Venue": "AGILEGIS",
     "Check date": "2022-07-09"
