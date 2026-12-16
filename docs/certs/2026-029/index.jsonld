@@ -53,8 +53,9 @@
       }
     },
     "url": "https://doi.org/10.71240/lcyc.829503",
-    "sameAs": ["https://doi.org/10.71240/lcyc.829503", "https://openalex.org/W7212045021"]
+    "sameAs": ["https://doi.org/10.71240/lcyc.829503", "https://openalex.org/W7212045021", "https://www.wikidata.org/entity/Q142619960"]
   },
+  "sameAs": "https://www.wikidata.org/entity/Q142620027",
   "reviewBody": "The authors' computational reproduction workflow completed successfully and generated the expected PDF report. An initial Docker build issue was resolved by explicitly selecting the target platform.",
   "datePublished": "2026-10-22",
   "identifier": {

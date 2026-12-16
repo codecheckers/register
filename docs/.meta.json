@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-16 09:43:45 UTC",
-  "package_version": "0.37.0.9000",
-  "register_commit": "ef2ca45471e8eed722473898721a4c91444688c4",
-  "register_commit_short": "ef2ca45",
-  "register_commit_url": "https://github.com/codecheckers/register/commit/ef2ca45471e8eed722473898721a4c91444688c4"
+  "timestamp": "2026-12-16 10:33:20 UTC",
+  "package_version": "0.38.0.9000",
+  "register_commit": "03cc581f9ea9814e5961b4d679a725b68927dc53",
+  "register_commit_short": "03cc581",
+  "register_commit_url": "https://github.com/codecheckers/register/commit/03cc581f9ea9814e5961b4d679a725b68927dc53"
 }

@@ -2,7 +2,8 @@
   "certificate": {
     "id": "2026-032",
     "title": "CODECHECK Certificate 2026-032",
-    "url": "https://codecheck.org.uk/register/certs/2026-032/"
+    "url": "https://codecheck.org.uk/register/certs/2026-032/",
+    "wikidata": "Q142620031"
   },
   "paper": {
     "title": "Consciousness and Emotions in Non-Human Animals: Are Laypeople More or Less Skeptical than Experts?\n",
@@ -26,7 +27,8 @@
       "record_url": "https://api.crossref.org/works/10.71240/lcyc.238674"
     },
     "reference_type": "Preprint",
-    "openalex": "https://openalex.org/W4417442808"
+    "openalex": "https://openalex.org/W4417442808",
+    "wikidata": "Q142619963"
   },
   "codecheck": {
     "codecheckers": [

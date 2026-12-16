@@ -2,7 +2,8 @@
   "certificate": {
     "id": "2026-029",
     "title": "CODECHECK Certificate 2026-029",
-    "url": "https://codecheck.org.uk/register/certs/2026-029/"
+    "url": "https://codecheck.org.uk/register/certs/2026-029/",
+    "wikidata": "Q142620027"
   },
   "paper": {
     "title": "Do Laypeople Endorse the Axioms of Inequality Measurement? Outcomes Report of a Preregistered Replication and Extension of Amiel and Cowell (1992) in a U.S. General-Population Sample",
@@ -28,7 +29,8 @@
       "record_url": "https://api.crossref.org/works/10.71240/lcyc.829503"
     },
     "reference_type": "Preprint",
-    "openalex": "https://openalex.org/W7212045021"
+    "openalex": "https://openalex.org/W7212045021",
+    "wikidata": "Q142619960"
   },
   "codecheck": {
     "codecheckers": [

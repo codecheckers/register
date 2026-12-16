@@ -51,8 +51,9 @@
       }
     },
     "url": "https://doi.org/10.71240/lcyc.238674",
-    "sameAs": ["https://doi.org/10.71240/lcyc.238674", "https://openalex.org/W4417442808"]
+    "sameAs": ["https://doi.org/10.71240/lcyc.238674", "https://openalex.org/W4417442808", "https://www.wikidata.org/entity/Q142619963"]
   },
+  "sameAs": "https://www.wikidata.org/entity/Q142620031",
   "reviewBody": "Tables S1-S4 of the supplemental materials (multilevel regression models model3a, model3b, model4a, model4b) were successfully reproduced from analysis code.R and the provided data.\n",
   "datePublished": "2026-10-26T10:00:00",
   "identifier": {
