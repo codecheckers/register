@@ -237,9 +237,14 @@ Once approved, post each one from a JSON file:
 
 Issues follow `.github/ISSUE_TEMPLATE/new-lifecycle-journal-codecheck.md`
 (labels `lifecycle journal`, `needs codechecker`, assignee `nuest`). Keep the
-body to the template: submission DOI and links to code and data. No author
-lists, ORCIDs or remarks such as a missing licence.
+body to the template: submission DOI, repository, and links to code and data.
+No author lists, ORCIDs or remarks such as a missing licence.
 
+- **Repository line**: the one repository or project with the code, normally the
+  author's own. Chekhov reads it from this line, so use a link to GitHub,
+  GitLab.com, `osf.io/<id>` or a Zenodo record, not an OSF DOI
+  (`10.17605/OSF.IO/…`), which it cannot read. Other git hosts are not read yet
+  (codecheckers/chekhov#78). Further code and data links go in the list below it.
 - **Find the right submission.** Each article has several DOIs
   (`10.71240/lcyc.*`), one per stage (`ResearchPlan`, then `OutcomesReport`)
   and per version. Check the Outcomes Report and link the Research Plan beside
