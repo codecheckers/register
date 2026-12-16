@@ -36,6 +36,7 @@ Two more files carry what the register knows about the people and venues named i
 - `venues.csv`, one row per venue; `name` is what the `Venue` column of `register.csv` uses, `longname` and `label` are required, the other columns optional:
   - `fediverse`: the venue's fediverse account as `@user@instance`
   - `hashtags`: hashtags for announcements, `;`-separated and without `#`, e.g. `GIScience;OpenScience`
+  - `organisations`: further GitHub organisations and GitLab groups that may hold the venue's checked repositories, `;`-separated and with the platform, e.g. `github::org-a;gitlab::group/subgroup`; `codecheckers` and `cdchck` are always allowed
 
 The issue of a check carries labels that say the same as its row ([#232](https://github.com/codecheckers/register/issues/232), rule `CC-REG-008`): one type label equal to `Type`, and a label naming the venue - its `name`, or its `label` in `venues.csv` where that is not a type, e.g. `check-nl` - unless it is the only venue whose `label` is that type, such as `codecheck` for `community`. A new venue therefore also needs a GitHub label named after it.
 
