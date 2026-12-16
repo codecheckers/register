@@ -186,8 +186,12 @@ image_render: $(eval SHELL:=/bin/bash)
 # nginx.conf so a missing path serves docs/404.html, same as GitHub Pages -
 # without it, the branded 404 page (generate_404_page()) could only ever be
 # checked after deploying.
-serve:
-	docker run --rm -d --name codecheck-register-nginx -p 80:80 \
+# SERVE_NETWORK=host runs nginx on the host's network instead of Docker's
+# bridge (Linux only): a VPN that routes the bridge subnet into its tunnel makes
+# the page unreachable with the default, see serve-vpn-check.
+SERVE_NETWORK ?= bridge
+serve: $(if $(filter host,$(SERVE_NETWORK)),,serve-vpn-check)
+	docker run --rm -d --name codecheck-register-nginx $(if $(filter host,$(SERVE_NETWORK)),--network host,-p 80:80) \
 		-v $(shell pwd)/docs:/usr/share/nginx/html:ro \
 		-v $(shell pwd)/nginx.conf:/etc/nginx/conf.d/default.conf:ro \
 		nginx:alpine
@@ -223,8 +227,13 @@ pandoc_warn:
 	@./test/pandoc_check.sh $(if $(IMAGE),-i $(IMAGE)) $(if $(PANDOC_CI_VERSION),-e $(PANDOC_CI_VERSION)) || true
 .phony: screenshots, overflow, stray_check, pandoc_check, pandoc_warn
 
+# warn when the route to the Docker bridge's containers does not use the bridge
+# device, which is what a VPN client does when it captures the subnet
+serve-vpn-check:
+	@ip route get $$(docker network inspect bridge -f '{{(index .IPAM.Config 0).Subnet}}' | sed 's|0/[0-9]*$$|2|') 2>/dev/null | grep -q 'dev docker0' || echo "WARNING: the Docker bridge subnet is not routed via docker0, probably a VPN; http://localhost will not answer. Use: make serve SERVE_NETWORK=host"
+
 # stop the local nginx server
 serve-stop:
 	docker stop codecheck-register-nginx
 	@echo "Stopped nginx server"
-.phony: serve, serve-stop
+.phony: serve, serve-stop, serve-vpn-check

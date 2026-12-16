@@ -210,6 +210,8 @@ make serve
 
 This will start an nginx server on port 80 serving the contents of the `docs/` directory. You can then view the register at [http://localhost](http://localhost).
 
+With a VPN connected, Docker's bridge network may be routed into the VPN tunnel, and the page does not answer. `make serve` warns about this; run `make serve SERVE_NETWORK=host` then, which puts nginx on the host's network (Linux only).
+
 To stop the server:
 
 ```bash
