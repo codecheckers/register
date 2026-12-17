@@ -4,7 +4,7 @@
     "Certificate Link": "https://codecheck.org.uk/register/certs/2021-011/",
     "Certificate PDF": "https://zenodo.org/api/records/5106408/files/egor_prikaziuk.pdf/content",
     "Repository": "github::codecheckers/open-science-itc|2021-011",
-    "Repository Link": "https://github.com/codecheckers/open-science-itc|2021-011",
+    "Repository Link": "https://github.com/codecheckers/open-science-itc/tree/HEAD/2021-011",
     "Report": "https://doi.org/10.5281/zenodo.5106408",
     "Title": "Google Earth Engine Sentinel-3 OLCI Level-1 Dataset Deviates from the Original Data: Causes and Consequences",
     "Work reference": "https://doi.org/10.3390/rs13061098",

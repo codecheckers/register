@@ -19,7 +19,7 @@
     "Certificate Link": "https://codecheck.org.uk/register/certs/2021-012/",
     "Certificate PDF": "https://zenodo.org/api/records/5543112/files/nestor_codecheck.pdf/content",
     "Repository": "github::codecheckers/open-science-itc|2021-012",
-    "Repository Link": "https://github.com/codecheckers/open-science-itc|2021-012",
+    "Repository Link": "https://github.com/codecheckers/open-science-itc/tree/HEAD/2021-012",
     "Report": "https://doi.org/10.5281/zenodo.5543112",
     "Title": "Population census estimation for Spatial Microsimulation",
     "Work reference": "https://doi.org/10.5281/zenodo.14175899",
