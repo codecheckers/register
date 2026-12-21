@@ -30,17 +30,7 @@
       "@type": "Review",
       "@id": "https://codecheck.org.uk/register/certs/2025-005/",
       "name": "CODECHECK Certificate 2025-005",
-      "url": "https://codecheck.org.uk/register/certs/2025-005/",
-      "itemReviewed": {
-        "@type": "ScholarlyArticle",
-        "isPartOf": {
-          "@id": "https://portal.issn.org/resource/ISSN/3069-2229"
-        },
-        "name": "Verification Report of Zhao et al. (2023) ‘Effect of Acceptance and Commitment Therapy for depressive disorders: a meta-analysis’ \n",
-        "url": "https://doi.org/10.71240/lcyc.052239",
-        "sameAs": "https://doi.org/10.71240/lcyc.052239"
-      },
-      "datePublished": "2025-05-15"
+      "url": "https://codecheck.org.uk/register/certs/2025-005/"
     },
     {
       "@type": "Review",
@@ -73,6 +63,22 @@
         "sameAs": "https://doi.org/10.71240/lcyc.829503"
       },
       "datePublished": "2026-10-22"
+    },
+    {
+      "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2026-030/",
+      "name": "CODECHECK Certificate 2026-030",
+      "url": "https://codecheck.org.uk/register/certs/2026-030/",
+      "itemReviewed": {
+        "@type": "ScholarlyArticle",
+        "isPartOf": {
+          "@id": "https://portal.issn.org/resource/ISSN/3069-2229"
+        },
+        "name": "From Misconduct to Reform: Understanding Perceptions of Those who Commit and Call out Questionable Research Practices",
+        "url": "https://doi.org/10.71240/lcyc.675029",
+        "sameAs": "https://doi.org/10.71240/lcyc.675029"
+      },
+      "datePublished": "2026-11-11"
     },
     {
       "@type": "Review",

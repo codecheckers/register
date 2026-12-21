@@ -7,7 +7,7 @@
     "github_username": "iprincegh",
     "wikidata": null,
     "fediverse": null,
-    "fields": ["Geoinformatics", "Open Science", "Replication and Reproducible Research", "Meta Science"],
+    "fields": ["geoinformatics", "open science", "replication and reproducible research", "meta science"],
     "languages": ["R", "Python", "Javascript", "SQL"],
     "works_authored": 0,
     "checks_conducted": 1,

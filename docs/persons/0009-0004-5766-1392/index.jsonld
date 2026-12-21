@@ -1,0 +1,27 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0004-5766-1392",
+      "name": "Cheryl Lim",
+      "sameAs": "https://github.com/cherylisabella",
+      "knowsAbout": ["economics", "inequality", "data science", "reproducible research", "citizen-centered ai", "R", "Python", "Java", "SQL", "Git/GitHub"],
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "url": "https://codecheck.org.uk/register/persons/0009-0004-5766-1392/",
+        "usageInfo": "https://codecheck.org.uk/register/licensing/"
+      }
+    },
+    {
+      "@type": "Review",
+      "@id": "https://codecheck.org.uk/register/certs/2026-030/",
+      "name": "CODECHECK Certificate 2026-030",
+      "url": "https://codecheck.org.uk/register/certs/2026-030/",
+      "author": {
+        "@id": "https://orcid.org/0009-0004-5766-1392"
+      },
+      "datePublished": "2026-11-11"
+    }
+  ]
+}

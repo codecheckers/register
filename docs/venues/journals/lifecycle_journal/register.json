@@ -2,14 +2,14 @@
   {
     "Certificate ID": "2025-005",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2025-005/",
-    "Certificate PDF": "https://zenodo.org/api/records/15323262/files/codecheck.pdf/content",
+    "Certificate PDF": null,
     "Repository": "zenodo::15323262",
     "Repository Link": "https://zenodo.org/records/15323262",
-    "Report": "https://doi.org/10.5281/zenodo.15323262",
-    "Title": "Verification Report of Zhao et al. (2023) ‘Effect of Acceptance and Commitment Therapy for depressive disorders: a meta-analysis’",
-    "Work reference": "https://doi.org/10.71240/lcyc.052239",
+    "Report": null,
+    "Title": null,
+    "Work reference": null,
     "OpenAlex": "https://openalex.org/W4408260519",
-    "Check date": "2025-05-15"
+    "Check date": null
   },
   {
     "Certificate ID": "2025-028",
@@ -34,6 +34,18 @@
     "Work reference": "https://doi.org/10.71240/lcyc.829503",
     "OpenAlex": "https://openalex.org/W7212045021",
     "Check date": "2026-10-22"
+  },
+  {
+    "Certificate ID": "2026-030",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2026-030/",
+    "Certificate PDF": "https://zenodo.org/api/records/24192775/files/codecheck.pdf/content",
+    "Repository": "github::codecheckers/Perception-of-researcher-roles",
+    "Repository Link": "https://github.com/codecheckers/Perception-of-researcher-roles",
+    "Report": "https://doi.org/10.5281/zenodo.24192775",
+    "Title": "From Misconduct to Reform: Understanding Perceptions of Those who Commit and Call out Questionable Research Practices",
+    "Work reference": "https://doi.org/10.71240/lcyc.675029",
+    "OpenAlex": "https://openalex.org/W7115019743",
+    "Check date": "2026-11-11"
   },
   {
     "Certificate ID": "2026-032",

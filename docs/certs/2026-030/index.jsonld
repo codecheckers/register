@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Review",
+  "@id": "https://codecheck.org.uk/register/certs/2026-030/",
+  "name": "CODECHECK Certificate 2026-030",
+  "url": "https://codecheck.org.uk/register/certs/2026-030/",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "url": "https://codecheck.org.uk/register/certs/2026-030/",
+    "usageInfo": "https://codecheck.org.uk/register/licensing/"
+  },
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "CODECHECK Initiative"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Cheryl Lim",
+      "@id": "https://orcid.org/0009-0004-5766-1392"
+    }
+  ],
+  "itemReviewed": {
+    "@type": "ScholarlyArticle",
+    "name": "From Misconduct to Reform: Understanding Perceptions of Those who Commit and Call out Questionable Research Practices",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Savannah Lewis"
+      },
+      {
+        "@type": "Person",
+        "name": "Alexa Tullett"
+      }
+    ],
+    "abstract": "Scientific integrity depends on ethical and transparent research practices, yet surveys reveal that many researchers engage in questionable research practices (QRPs), ranging from minor issues (e.g., unclear preregistration) to major misconduct (e.g., data fabrication). This study was previously published as a Lifecycle Journal Research Plan (Lewis and Tullett, 2025; DOI: 10.71240/lcyc.359952). It investigates how people perceive researchers who commit QRPs (investigators) compared to those who report them (inspectors), and how these perceptions change depending on the severity of the QRP. Undergraduate psychology students read three hypothetical vignettes describing an investigator who engages in a QRP and an inspector who reports it. Participants then evaluated both researchers on integrity and likeability and rated the perceived trueness of the original finding. Thus, the overall design was a 2 (role: investigator vs. inspector) × 3 (QRP severity: minor vs. moderate vs. major) fully within-subjects design. Multilevel models tested whether perceptions varied by researcher role and QRP severity. Overall, participants viewed inspectors more positively than investigators, with the difference between the two roles becoming larger as QRP severity increased. This research provides an initial look at how accountability in science is socially evaluated, and how the severity of QRPs shapes perceptions of both those who commit and those who call out questionable research practices.",
+    "subjectOf": {
+      "@type": "CreativeWork",
+      "name": "Crossref metadata record",
+      "url": "https://api.crossref.org/works/10.71240/lcyc.675029",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Crossref",
+        "url": "https://www.crossref.org/"
+      }
+    },
+    "url": "https://doi.org/10.71240/lcyc.675029",
+    "sameAs": ["https://doi.org/10.71240/lcyc.675029", "https://openalex.org/W7115019743"]
+  },
+  "reviewBody": "The author's R Markdown analysis ran unmodified from start to finish and reproduced the author's committed HTML. The Integrity, Trueness, attribute-choice, CFA and demographic results of the Outcomes Report were reproduced. The Likeability tables were reproduced only with a model structure that the shipped code rejects as singular, and the report's tables use a different severity coding (-1/0/1) from the code (0/1/2). The preregistered no-variability and attention-check exclusions return zero rows in the code, so the reported exclusion counts cannot be reproduced.",
+  "datePublished": "2026-11-11T12:00:00",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "DOI",
+    "value": "10.5281/zenodo.24192775"
+  },
+  "associatedMedia": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "url": "https://doi.org/10.5281/zenodo.24192775"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://codecheck.org.uk/register/certs/2026-030/cert.pdf"
+  }
+}

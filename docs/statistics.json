@@ -1,6 +1,6 @@
 {
   "source": "https://codecheck.org.uk/register/register.json",
-  "cert_count": 142,
+  "cert_count": 143,
   "venue_count": 13,
   "venues_per_type": {
     "community": 3,
@@ -40,13 +40,13 @@
       "community": 4,
       "conference": 10,
       "institution": 9,
-      "journal": 3
+      "journal": 2
     },
     "2026": {
       "community": 5,
       "conference": 14,
       "institution": 3,
-      "journal": 3
+      "journal": 4
     }
   },
   "checks_per_year": {
@@ -56,8 +56,8 @@
     "2022": 18,
     "2023": 12,
     "2024": 24,
-    "2025": 26,
-    "2026": 25
+    "2025": 25,
+    "2026": 26
   },
   "checks_cumulative": {
     "2019": 1,
@@ -66,11 +66,11 @@
     "2022": 55,
     "2023": 67,
     "2024": 91,
-    "2025": 117,
+    "2025": 116,
     "2026": 142
   },
   "interval_n": 140,
-  "interval_excluded": 2,
+  "interval_excluded": 3,
   "interval_points": [
     {
       "id": "2020-001",
@@ -453,10 +453,6 @@
       "days": 1741
     },
     {
-      "id": "2025-005",
-      "days": -13
-    },
-    {
       "id": "2025-006",
       "days": 1500
     },
@@ -625,6 +621,10 @@
       "days": 42
     },
     {
+      "id": "2026-030",
+      "days": 334
+    },
+    {
       "id": "2026-032",
       "days": 145
     },
@@ -634,17 +634,17 @@
     }
   ],
   "interval_buckets": {
-    "Before publication": 49,
+    "Before publication": 48,
     "0-1mo": 50,
     "1-3mo": 10,
     "3-6mo": 11,
-    "6-12mo": 8,
+    "6-12mo": 9,
     "1-2y": 1,
     "2-5y": 6,
     "5y+": 5
   },
   "interval_summary": {
-    "pct_before_publication": 35,
+    "pct_before_publication": 34,
     "pct_within_6mo": 51,
     "max_years": 38
   },
@@ -668,7 +668,7 @@
     "2025": 13,
     "2026": 13
   },
-  "codechecker_count": 72,
+  "codechecker_count": 73,
   "codecheckers_per_year": {
     "2019": 1,
     "2020": 5,
@@ -677,7 +677,7 @@
     "2023": 8,
     "2024": 31,
     "2025": 25,
-    "2026": 20
+    "2026": 21
   },
   "codecheckers_cumulative": {
     "2019": 1,
@@ -687,7 +687,7 @@
     "2023": 17,
     "2024": 43,
     "2025": 61,
-    "2026": 72
+    "2026": 73
   },
   "platform_per_year": {
     "2019": {
@@ -716,12 +716,12 @@
     "2025": {
       "osf": 8,
       "researchequals": 3,
-      "zenodo": 15
+      "zenodo": 14
     },
     "2026": {
       "osf": 13,
       "researchequals": 1,
-      "zenodo": 11
+      "zenodo": 12
     }
   },
   "platform_cumulative": {
@@ -758,7 +758,7 @@
     "2025": {
       "osf": 60,
       "researchequals": 3,
-      "zenodo": 54
+      "zenodo": 53
     },
     "2026": {
       "osf": 73,

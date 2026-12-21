@@ -1,0 +1,17 @@
+[
+  {
+    "Certificate ID": "2026-030",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2026-030/",
+    "Certificate PDF": "https://zenodo.org/api/records/24192775/files/codecheck.pdf/content",
+    "Repository": "github::codecheckers/Perception-of-researcher-roles",
+    "Repository Link": "https://github.com/codecheckers/Perception-of-researcher-roles",
+    "Report": "https://doi.org/10.5281/zenodo.24192775",
+    "Title": "From Misconduct to Reform: Understanding Perceptions of Those who Commit and Call out Questionable Research Practices",
+    "Work reference": "https://doi.org/10.71240/lcyc.675029",
+    "OpenAlex": "https://openalex.org/W7115019743",
+    "Type": "journal",
+    "Venue": "Lifecycle Journal",
+    "Check date": "2026-11-11",
+    "Role": "codechecker"
+  }
+]

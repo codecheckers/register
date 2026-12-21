@@ -3977,32 +3977,17 @@
     "Repository Link": "https://zenodo.org/records/15323262",
     "Type": "journal",
     "Venue": "Lifecycle Journal",
-    "Check date": "2025-05-15",
+    "Check date": null,
     "OpenAlex": "https://openalex.org/W4408260519",
-    "Work ISSN": "3069-2229",
-    "Work venue": "Lifecycle Journal",
-    "Work publication date": "2025-05-28",
-    "Check time": "2025-05-15T12:00:00",
-    "Report": "https://doi.org/10.5281/zenodo.15323262",
-    "Title": "Verification Report of Zhao et al. (2023) ‘Effect of Acceptance and Commitment Therapy for depressive disorders: a meta-analysis’",
-    "Work reference": "https://doi.org/10.71240/lcyc.052239",
-    "Work authors": [
-      {
-        "name": "Ian Hussey",
-        "orcid": "0000-0001-8906-7559"
-      },
-      {
-        "name": "Malte Elson",
-        "orcid": "0000-0001-7806-9583"
-      }
-    ],
-    "Codecheckers": [
-      {
-        "name": "Daniel Nüst",
-        "orcid": "0000-0002-0024-5046"
-      }
-    ],
-    "Summary": "The article referenced data and code in a OSF project.  An included computational notebook in R Markdown format could be executed without errors and Figure 1, Figure 2, Figure 3, and Table 2 as well as numerical statics could be recreated with the code in the notebook. The data deposit contains further files matching other tables in the article, though these are likely, at least partially, manually created and out of scope. The check was successful.\n",
+    "Work ISSN": null,
+    "Work venue": "PsyArXiv (OSF Preprints)",
+    "Work publication date": "2025-03-09",
+    "Report": null,
+    "Title": null,
+    "Work reference": null,
+    "Work authors": [],
+    "Codecheckers": [],
+    "Summary": null,
     "Source": null
   },
   {
@@ -4815,7 +4800,7 @@
     "Check date": "2026-03-15",
     "OpenAlex": "https://openalex.org/W7164176972",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-03-15T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/R2674",
@@ -4857,7 +4842,7 @@
     "Check date": "2026-03-24",
     "OpenAlex": "https://openalex.org/W7164129368",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-03-24T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/DZT8C",
@@ -4903,7 +4888,7 @@
     "Check date": "2026-03-19",
     "OpenAlex": "https://openalex.org/W7164155701",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-03-19T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/ZPURT",
@@ -4949,7 +4934,7 @@
     "Check date": "2026-06-09",
     "OpenAlex": "https://openalex.org/W7164208595",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-06-09T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/DZURB",
@@ -4987,7 +4972,7 @@
     "Check date": "2026-03-31",
     "OpenAlex": "https://openalex.org/W7164194149",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-03-31T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/YH8F6",
@@ -5029,7 +5014,7 @@
     "Check date": "2026-03-19",
     "OpenAlex": "https://openalex.org/W7164168945",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-03-19T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/KCPZE",
@@ -5067,7 +5052,7 @@
     "Check date": "2026-04-06",
     "OpenAlex": "https://openalex.org/W7164137138",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-04-06T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/DA3Z4",
@@ -5101,7 +5086,7 @@
     "Check date": "2026-03-31",
     "OpenAlex": "https://openalex.org/W7164197613",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-03-31T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/75PWN",
@@ -5151,7 +5136,7 @@
     "Check date": "2026-04-10",
     "OpenAlex": "https://openalex.org/W7164184955",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-04-10T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/BV4MK",
@@ -5193,7 +5178,7 @@
     "Check date": "2026-03-13",
     "OpenAlex": "https://openalex.org/W7164179951",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-03-13T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/HETV8",
@@ -5229,7 +5214,7 @@
     "Check date": "2026-06-11",
     "OpenAlex": "https://openalex.org/W7164210649",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-06-11T12:00:00",
     "Report": "https://doi.org/10.53962/pdw8-n5v0",
@@ -5278,7 +5263,7 @@
     "Check date": "2026-04-10",
     "OpenAlex": "https://openalex.org/W7164183500",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-04-10T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/VCGY2",
@@ -5316,7 +5301,7 @@
     "Check date": "2026-04-27",
     "OpenAlex": "https://openalex.org/W7164140075",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-04-27T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/WH6GD",
@@ -5361,7 +5346,7 @@
     "Check date": "2026-04-25",
     "OpenAlex": "https://openalex.org/W7164128034",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-04-25T12:00:00",
     "Report": "https://doi.org/10.17605/OSF.IO/8C3VF",
@@ -5785,6 +5770,38 @@
     "Source": null
   },
   {
+    "Certificate ID": "2026-030",
+    "Repository": "github::codecheckers/Perception-of-researcher-roles",
+    "Repository Link": "https://github.com/codecheckers/Perception-of-researcher-roles",
+    "Type": "journal",
+    "Venue": "Lifecycle Journal",
+    "Check date": "2026-11-11",
+    "OpenAlex": "https://openalex.org/W7115019743",
+    "Work ISSN": "3069-2229",
+    "Work venue": "Lifecycle Journal",
+    "Work publication date": "2025-12-12",
+    "Check time": "2026-11-11T12:00:00",
+    "Report": "https://doi.org/10.5281/zenodo.24192775",
+    "Title": "From Misconduct to Reform: Understanding Perceptions of Those who Commit and Call out Questionable Research Practices",
+    "Work reference": "https://doi.org/10.71240/lcyc.675029",
+    "Work authors": [
+      {
+        "name": "Savannah Lewis"
+      },
+      {
+        "name": "Alexa Tullett"
+      }
+    ],
+    "Codecheckers": [
+      {
+        "name": "Cheryl Lim",
+        "orcid": "0009-0004-5766-1392"
+      }
+    ],
+    "Summary": "The author's R Markdown analysis ran unmodified from start to finish and reproduced the author's committed HTML. The Integrity, Trueness, attribute-choice, CFA and demographic results of the Outcomes Report were reproduced. The Likeability tables were reproduced only with a model structure that the shipped code rejects as singular, and the report's tables use a different severity coding (-1/0/1) from the code (0/1/2). The preregistered no-variability and attention-check exclusions return zero rows in the code, so the reported exclusion counts cannot be reproduced.",
+    "Source": null
+  },
+  {
     "Certificate ID": "2026-032",
     "Repository": "github::codecheckers/jaeger-2026-codecheck",
     "Repository Link": "https://github.com/codecheckers/jaeger-2026-codecheck",
@@ -5829,7 +5846,7 @@
     "Check date": "2026-11-03",
     "OpenAlex": "https://openalex.org/W7164126232",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Check time": "2026-11-03",
     "Report": "https://doi.org/10.5281/zenodo.23913180",

@@ -1,5 +1,22 @@
 [
   {
+    "Certificate ID": "2026-030",
+    "Certificate Link": "https://codecheck.org.uk/register/certs/2026-030/",
+    "Certificate PDF": "https://zenodo.org/api/records/24192775/files/codecheck.pdf/content",
+    "Repository": "github::codecheckers/Perception-of-researcher-roles",
+    "Repository Link": "https://github.com/codecheckers/Perception-of-researcher-roles",
+    "Report": "https://doi.org/10.5281/zenodo.24192775",
+    "Title": "From Misconduct to Reform: Understanding Perceptions of Those who Commit and Call out Questionable Research Practices",
+    "Work reference": "https://doi.org/10.71240/lcyc.675029",
+    "OpenAlex": "https://openalex.org/W7115019743",
+    "Work ISSN": "3069-2229",
+    "Work venue": "Lifecycle Journal",
+    "Work publication date": "2025-12-12",
+    "Type": "journal",
+    "Venue": "Lifecycle Journal",
+    "Check date": "2026-11-11"
+  },
+  {
     "Certificate ID": "2026-033",
     "Certificate Link": "https://codecheck.org.uk/register/certs/2026-033/",
     "Certificate PDF": "https://zenodo.org/api/records/23913180/files/CODECHECK_report_2026-33.pdf/content",
@@ -10,7 +27,7 @@
     "Work reference": "https://doi.org/10.5194/agile-giss-7-27-2026",
     "OpenAlex": "https://openalex.org/W7164126232",
     "Work ISSN": "2700-8150",
-    "Work venue": "AGILE GIScience Series",
+    "Work venue": "AGILE: GIScience Series",
     "Work publication date": "2026-06-10",
     "Type": "community",
     "Venue": "codecheck",
@@ -151,22 +168,5 @@
     "Type": "journal",
     "Venue": "JOSIS",
     "Check date": "2026-07-17"
-  },
-  {
-    "Certificate ID": "2026-019",
-    "Certificate Link": "https://codecheck.org.uk/register/certs/2026-019/",
-    "Certificate PDF": "https://zenodo.org/api/records/21238767/files/codecheck.pdf/content",
-    "Repository": "github::codecheckers/certificate-2026-019",
-    "Repository Link": "https://github.com/codecheckers/certificate-2026-019",
-    "Report": "https://doi.org/10.5281/zenodo.21238767",
-    "Title": "Photoreceptor-specific scene statistics reveal melanopic structure in natural environments",
-    "Work reference": "https://doi.org/10.1016/j.isci.2026.116661",
-    "OpenAlex": "https://openalex.org/W4416186252",
-    "Work ISSN": "2589-0042",
-    "Work venue": "iScience",
-    "Work publication date": "2026-08-01",
-    "Type": "community",
-    "Venue": "codecheck",
-    "Check date": "2026-07-07"
   }
 ]
